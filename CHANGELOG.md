@@ -4,6 +4,13 @@ This file lists the changes to the template. When a change adds a setting, the e
 
 To copy template changes into your site, see [docs/updating.md](docs/updating.md).
 
+## 1.3.0 – 2026-12-03
+
+- Added a WordPress version of the site in `wp-theme/`: the People's Law Library block theme (`wp-theme/wp-content/themes/pll/`), the PLL Core plugin (`wp-theme/wp-content/plugins/pll-core/`), and an import file with every page, legal term, and setting (`wp-theme/import/pll-site.json`). See [docs/wordpress.md](docs/wordpress.md).
+- Added `scripts/jekyll-to-wordpress.py`, which makes a new import file and `theme.json` from this site.
+- `_config.yml` now lists `wp-theme` under `exclude:`, and `.gitignore` keeps only the theme, plugin, and import file from `wp-theme`.
+- `scripts/update-from-template.sh` now keeps your own `wp-theme/import/` folder and `theme.json`.
+
 ## 1.2.0 – 2026-12-03
 
 - Removed the "Steps to take" section from the starter pages. Step-by-step instructions come too close to legal advice.

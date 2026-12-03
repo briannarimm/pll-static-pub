@@ -15,6 +15,7 @@ You do not need to know how to code to edit the pages. You need to know how to e
 - [Get started](getting-started.md): install the tools and see the site on your computer.
 - [Get updates from the template](updating.md): copy improvements from this template into your own site.
 - [Publish the site](publishing.md): put the site on GitHub Pages or on another web server.
+- [The WordPress version](wordpress.md): set up the same site in WordPress, edit it there, and hand it off for hosting.
 - [Write and edit pages](pages.md): add topics, edit text, and change the related pages in the sidebar.
 
 ## How the files are organized
@@ -30,6 +31,7 @@ You do not need to know how to code to edit the pages. You need to know how to e
 | `assets/brand/` | Your logo, favicon, and photos | Yes |
 | `index.md`, `about/` | The home page and About pages | Yes |
 | `docs/` | These instructions | If you want |
+| `wp-theme/` | The WordPress version: theme, plugin, and import file. See [The WordPress version](wordpress.md). | Only `theme.json` and `import/` |
 | `_layouts/`, `_includes/`, `_sass/`, `assets/js/`, `assets/css/`, `assets/fonts/` | The template | No. Changes here are lost when you [get updates](updating.md). |
 
 ## Licenses

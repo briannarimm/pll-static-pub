@@ -5,3 +5,15 @@ _site/
 .bundle/
 vendor/
 .DS_Store
+
+# Local WordPress Studio site: track only the PLL theme, plugin and import files
+wp-theme/*
+!wp-theme/import/
+!wp-theme/wp-content/
+wp-theme/wp-content/*
+!wp-theme/wp-content/themes/
+wp-theme/wp-content/themes/*
+!wp-theme/wp-content/themes/pll/
+!wp-theme/wp-content/plugins/
+wp-theme/wp-content/plugins/*
+!wp-theme/wp-content/plugins/pll-core/

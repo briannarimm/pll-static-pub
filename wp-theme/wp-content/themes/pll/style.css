@@ -1,0 +1,145 @@
+/*
+Theme Name: People's Law Library
+Theme URI: https://github.com/briannarimm/pll-static-pub
+Author: Brianna R. Imm
+Description: Block theme for a People's Law Library: free, plain-language legal information for the public. Needs the PLL Core plugin. Colors, fonts, and widths are in theme.json and can be changed in Appearance → Editor → Styles.
+Requires at least: 6.6
+Tested up to: 7.1
+Requires PHP: 8.1
+Version: 1.0.0
+License: MIT
+License URI: https://opensource.org/licenses/MIT
+Text Domain: pll
+Tags: block-theme, accessibility-ready, left-sidebar
+*/
+
+/* The --pll-* variables come from theme.json (settings.custom.pll and the font families). */
+:root {
+  --pll-page-bg: var(--wp--custom--pll--page-bg);
+  --pll-text: var(--wp--custom--pll--text);
+  --pll-heading: var(--wp--custom--pll--heading);
+  --pll-muted-text: var(--wp--custom--pll--muted-text);
+  --pll-link: var(--wp--custom--pll--link);
+  --pll-link-hover: var(--wp--custom--pll--link-hover);
+  --pll-rule: var(--wp--custom--pll--rule);
+  --pll-accent: var(--wp--custom--pll--accent);
+  --pll-accent-text: var(--wp--custom--pll--accent-text);
+  --pll-tint: var(--wp--custom--pll--tint);
+  --pll-tint-text: var(--wp--custom--pll--tint-text);
+  --pll-tint-link: var(--wp--custom--pll--tint-link);
+  --pll-masthead-bg: var(--wp--custom--pll--masthead-bg);
+  --pll-masthead-text: var(--wp--custom--pll--masthead-text);
+  --pll-nav-bg: var(--wp--custom--pll--nav-bg);
+  --pll-nav-text: var(--wp--custom--pll--nav-text);
+  --pll-nav-active: var(--wp--custom--pll--nav-active);
+  --pll-search-bg: var(--wp--custom--pll--search-bg);
+  --pll-search-border: var(--wp--custom--pll--search-border);
+  --pll-search-text: var(--wp--custom--pll--search-text);
+  --pll-menu-bg: var(--wp--custom--pll--menu-bg);
+  --pll-menu-text: var(--wp--custom--pll--menu-text);
+  --pll-menu-hover-bg: var(--wp--custom--pll--menu-hover-bg);
+  --pll-menu-border: var(--wp--custom--pll--menu-border);
+  --pll-hero-bg: var(--wp--custom--pll--hero-bg);
+  --pll-hero-overlay: var(--wp--custom--pll--hero-overlay);
+  --pll-card-bg: var(--wp--custom--pll--card-bg);
+  --pll-card-text: var(--wp--custom--pll--card-text);
+  --pll-card-accent: var(--wp--custom--pll--card-accent);
+  --pll-footer-bg: var(--wp--custom--pll--footer-bg);
+  --pll-footer-text: var(--wp--custom--pll--footer-text);
+  --pll-footer-link: var(--wp--custom--pll--footer-link);
+  --pll-focus: var(--wp--custom--pll--focus);
+  --pll-focus-on-dark: var(--wp--custom--pll--focus-on-dark);
+  --pll-exit-bg: var(--wp--custom--pll--quick-exit-bg);
+  --pll-exit-text: var(--wp--custom--pll--quick-exit-text);
+  --pll-prompt-bg: var(--wp--custom--pll--prompt-bg);
+  --pll-prompt-border: var(--wp--custom--pll--prompt-border);
+  --pll-font-body: var(--wp--preset--font-family--body);
+  --pll-font-heading: var(--wp--preset--font-family--heading);
+  --pll-font-ui: var(--wp--preset--font-family--ui);
+  --pll-font-hero: var(--wp--preset--font-family--hero);
+  --pll-ui-transform: var(--wp--custom--pll--ui-transform);
+  --pll-width: var(--wp--custom--pll--content-width);
+  --pll-sidebar-width: var(--wp--custom--pll--sidebar-width);
+  --pll-list-style: var(--wp--custom--pll--list-style);
+}
+
+*, *::before, *::after { box-sizing: border-box; border-radius: 0; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--pll-page-bg);
+  color: var(--pll-text);
+  font-family: var(--pll-font-body);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+img, iframe, video { max-width: 100%; }
+
+a { color: var(--pll-link); text-decoration: underline; text-underline-offset: .15em; }
+a:hover { color: var(--pll-link-hover); }
+
+:focus-visible { outline: 2px solid var(--pll-focus); outline-offset: 2px; }
+
+h1, h2, h3, h4 { font-family: var(--pll-font-heading); color: var(--pll-heading); line-height: 1.2; font-weight: 700; }
+
+ul { list-style-type: var(--pll-list-style); }
+
+
+main:focus { outline: none; }
+
+/* Page body */
+.pll-body { padding-top: 8px; padding-bottom: 48px; }
+.pll-body--sidebar {
+  display: grid; grid-template-columns: minmax(0, 1fr);
+  grid-template-areas: "main" "side"; gap: 40px;
+}
+.pll-body--sidebar .pll-main { grid-area: main; }
+.pll-body--sidebar .pll-sidebar { grid-area: side; }
+@media (min-width: 900px) {
+  .pll-body--sidebar { grid-template-columns: var(--pll-sidebar-width) minmax(0, 1fr); grid-template-areas: "side main"; gap: 56px; }
+  .pll-body--sidebar .pll-sidebar { padding-top: 24px; }
+}
+
+.pll-title {
+  font-size: 34px; line-height: 1.5; margin: 16px 0 16px;
+  text-decoration: underline; text-decoration-color: var(--pll-accent); text-decoration-thickness: 3px;
+  text-underline-offset: 12px; text-decoration-skip-ink: none;
+}
+.pll-body--sidebar:not(:has(.pll-sidebar)) { display: block; }
+.pll-main > :first-child { margin-top: 0; }
+
+:is(.pll-content, .editor-styles-wrapper .is-root-container) h2 { font-size: 26px; margin: 36px 0 12px; }
+:is(.pll-content, .editor-styles-wrapper .is-root-container) h3 { font-size: 20px; margin: 28px 0 8px; }
+:is(.pll-content, .editor-styles-wrapper .is-root-container) table { border-collapse: collapse; width: 100%; }
+:is(.pll-content, .editor-styles-wrapper .is-root-container) th, :is(.pll-content, .editor-styles-wrapper .is-root-container) td { border: 1px solid var(--pll-rule); padding: 8px 10px; text-align: left; vertical-align: top; }
+:is(.pll-content, .editor-styles-wrapper .is-root-container) blockquote { margin: 16px 0; padding: 12px 16px; border-left: 4px solid var(--pll-rule); }
+
+.pll-prompt, :is(.pll-content, .editor-styles-wrapper .is-root-container) blockquote.pll-prompt, :is(.pll-content, .editor-styles-wrapper .is-root-container) blockquote.is-style-pll-prompt, .is-style-pll-prompt {
+  background: var(--pll-prompt-bg); border: 1px dashed var(--pll-prompt-border); border-left-width: 1px; color: var(--pll-text);
+}
+.pll-prompt p, .is-style-pll-prompt p { margin: 0; }
+.pll-stub-note, .is-style-pll-stub-note { border: 2px solid var(--pll-heading); padding: 12px 16px; font-weight: 600; }
+
+@media print {
+  .pll-quick-exit, .pll-navbar, .pll-sidebar, .pll-skip, .pll-footer, .pll-details button { display: none !important; }
+  .pll-body--sidebar { display: block; }
+  a { color: #000; }
+}
+
+/* Block content */
+:is(.pll-content, .editor-styles-wrapper .is-root-container) figure.wp-block-table { margin: 16px 0; overflow-x: auto; }
+:is(.pll-content, .editor-styles-wrapper .is-root-container) .wp-block-table thead { border-bottom: 2px solid var(--pll-rule); }
+:is(.pll-content, .editor-styles-wrapper .is-root-container) .wp-block-separator { border: 0; border-top: 1px solid var(--pll-rule); margin: 32px 0; }
+:is(.pll-content, .editor-styles-wrapper .is-root-container) .wp-block-quote { overflow-wrap: break-word; }
+:is(.pll-content, .editor-styles-wrapper .is-root-container) .wp-block-quote cite { display: block; font-size: 15px; margin-top: 8px; }
+
+/* Home page body, when the home page has text */
+.pll-home-body { padding-top: 40px; padding-bottom: 40px; }
+
+/* Block editor: keep the text away from the window edges, and about as wide as on the site. */
+.editor-styles-wrapper.block-editor-writing-flow { padding: 0 24px 48px; }
+.editor-styles-wrapper .is-root-container.is-layout-flow > .wp-block-post-content,
+.editor-styles-wrapper .wp-block-post-title { max-width: 840px; margin-left: auto; margin-right: auto; }

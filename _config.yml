@@ -57,3 +57,4 @@ exclude:
   - .bundle
   - node_modules
   - scripts
+  - wp-theme
