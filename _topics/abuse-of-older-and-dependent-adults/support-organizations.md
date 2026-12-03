@@ -1,7 +1,6 @@
 ---
 title: "Support organizations"
 summary: "Information about support organizations."
-order: 60
 last_updated: 2026-12-02
 related:
   - title: "Resident rights in long-term care"

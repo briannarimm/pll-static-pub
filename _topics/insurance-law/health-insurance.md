@@ -1,7 +1,6 @@
 ---
 title: "Health insurance"
 summary: "Information about health insurance."
-order: 50
 last_updated: 2026-12-02
 related:
   - title: "Homeowners insurance"

@@ -1,7 +1,6 @@
 ---
 title: "Establishing paternity"
 summary: "Information about establishing paternity."
-order: 10
 last_updated: 2026-12-02
 related:
   - title: "Challenging paternity"

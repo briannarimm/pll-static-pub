@@ -1,7 +1,6 @@
 ---
 title: "Legal protections from debt collectors"
 summary: "Information about legal protections from debt collectors."
-order: 20
 last_updated: 2026-12-02
 related:
   - title: "Debt collection after a judgment is entered against you"

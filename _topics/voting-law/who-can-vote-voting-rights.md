@@ -1,7 +1,6 @@
 ---
 title: "Who can vote / voting rights"
 summary: "Information about who can vote / voting rights."
-order: 20
 last_updated: 2026-12-02
 related:
   - title: "Registering to vote"

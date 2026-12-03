@@ -1,7 +1,6 @@
 ---
 title: "Home improvement and contractors"
 summary: "Information about home improvement and contractors."
-order: 20
 last_updated: 2026-12-02
 related:
   - title: "Foreclosure"

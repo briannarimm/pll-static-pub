@@ -1,7 +1,6 @@
 ---
 title: "Voting information resources"
 summary: "Information about voting information resources."
-order: 10
 last_updated: 2026-12-02
 related:
   - title: "Who can vote / voting rights"

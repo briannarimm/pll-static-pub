@@ -1,7 +1,6 @@
 ---
 title: "Find a Lawyer"
 summary: "Information about find a Lawyer."
-order: 30
 last_updated: 2026-12-02
 related:
   - title: "Alternatives to court"

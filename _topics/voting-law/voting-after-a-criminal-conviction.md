@@ -1,7 +1,6 @@
 ---
 title: "Voting after a criminal conviction"
 summary: "Information about voting after a criminal conviction."
-order: 70
 last_updated: 2026-12-02
 related:
   - title: "Election challengers and watchers"

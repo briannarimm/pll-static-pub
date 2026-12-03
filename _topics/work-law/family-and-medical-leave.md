@@ -1,7 +1,6 @@
 ---
 title: "Family and medical leave"
 summary: "Information about family and medical leave."
-order: 90
 last_updated: 2026-12-02
 related:
   - title: "Retaliation / whistleblowers"

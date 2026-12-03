@@ -1,7 +1,6 @@
 ---
 title: "Tips / checklist for renters"
 summary: "Information about tips / checklist for renters."
-order: 10
 last_updated: 2026-12-02
 related:
   - title: "Roommates and co-signing a lease"

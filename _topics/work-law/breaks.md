@@ -1,7 +1,6 @@
 ---
 title: "Breaks"
 summary: "Information about breaks."
-order: 60
 last_updated: 2026-12-02
 related:
   - title: "Workplace health and safety"

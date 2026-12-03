@@ -1,7 +1,6 @@
 ---
 title: "Teen dating violence"
 summary: "Information about teen dating violence."
-order: 50
 last_updated: 2026-12-02
 related:
   - title: "Safety planning"

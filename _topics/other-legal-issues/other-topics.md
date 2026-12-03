@@ -1,7 +1,6 @@
 ---
 title: "Other topics"
 summary: "Information about other topics."
-order: 40
 last_updated: 2026-12-02
 related:
   - title: "Taxes"

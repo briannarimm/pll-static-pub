@@ -1,7 +1,6 @@
 ---
 title: "What are court rules?"
 summary: "What are court rules?"
-order: 10
 last_updated: 2026-12-02
 related:
   - title: "[State] court rules"

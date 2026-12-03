@@ -1,7 +1,6 @@
 ---
 title: "The debtor's exam process"
 summary: "Information about the debtor's exam process."
-order: 40
 last_updated: 2026-12-02
 related:
   - title: "Owing money to the federal government or the state"

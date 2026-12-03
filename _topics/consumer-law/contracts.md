@@ -1,7 +1,6 @@
 ---
 title: "Contracts"
 summary: "Information about contracts."
-order: 70
 last_updated: 2026-12-02
 related:
   - title: "Driving, licenses and traffic"

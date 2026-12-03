@@ -1,7 +1,6 @@
 ---
 title: "Insurance information resources"
 summary: "Information about insurance information resources."
-order: 20
 last_updated: 2026-12-02
 related:
   - title: "Unfair trade practices in insurance"

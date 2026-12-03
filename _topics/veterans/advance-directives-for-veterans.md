@@ -1,7 +1,6 @@
 ---
 title: "Advance directives for veterans"
 summary: "Information about advance directives for veterans."
-order: 80
 last_updated: 2026-12-02
 related:
   - title: "Expungement"

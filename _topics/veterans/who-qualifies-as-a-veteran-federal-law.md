@@ -1,7 +1,6 @@
 ---
 title: "Who qualifies as a veteran (federal law)"
 summary: "Information about who qualifies as a veteran (federal law)."
-order: 10
 last_updated: 2026-12-02
 related:
   - title: "Who qualifies as a veteran (state law)"

@@ -4,7 +4,7 @@ nav_title: Research Topics
 summary: Browse every legal topic in this library.
 sidebar: false
 ---
-{%- assign tops = site.topics | where_exp: "d", "d.url != nil" | sort: "order", "last" %}
+{%- assign tops = site.topics | where_exp: "d", "d.url != nil" | sort_natural: "title" %}
 <ul class="pll-topic-grid">
   {%- for d in tops %}
   {%- assign dd = d.url | split: "/" | size %}

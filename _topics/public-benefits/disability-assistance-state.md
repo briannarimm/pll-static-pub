@@ -1,7 +1,6 @@
 ---
 title: "Disability assistance (state)"
 summary: "Information about disability assistance (state)."
-order: 50
 last_updated: 2026-12-02
 related:
   - title: "Federal poverty guidelines"

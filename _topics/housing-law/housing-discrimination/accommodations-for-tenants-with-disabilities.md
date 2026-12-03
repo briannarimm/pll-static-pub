@@ -1,7 +1,6 @@
 ---
 title: "Accommodations for tenants with disabilities"
 summary: "Information about accommodations for tenants with disabilities."
-order: 30
 last_updated: 2026-12-02
 related:
   - title: "Who is protected from housing discrimination?"

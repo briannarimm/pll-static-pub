@@ -3,6 +3,7 @@
 #   children_from: /topics/how-do-i/   (lists the pages one level below that page, automatically)
 #   featured_topics: true              (lists the topics in featured_topics below, plus "View all topics")
 #   children:                          (a list you write yourself, each with a title and a url)
+# Every dropdown menu lists its links in alphabetical order by title.
 
 label: Site pages
 menu_button_label: Menu
@@ -27,7 +28,8 @@ main:
         url: /about/contact/
 
 # Topics for the Research Topics menu and the home page buttons.
-# Use the topic's folder name in _topics. The home page shows the first three.
+# Use the topic's folder name in _topics. The menu and the home page list them A to Z by title.
+# The home page shows the first three (topic_buttons in _data/site.yml).
 featured_topics:
   - family-law
   - housing-law

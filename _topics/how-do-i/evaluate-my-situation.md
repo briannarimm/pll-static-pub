@@ -1,7 +1,6 @@
 ---
 title: "Evaluate my situation"
 summary: "Information about evaluate my situation."
-order: 70
 last_updated: 2026-12-02
 related:
   - title: "Judgments"

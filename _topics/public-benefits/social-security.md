@@ -1,7 +1,6 @@
 ---
 title: "Social Security"
 summary: "Information about social Security."
-order: 30
 last_updated: 2026-12-02
 related:
   - title: "Cash assistance"

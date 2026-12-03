@@ -1,7 +1,6 @@
 ---
 title: "What is legal research?"
 summary: "What is legal research?"
-order: 10
 last_updated: 2026-12-02
 related:
   - title: "Resource types in legal research"

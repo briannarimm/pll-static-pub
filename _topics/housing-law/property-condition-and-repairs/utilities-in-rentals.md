@@ -1,7 +1,6 @@
 ---
 title: "Utilities in rentals"
 summary: "Information about utilities in rentals."
-order: 10
 last_updated: 2026-12-02
 related:
   - title: "Repairs the landlord must make / habitability"

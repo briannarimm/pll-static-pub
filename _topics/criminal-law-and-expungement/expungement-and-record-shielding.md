@@ -1,7 +1,6 @@
 ---
 title: "Expungement and record shielding"
 summary: "Information about expungement and record shielding."
-order: 20
 last_updated: 2026-12-02
 related:
   - title: "Other criminal topics"

@@ -1,7 +1,6 @@
 ---
 title: "Firing / at-will employment"
 summary: "Information about firing / at-will employment."
-order: 110
 last_updated: 2026-12-02
 related:
   - title: "Unemployment insurance"

@@ -1,7 +1,6 @@
 ---
 title: "Child abuse and neglect"
 summary: "Information about child abuse and neglect."
-order: 180
 last_updated: 2026-12-02
 related:
   - title: "Name change: other"

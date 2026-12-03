@@ -1,7 +1,6 @@
 ---
 title: "Other criminal topics"
 summary: "Information about other criminal topics."
-order: 30
 last_updated: 2026-12-02
 related:
   - title: "Expungement and record shielding"

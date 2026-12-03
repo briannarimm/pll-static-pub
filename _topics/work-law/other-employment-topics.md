@@ -1,7 +1,6 @@
 ---
 title: "Other employment topics"
 summary: "Information about other employment topics."
-order: 160
 last_updated: 2026-12-02
 related:
   - title: "Youth employment and work permits"

@@ -1,7 +1,6 @@
 ---
 title: "Overview of power of attorney"
 summary: "Information about overview of power of attorney."
-order: 10
 last_updated: 2026-12-02
 related:
   - title: "Durable power of attorney for health care"

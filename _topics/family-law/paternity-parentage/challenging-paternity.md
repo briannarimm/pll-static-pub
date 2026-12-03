@@ -1,7 +1,6 @@
 ---
 title: "Challenging paternity"
 summary: "Information about challenging paternity."
-order: 20
 last_updated: 2026-12-02
 related:
   - title: "Establishing paternity"

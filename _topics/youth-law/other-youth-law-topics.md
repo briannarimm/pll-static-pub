@@ -1,7 +1,6 @@
 ---
 title: "Other youth law topics"
 summary: "Information about other youth law topics."
-order: 40
 last_updated: 2026-12-02
 related:
   - title: "Schooling (youth view)"

@@ -22,7 +22,7 @@ sidebar: true
   {%- if el == l %}
   <dt id="{{ e.term | slugify }}">{{ e.term }}</dt>
   <dd>{{ e.definition | markdownify | remove: '<p>' | remove: '</p>' | strip }}
-    {%- if e.see_also %} <span>See also: {% for sa in e.see_also %}<a href="#{{ sa | slugify }}">{{ sa }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}.</span>{% endif %}</dd>
+    {%- if e.see_also %} <span>See also: {% assign sa_sorted = e.see_also | sort_natural %}{% for sa in sa_sorted %}<a href="#{{ sa | slugify }}">{{ sa }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}.</span>{% endif %}</dd>
   {%- endif %}
   {%- endfor %}
 </dl>

@@ -1,6 +1,5 @@
 ---
 title: Change the settings
-order: 4
 summary: Change the site name, contact details, footer, sidebar, home page, menus, and features.
 ---
 
@@ -33,7 +32,7 @@ Stop and restart `bundle exec jekyll serve` after you change `_config.yml`.
 | `noindex` | `true` asks search engines not to list the site. Use it for test sites. |
 | `quick_exit` | The Quick Exit button: `enabled`, `url` (where it goes), `label` |
 | `search` | `enabled`, the `label` in the search box, and `include_docs` (`false` leaves these docs out of search results) |
-| `home` | The home page: the `headline` lines, `hero_image`, the Welcome card (`welcome_text`, `video_embed_url`), the Research Topics card (`topic_buttons` is how many topic buttons to show), and the Ask Us card (`ask_text`) |
+| `home` | The home page: the `headline` lines, `hero_image`, the Welcome card (`welcome_text`, `video_embed_url`), the Research Topics card (`topic_buttons` is how many featured topics to show as buttons, A to Z), and the Ask Us card (`ask_text`) |
 | `sidebar` | The left column on topic pages: `ask_librarian` and `disclaimer` (each has `enabled`, `title`, and `text`), and `related_title` |
 | `subpages_heading`, `subpages_open` | The "In this section" list |
 | `page_details` | The "Last Updated" bar: labels, `date_format`, and whether to show the URL and the Print Page button |
@@ -57,9 +56,9 @@ Each item in `main` has a `title` and a `url`. To give an item a dropdown menu, 
 | --- | --- |
 | `children_from: /topics/how-do-i/` | The pages one level below that page, automatically |
 | `featured_topics: true` | The topics listed in `featured_topics`, then a "View all topics" link |
-| `children:` | A list that you write, each item with a `title` and a `url` |
+| `children:` | A list that you write, each item with a `title` and a `url`. The menu shows them in alphabetical order. |
 
-`featured_topics` is a list of topic folder names from `_topics`, such as `family-law`. The home page shows the first three as buttons.
+`featured_topics` is a list of topic folder names from `_topics`, such as `family-law`. The menu and the home page show them in alphabetical order by title. The home page shows the first three as buttons (set `topic_buttons` in `_data/site.yml` to change how many).
 
 ## Brand files (`assets/brand/`)
 

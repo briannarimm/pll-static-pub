@@ -1,7 +1,6 @@
 ---
 title: "Rights of the protected person"
 summary: "Information about rights of the protected person."
-order: 60
 last_updated: 2026-12-02
 related:
   - title: "Alternatives to guardianship / limited guardianship"

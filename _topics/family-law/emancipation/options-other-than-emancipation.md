@@ -1,7 +1,6 @@
 ---
 title: "Options other than emancipation"
 summary: "Information about options other than emancipation."
-order: 20
 last_updated: 2026-12-02
 related:
   - title: "Emancipation of a minor"

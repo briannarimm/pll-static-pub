@@ -1,6 +1,5 @@
 ---
 title: Publish the site
-order: 6
 summary: Put the site on GitHub Pages, or build the files for another web server.
 ---
 
@@ -12,6 +11,15 @@ The site is static: a folder of plain HTML, CSS, JavaScript, and font files. It 
 2. Push your changes to GitHub.
 3. On GitHub, go to **Settings > Pages**. Under **Build and deployment**, set **Source** to **Deploy from a branch**. Set the branch to `main` and the folder to `/ (root)`. Select **Save**.
 4. Wait a few minutes. GitHub shows the site address at the top of the Pages settings.
+
+### Use your own domain (optional)
+
+1. With your domain provider, add a `CNAME` record for a subdomain, such as `pll.example.org`, that points to `YOUR-USERNAME.github.io`.
+2. On GitHub, go to **Settings > Pages**. Under **Custom domain**, type the subdomain and select **Save**. GitHub adds a file named `CNAME` to your repository. Pull it before you push again.
+3. In `_config.yml`, set `url` to `https://pll.example.org` and `baseurl` to `""`.
+4. When it becomes available, select **Enforce HTTPS**.
+
+If your GitHub account's main site (`YOUR-USERNAME.github.io`) already uses a custom domain, GitHub sends all your project sites to that domain. In that case, give this site its own subdomain.
 
 GitHub builds the site again each time you push to `main`. GitHub uses the same Jekyll version as the `github-pages` gem in the `Gemfile`, so the site looks the same as your preview.
 

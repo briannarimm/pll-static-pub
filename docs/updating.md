@@ -1,13 +1,12 @@
 ---
 title: Get updates from the template
-order: 7
 summary: Copy improvements from this template into your own site without losing your work.
 ---
 
 Your site has two kinds of files:
 
 - **Template files** make the site work. They are the same in every site: `_layouts/`, `_includes/`, `_sass/`, `assets/css/`, `assets/js/`, `assets/fonts/`, `search.html`, `search.json`, `glossary.html`, `404.html`, `topics/index.html`, `Gemfile`, and `scripts/`.
-- **Your files** hold your settings and your writing: `_config.yml`, `_data/`, `_topics/`, `docs/`, `index.md`, `about/`, `assets/brand/`, `README.md`, and the license and notice files (`LICENSE`, `LICENSE-CONTENT`, `NOTICE`).
+- **Your files** hold your settings and your writing: `_config.yml`, `_data/`, `_topics/`, `docs/`, `index.md`, `about/`, `assets/brand/`, `README.md`, `CNAME` (a custom domain, if you have one), and the license and notice files (`LICENSE`, `LICENSE-CONTENT`, `NOTICE`).
 
 When the template gets better, you can copy the new template files into your site. The update script keeps all of your files as they are.
 

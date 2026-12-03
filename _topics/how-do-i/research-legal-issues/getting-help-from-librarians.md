@@ -1,7 +1,6 @@
 ---
 title: "Getting help from librarians"
 summary: "Information about getting help from librarians."
-order: 100
 last_updated: 2026-12-02
 related:
   - title: "Case law"
@@ -19,6 +18,6 @@ This is a starter page. Replace each writing prompt with your own text. Then del
 > **Writing prompt:** In two or three sentences, introduce getting help from librarians. Say which page below a reader should start with.
 {: .pll-prompt}
 
-> **Writing prompt:** The list of pages below updates automatically.
+> **Writing prompt:** The list of pages below updates automatically, in alphabetical order.
 {: .pll-prompt}
 

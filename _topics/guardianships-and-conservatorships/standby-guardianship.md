@@ -1,7 +1,6 @@
 ---
 title: "Standby guardianship"
 summary: "Information about standby guardianship."
-order: 130
 last_updated: 2026-12-02
 related:
   - title: "Family safety planning"

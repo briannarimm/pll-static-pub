@@ -1,7 +1,6 @@
 ---
 title: "Food assistance"
 summary: "Information about food assistance, including SNAP, WIC."
-order: 70
 last_updated: 2026-12-02
 related:
   - title: "Federal poverty guidelines"

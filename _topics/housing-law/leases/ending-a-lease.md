@@ -1,7 +1,6 @@
 ---
 title: "Ending a lease"
 summary: "Information about ending a lease."
-order: 30
 last_updated: 2026-12-02
 related:
   - title: "Security deposits"

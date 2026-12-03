@@ -1,7 +1,6 @@
 ---
 title: "Minor guardianship"
 summary: "Information about minor guardianship."
-order: 80
 last_updated: 2026-12-02
 related:
   - title: "Establishing a minor guardianship"

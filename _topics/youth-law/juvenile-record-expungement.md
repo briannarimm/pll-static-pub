@@ -1,7 +1,6 @@
 ---
 title: "Juvenile record expungement"
 summary: "Information about juvenile record expungement."
-order: 20
 last_updated: 2026-12-02
 related:
   - title: "Schooling (youth view)"

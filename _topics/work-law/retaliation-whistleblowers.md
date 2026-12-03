@@ -1,7 +1,6 @@
 ---
 title: "Retaliation / whistleblowers"
 summary: "Information about retaliation / whistleblowers."
-order: 100
 last_updated: 2026-12-02
 related:
   - title: "Firing / at-will employment"

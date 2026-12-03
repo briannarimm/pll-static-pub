@@ -1,7 +1,6 @@
 ---
 title: "Identity theft"
 summary: "Information about identity theft."
-order: 10
 last_updated: 2026-12-02
 related:
   - title: "Steps to take if you have been a victim of identity theft"

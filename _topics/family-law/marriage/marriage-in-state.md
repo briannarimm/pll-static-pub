@@ -1,7 +1,6 @@
 ---
 title: "Marriage in [State]"
 summary: "Information about marriage in [State]."
-order: 10
 last_updated: 2026-12-02
 related:
   - title: "Premarital (Prenuptial) agreements"

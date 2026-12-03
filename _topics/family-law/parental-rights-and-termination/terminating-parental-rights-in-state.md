@@ -1,7 +1,6 @@
 ---
 title: "Terminating parental rights in [State]"
 summary: "Information about terminating parental rights in [State]."
-order: 20
 last_updated: 2026-12-02
 related:
   - title: "Voluntary termination of parental rights for adoption"

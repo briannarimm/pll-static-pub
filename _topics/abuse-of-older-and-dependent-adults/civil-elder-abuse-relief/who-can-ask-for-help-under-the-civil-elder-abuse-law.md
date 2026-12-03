@@ -1,7 +1,6 @@
 ---
 title: "Who can ask for help under the civil elder abuse law?"
 summary: "Who can ask for help under the civil elder abuse law?"
-order: 20
 last_updated: 2026-12-02
 related:
   - title: "What does the civil elder abuse law cover?"

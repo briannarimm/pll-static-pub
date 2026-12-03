@@ -1,7 +1,6 @@
 ---
 title: "Assisted living and continuing care"
 summary: "Information about assisted living and continuing care."
-order: 70
 last_updated: 2026-12-02
 related:
   - title: "Estate administration and probate"

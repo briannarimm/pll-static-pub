@@ -1,7 +1,6 @@
 ---
 title: "Estate planning"
 summary: "Information about estate planning, including trusts, deeds, titling."
-order: 90
 last_updated: 2026-12-02
 related:
   - title: "Other life and health planning"

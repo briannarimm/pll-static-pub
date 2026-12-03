@@ -1,7 +1,6 @@
 ---
 title: "Security deposits"
 summary: "Information about security deposits."
-order: 40
 last_updated: 2026-12-02
 related:
   - title: "Ending a lease"

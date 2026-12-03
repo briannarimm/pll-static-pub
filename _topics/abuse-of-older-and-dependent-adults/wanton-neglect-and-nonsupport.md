@@ -1,7 +1,6 @@
 ---
 title: "Wanton neglect and nonsupport"
 summary: "Information about wanton neglect and nonsupport."
-order: 40
 last_updated: 2026-12-02
 related:
   - title: "Resident rights in long-term care"

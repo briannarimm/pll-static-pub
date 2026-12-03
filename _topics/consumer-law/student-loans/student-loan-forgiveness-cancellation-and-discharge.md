@@ -1,7 +1,6 @@
 ---
 title: "Student loan forgiveness, cancellation, and discharge"
 summary: "Information about student loan forgiveness, cancellation, and discharge."
-order: 30
 last_updated: 2026-12-02
 related:
   - title: "Student loan repayment options"

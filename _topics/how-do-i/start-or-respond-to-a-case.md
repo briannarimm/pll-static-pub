@@ -1,7 +1,6 @@
 ---
 title: "Start or respond to a case"
 summary: "Information about start or respond to a case."
-order: 100
 last_updated: 2026-12-02
 related:
   - title: "Prepare for court"

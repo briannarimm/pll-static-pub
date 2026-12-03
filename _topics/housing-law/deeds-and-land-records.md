@@ -1,7 +1,6 @@
 ---
 title: "Deeds and land records"
 summary: "Information about deeds and land records."
-order: 90
 last_updated: 2026-12-02
 related:
   - title: "Local housing laws (county/city)"

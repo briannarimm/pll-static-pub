@@ -1,7 +1,6 @@
 ---
 title: "Overview of dependent adult abuse"
 summary: "Information about overview of dependent adult abuse."
-order: 10
 last_updated: 2026-12-02
 related:
   - title: "Dependent adult abuse - community"

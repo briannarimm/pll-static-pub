@@ -1,6 +1,5 @@
 ---
 title: Documentation
-order: 1
 summary: How to set up, edit, style, and publish a People's Law Library site.
 ---
 
@@ -8,15 +7,15 @@ This template builds a People's Law Library website: a public website with free 
 
 You do not need to know how to code to edit the pages. You need to know how to edit text files and, for some tasks, how to type commands in a terminal.
 
-## Read these pages
+## Documentation pages
 
-1. [Get started](getting-started.md): install the tools and see the site on your computer.
-2. [Write and edit pages](pages.md): add topics, edit text, and change the related pages in the sidebar.
-3. [Change the settings](settings.md): change the site name, contact details, footer, sidebar, and menus.
-4. [Change the colors and fonts](design.md): make the site match your organization.
-5. [Publish the site](publishing.md): put the site on GitHub Pages or on another web server.
-6. [Get updates from the template](updating.md): copy improvements from this template into your own site.
-7. [Accessibility](accessibility.md): keep the site usable for everyone.
+- [Accessibility](accessibility.md): keep the site usable for everyone.
+- [Change the colors and fonts](design.md): make the site match your organization.
+- [Change the settings](settings.md): change the site name, contact details, footer, sidebar, and menus.
+- [Get started](getting-started.md): install the tools and see the site on your computer.
+- [Get updates from the template](updating.md): copy improvements from this template into your own site.
+- [Publish the site](publishing.md): put the site on GitHub Pages or on another web server.
+- [Write and edit pages](pages.md): add topics, edit text, and change the related pages in the sidebar.
 
 ## How the files are organized
 

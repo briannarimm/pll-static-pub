@@ -1,7 +1,6 @@
 ---
 title: "How to ask the court for custody or visitation"
 summary: "Information about how to ask the court for custody or visitation."
-order: 20
 last_updated: 2026-12-02
 related:
   - title: "Factors courts consider in determining joint custody"

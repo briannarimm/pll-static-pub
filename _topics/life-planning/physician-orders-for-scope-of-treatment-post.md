@@ -1,7 +1,6 @@
 ---
 title: "Physician orders for scope of treatment (POST)"
 summary: "Information about physician orders for scope of treatment (POST)."
-order: 50
 last_updated: 2026-12-02
 related:
   - title: "Disposition of remains / funerals"

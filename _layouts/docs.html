@@ -14,7 +14,11 @@ layout: default
   <nav class="pll-sidebar pll-docsnav" aria-label="Documentation">
     <h2>{{ site.data.site.docs_nav_title | default: "Documentation" }}</h2>
     <ul class="pll-related">
-      {%- assign docs = site.pages | where_exp: "p", "p.url contains '/docs/'" | sort: "order", "last" %}
+      {%- assign docs_home = site.pages | where: "url", "/docs/" | first %}
+      {%- assign docs = site.pages | where_exp: "p", "p.url contains '/docs/'" | where_exp: "p", "p.url != '/docs/'" | sort_natural: "title" %}
+      {%- if docs_home %}
+      <li><a href="{{ docs_home.url | relative_url }}"{% if docs_home.url == page.url %} aria-current="page"{% endif %}>{{ docs_home.title }}</a></li>
+      {%- endif %}
       {%- for d in docs %}
       <li><a href="{{ d.url | relative_url }}"{% if d.url == page.url %} aria-current="page"{% endif %}>{{ d.title }}</a></li>
       {%- endfor %}

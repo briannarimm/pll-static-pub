@@ -1,7 +1,6 @@
 ---
 title: "Health coverage after leaving a job (COBRA)"
 summary: "Information about health coverage after leaving a job (COBRA)."
-order: 130
 last_updated: 2026-12-02
 related:
   - title: "Retirement and pensions"

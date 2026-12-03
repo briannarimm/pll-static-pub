@@ -1,7 +1,6 @@
 ---
 title: "Employment discrimination"
 summary: "Information about employment discrimination."
-order: 30
 last_updated: 2026-12-02
 related:
   - title: "Unions and collective action"

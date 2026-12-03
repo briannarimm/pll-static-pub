@@ -1,7 +1,6 @@
 ---
 title: "Small business and nonprofits"
 summary: "Information about small business and nonprofits."
-order: 20
 last_updated: 2026-12-02
 related:
   - title: "Taxes"

@@ -10,8 +10,8 @@ theme: null
 # Where the site lives.
 #   url: the address of the server, with no slash at the end.
 #   baseurl: the folder the site is in on that server, or "" for the top level.
-url: "https://briannarimm.github.io"
-baseurl: "/pll-static-pub"
+url: "https://plldemo.briannaimm.com"
+baseurl: ""
 
 permalink: pretty
 

@@ -1,7 +1,6 @@
 ---
 title: "Establishing an adult guardianship"
 summary: "Information about establishing an adult guardianship."
-order: 30
 last_updated: 2026-12-02
 related:
   - title: "Minor conservatorships"

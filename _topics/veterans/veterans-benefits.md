@@ -1,7 +1,6 @@
 ---
 title: "Veterans benefits"
 summary: "Information about veterans benefits."
-order: 40
 last_updated: 2026-12-02
 related:
   - title: "Fees and veterans benefits"

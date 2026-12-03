@@ -1,7 +1,6 @@
 ---
 title: "Currency: how current is the information on the website?"
 summary: "Currency: how current is the information on the website?"
-order: 20
 last_updated: 2026-12-02
 related:
   - title: "Content coverage: what information does the website provide?"

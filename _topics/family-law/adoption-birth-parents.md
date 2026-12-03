@@ -1,7 +1,6 @@
 ---
 title: "Adoption: birth parents"
 summary: "Information about adoption: birth parents."
-order: 110
 last_updated: 2026-12-02
 related:
   - title: "Adoption records"

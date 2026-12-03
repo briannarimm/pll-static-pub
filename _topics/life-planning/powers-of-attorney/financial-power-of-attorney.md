@@ -1,7 +1,6 @@
 ---
 title: "Financial power of attorney"
 summary: "Information about financial power of attorney."
-order: 30
 last_updated: 2026-12-02
 related:
   - title: "Durable power of attorney for health care"

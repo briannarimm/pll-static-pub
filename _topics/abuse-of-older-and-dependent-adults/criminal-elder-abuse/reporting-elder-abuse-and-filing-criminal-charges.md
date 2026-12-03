@@ -1,7 +1,6 @@
 ---
 title: "Reporting elder abuse and filing criminal charges"
 summary: "Information about reporting elder abuse and filing criminal charges."
-order: 50
 last_updated: 2026-12-02
 related:
   - title: "No contact orders in elder abuse cases"

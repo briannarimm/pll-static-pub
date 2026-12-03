@@ -1,7 +1,6 @@
 ---
 title: "How to vote"
 summary: "Information about how to vote."
-order: 50
 last_updated: 2026-12-02
 related:
   - title: "Election challengers and watchers"

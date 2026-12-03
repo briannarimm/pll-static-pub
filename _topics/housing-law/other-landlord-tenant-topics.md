@@ -1,7 +1,6 @@
 ---
 title: "Other landlord-tenant topics"
 summary: "Information about other landlord-tenant topics."
-order: 120
 last_updated: 2026-12-02
 related:
   - title: "Sale or conversion of rented property"

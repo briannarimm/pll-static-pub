@@ -1,7 +1,6 @@
 ---
 title: "Driving, licenses and traffic"
 summary: "Information about driving, licenses and traffic."
-order: 80
 last_updated: 2026-12-02
 related:
   - title: "Other consumer topics"

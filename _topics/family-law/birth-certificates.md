@@ -1,7 +1,6 @@
 ---
 title: "Birth certificates"
 summary: "Information about birth certificates."
-order: 10
 last_updated: 2026-12-02
 related:
   - title: "Name change: child"

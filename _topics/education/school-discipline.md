@@ -1,7 +1,6 @@
 ---
 title: "School discipline"
 summary: "Information about school discipline."
-order: 10
 last_updated: 2026-12-02
 related:
   - title: "School enrollment"

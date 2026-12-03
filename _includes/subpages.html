@@ -1,11 +1,11 @@
 {%- comment -%}
-Lists the pages one level below include.base (default: this page). A child that has its own
-children becomes a collapsible group. Set "subpages: false" in front matter to hide the list.
+Lists the pages one level below include.base (default: this page), A to Z by title. A child that has
+its own children becomes a collapsible group. Set "subpages: false" in front matter to hide the list.
 {%- endcomment -%}
 {%- assign base = include.base | default: page.url -%}
 {%- assign base_len = base | size -%}
 {%- assign depth = base | split: "/" | size | plus: 1 -%}
-{%- assign sorted = site.topics | sort: "order", "last" -%}
+{%- assign sorted = site.topics | sort_natural: "title" -%}
 {%- capture items -%}
 {%- for d in sorted -%}
   {%- assign head = d.url | slice: 0, base_len -%}

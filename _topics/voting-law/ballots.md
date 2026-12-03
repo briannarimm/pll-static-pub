@@ -1,7 +1,6 @@
 ---
 title: "Ballots"
 summary: "Information about ballots."
-order: 40
 last_updated: 2026-12-02
 related:
   - title: "How to vote"

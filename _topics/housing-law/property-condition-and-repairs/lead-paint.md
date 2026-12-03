@@ -1,7 +1,6 @@
 ---
 title: "Lead paint"
 summary: "Information about lead paint."
-order: 40
 last_updated: 2026-12-02
 related:
   - title: "Ordinary wear and tear"

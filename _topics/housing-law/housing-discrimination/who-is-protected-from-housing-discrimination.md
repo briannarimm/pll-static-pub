@@ -1,7 +1,6 @@
 ---
 title: "Who is protected from housing discrimination?"
 summary: "Who is protected from housing discrimination?"
-order: 20
 last_updated: 2026-12-02
 related:
   - title: "Accommodations for tenants with disabilities"

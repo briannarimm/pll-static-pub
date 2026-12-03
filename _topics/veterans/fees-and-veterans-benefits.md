@@ -1,7 +1,6 @@
 ---
 title: "Fees and veterans benefits"
 summary: "Information about fees and veterans benefits."
-order: 50
 last_updated: 2026-12-02
 related:
   - title: "State veterans home"

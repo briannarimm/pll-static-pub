@@ -1,23 +1,21 @@
-{%- comment -%} Builds the dropdown links for one nav item. Sets nav_kids_html. {%- endcomment -%}
+{%- comment -%} Builds the dropdown links for one nav item, A to Z by title. Sets nav_kids_html. {%- endcomment -%}
 {%- capture nav_kids_html -%}
 {%- if include.item.featured_topics -%}
-  {%- for slug in site.data.navigation.featured_topics -%}
-    {%- assign furl = "/topics/" | append: slug | append: "/" -%}
-    {%- assign fdoc = site.topics | where: "url", furl | first -%}
-    {%- if fdoc -%}<li><a href="{{ fdoc.url | relative_url }}">{{ fdoc.nav_title | default: fdoc.title }}</a></li>{%- endif -%}
-  {%- endfor -%}
+  {%- include featured-topics.html -%}
+  {%- for fdoc in featured_docs -%}<li><a href="{{ fdoc.url | relative_url }}">{{ fdoc.nav_title | default: fdoc.title }}</a></li>{%- endfor -%}
   <li><a href="{{ include.item.url | relative_url }}">{{ include.item.view_all_label | default: "View all topics" }}</a></li>
 {%- elsif include.item.children_from -%}
   {%- assign base = include.item.children_from -%}
   {%- assign base_len = base | size -%}
   {%- assign depth = base | split: "/" | size | plus: 1 -%}
-  {%- assign sorted = site.topics | sort: "order", "last" -%}
+  {%- assign sorted = site.topics | sort_natural: "title" -%}
   {%- for d in sorted -%}
     {%- assign head = d.url | slice: 0, base_len -%}
     {%- assign dd = d.url | split: "/" | size -%}
     {%- if head == base and dd == depth and d.url != base -%}<li><a href="{{ d.url | relative_url }}">{{ d.nav_title | default: d.title }}</a></li>{%- endif -%}
   {%- endfor -%}
 {%- elsif include.item.children -%}
-  {%- for c in include.item.children -%}<li><a href="{{ c.url | relative_url }}">{{ c.title }}</a></li>{%- endfor -%}
+  {%- assign kids_sorted = include.item.children | sort_natural: "title" -%}
+  {%- for c in kids_sorted -%}<li><a href="{{ c.url | relative_url }}">{{ c.title }}</a></li>{%- endfor -%}
 {%- endif -%}
 {%- endcapture -%}

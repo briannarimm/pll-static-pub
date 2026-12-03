@@ -1,7 +1,6 @@
 ---
 title: "Adult guardianship"
 summary: "Information about adult guardianship."
-order: 20
 last_updated: 2026-12-02
 related:
   - title: "Establishing an adult guardianship"

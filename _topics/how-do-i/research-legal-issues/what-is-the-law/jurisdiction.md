@@ -1,7 +1,6 @@
 ---
 title: "Jurisdiction"
 summary: "Information about jurisdiction."
-order: 20
 last_updated: 2026-12-02
 related:
   - title: "Types of law"

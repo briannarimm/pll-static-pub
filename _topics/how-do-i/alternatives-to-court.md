@@ -1,7 +1,6 @@
 ---
 title: "Alternatives to court"
 summary: "Information about alternatives to court, including negotiation, mediation."
-order: 40
 last_updated: 2026-12-02
 related:
   - title: "Appeals"

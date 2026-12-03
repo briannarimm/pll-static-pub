@@ -1,7 +1,6 @@
 ---
 title: "Retirement and pensions"
 summary: "Information about retirement and pensions."
-order: 140
 last_updated: 2026-12-02
 related:
   - title: "Youth employment and work permits"

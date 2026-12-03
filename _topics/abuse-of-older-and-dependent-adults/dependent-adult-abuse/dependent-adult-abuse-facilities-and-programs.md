@@ -1,7 +1,6 @@
 ---
 title: "Dependent adult abuse - facilities and programs"
 summary: "Information about dependent adult abuse - facilities and programs."
-order: 30
 last_updated: 2026-12-02
 related:
   - title: "Dependent adult abuse - community"

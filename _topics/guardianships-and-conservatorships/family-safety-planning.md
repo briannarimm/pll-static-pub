@@ -1,7 +1,6 @@
 ---
 title: "Family safety planning"
 summary: "Information about family safety planning, including if a caregiver can't care for a child."
-order: 120
 last_updated: 2026-12-02
 related:
   - title: "Standby guardianship"

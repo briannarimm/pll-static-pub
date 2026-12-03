@@ -1,7 +1,6 @@
 ---
 title: "Schooling (youth view)"
 summary: "Information about schooling (youth view)."
-order: 30
 last_updated: 2026-12-02
 related:
   - title: "Other youth law topics"

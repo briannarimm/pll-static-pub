@@ -1,7 +1,6 @@
 ---
 title: "Durable power of attorney for health care"
 summary: "Information about durable power of attorney for health care."
-order: 20
 last_updated: 2026-12-02
 related:
   - title: "Financial power of attorney"

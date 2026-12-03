@@ -1,6 +1,5 @@
 ---
 title: Accessibility
-order: 8
 summary: How the template meets WCAG 2.2 AA, and what you need to check when you write pages.
 ---
 

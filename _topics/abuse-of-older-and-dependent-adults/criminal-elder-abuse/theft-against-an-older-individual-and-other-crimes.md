@@ -1,7 +1,6 @@
 ---
 title: "Theft against an older individual and other crimes"
 summary: "Information about theft against an older individual and other crimes."
-order: 40
 last_updated: 2026-12-02
 related:
   - title: "Reporting elder abuse and filing criminal charges"

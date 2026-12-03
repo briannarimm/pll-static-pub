@@ -1,7 +1,6 @@
 ---
 title: "Smoke and carbon monoxide alarms"
 summary: "Information about smoke and carbon monoxide alarms."
-order: 60
 last_updated: 2026-12-02
 related:
   - title: "Ordinary wear and tear"

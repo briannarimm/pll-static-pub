@@ -1,7 +1,6 @@
 ---
 title: "Grandparent visitation"
 summary: "Information about grandparent visitation."
-order: 60
 last_updated: 2026-12-02
 related:
   - title: "Family mediation and counseling"

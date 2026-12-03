@@ -1,7 +1,6 @@
 ---
 title: "Unemployment insurance"
 summary: "Information about unemployment insurance."
-order: 120
 last_updated: 2026-12-02
 related:
   - title: "Health coverage after leaving a job (COBRA)"

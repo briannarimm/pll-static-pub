@@ -1,7 +1,6 @@
 ---
 title: "Non-legal support"
 summary: "Information about non-legal support."
-order: 20
 last_updated: 2026-12-02
 related:
   - title: "Protective orders and peace orders"

@@ -1,0 +1,7 @@
+{%- comment -%} Sets featured_docs: the featured topics from _data/navigation.yml, A to Z by title. {%- endcomment -%}
+{%- assign featured_urls = "" -%}
+{%- for slug in site.data.navigation.featured_topics -%}
+  {%- assign featured_urls = featured_urls | append: "/topics/" | append: slug | append: "/|" -%}
+{%- endfor -%}
+{%- assign featured_list = featured_urls | split: "|" -%}
+{%- assign featured_docs = site.topics | where_exp: "d", "featured_list contains d.url" | sort_natural: "title" -%}

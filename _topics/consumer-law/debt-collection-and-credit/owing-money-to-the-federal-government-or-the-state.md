@@ -1,7 +1,6 @@
 ---
 title: "Owing money to the federal government or the state"
 summary: "Information about owing money to the federal government or the state."
-order: 50
 last_updated: 2026-12-02
 related:
   - title: "Bankruptcy"

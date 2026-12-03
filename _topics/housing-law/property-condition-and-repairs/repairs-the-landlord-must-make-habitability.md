@@ -1,7 +1,6 @@
 ---
 title: "Repairs the landlord must make / habitability"
 summary: "Information about repairs the landlord must make / habitability."
-order: 20
 last_updated: 2026-12-02
 related:
   - title: "Asking for repairs / rent escrow"

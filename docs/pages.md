@@ -1,6 +1,5 @@
 ---
 title: Write and edit pages
-order: 3
 summary: Add topics, edit text, set related pages, and edit the glossary.
 ---
 
@@ -18,6 +17,8 @@ The folders set the web address and the menu structure:
 
 A page lists the pages one level below it automatically, under "In this section." A page that has its own sub-pages shows as a group that opens and closes.
 
+Every list on the site is in alphabetical order by title: the "In this section" lists, the dropdown menus, the Research Topics page, and the documentation menu. To move a page in a list, change its title.
+
 ## The parts of a page
 
 Each page starts with **front matter**: settings between two lines of three dashes. The page text comes after it.
@@ -26,7 +27,6 @@ Each page starts with **front matter**: settings between two lines of three dash
 ---
 title: "Modifying child support"
 summary: "How to ask the court to change a child support order."
-order: 30
 last_updated: 2026-12-02
 related:
   - title: "Enforcing and collecting child support"
@@ -44,10 +44,9 @@ Write the page text here.
 | --- | --- | --- |
 | `title` | The page heading, and the name in menus and lists | Yes |
 | `summary` | One sentence under the heading. Also shows in search results and on the Research Topics page. | Recommended |
-| `order` | Where the page goes in lists. Lower numbers come first. | Recommended |
 | `last_updated` | The date in the "Last Updated" bar. Use the format YYYY-MM-DD. Change it each time you check or edit the page. | Recommended |
 | `related` | The links under "Related Pages" in the sidebar. See below. | No |
-| `nav_title` | A shorter name for menus and breadcrumbs | No |
+| `nav_title` | A shorter name for menus and breadcrumbs. Lists still sort by `title`. | No |
 | `sidebar: false` | Hides the sidebar on this page | No |
 | `subpages: false` | Hides the "In this section" list | No |
 | `subpages_open: true` | Opens all the groups in the "In this section" list | No |
@@ -63,7 +62,7 @@ The "Related Pages" links come from the `related` list in each page's front matt
 - For a page on another site, use the full address, starting with `https://`.
 - To show no related pages, delete the `related` list. The "Related Pages" heading then does not show.
 
-The starter pages link to the pages next to them. Change these links when you write the page.
+The sidebar lists the related pages in alphabetical order by title. The starter pages link to two nearby pages. Change these links when you write the page.
 
 The "Ask a Librarian" and "Disclaimer" boxes are the same on every page. Change them in `_data/site.yml`.
 

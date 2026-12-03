@@ -1,7 +1,6 @@
 ---
 title: "Enforcing and collecting child support"
 summary: "Information about enforcing and collecting child support."
-order: 40
 last_updated: 2026-12-02
 related:
   - title: "Modifying child support"

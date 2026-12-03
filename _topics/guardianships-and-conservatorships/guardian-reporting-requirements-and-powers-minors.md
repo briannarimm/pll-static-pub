@@ -1,7 +1,6 @@
 ---
 title: "Guardian reporting requirements and powers (minors)"
 summary: "Information about guardian reporting requirements and powers (minors)."
-order: 100
 last_updated: 2026-12-02
 related:
   - title: "Code sections and forms"

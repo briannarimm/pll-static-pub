@@ -7,7 +7,7 @@ set -e
 BRANCH="${1:-main}"
 
 # This site's own files. Template updates never change these.
-KEEP="_config.yml _data _topics docs index.md about assets/brand README.md LICENSE LICENSE-CONTENT NOTICE"
+KEEP="_config.yml _data _topics docs index.md about assets/brand README.md LICENSE LICENSE-CONTENT NOTICE CNAME"
 
 if ! git remote get-url upstream >/dev/null 2>&1; then
   echo "There is no remote named upstream. See docs/updating.md."

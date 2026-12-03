@@ -1,7 +1,6 @@
 ---
 title: "Reliability: who hosts the website and what is the website’s purpose?"
 summary: "Reliability: who hosts the website and what is the website’s purpose?"
-order: 10
 last_updated: 2026-12-02
 related:
   - title: "Currency: how current is the information on the website?"

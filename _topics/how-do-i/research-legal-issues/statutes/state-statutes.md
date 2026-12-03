@@ -1,7 +1,6 @@
 ---
 title: "[State] statutes"
 summary: "Information about [State] statutes."
-order: 20
 last_updated: 2026-12-02
 related:
   - title: "Federal (United States) statutes"

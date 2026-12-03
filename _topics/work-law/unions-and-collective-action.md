@@ -1,7 +1,6 @@
 ---
 title: "Unions and collective action"
 summary: "Information about unions and collective action."
-order: 40
 last_updated: 2026-12-02
 related:
   - title: "Wages and pay"

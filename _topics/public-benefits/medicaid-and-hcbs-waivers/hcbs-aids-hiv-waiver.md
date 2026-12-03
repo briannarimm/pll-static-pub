@@ -1,7 +1,6 @@
 ---
 title: "HCBS AIDS/HIV waiver"
 summary: "Information about HCBS AIDS/HIV waiver."
-order: 40
 last_updated: 2026-12-02
 related:
   - title: "HCBS intellectual disability waiver"

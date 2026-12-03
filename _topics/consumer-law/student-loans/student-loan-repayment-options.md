@@ -1,7 +1,6 @@
 ---
 title: "Student loan repayment options"
 summary: "Information about student loan repayment options."
-order: 20
 last_updated: 2026-12-02
 related:
   - title: "Student loan forgiveness, cancellation, and discharge"

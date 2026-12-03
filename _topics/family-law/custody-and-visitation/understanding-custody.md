@@ -1,7 +1,6 @@
 ---
 title: "Understanding custody"
 summary: "Information about understanding custody."
-order: 10
 last_updated: 2026-12-02
 related:
   - title: "How to ask the court for custody or visitation"

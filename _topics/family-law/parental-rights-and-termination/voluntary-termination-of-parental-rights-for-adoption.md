@@ -1,7 +1,6 @@
 ---
 title: "Voluntary termination of parental rights for adoption"
 summary: "Information about voluntary termination of parental rights for adoption."
-order: 30
 last_updated: 2026-12-02
 related:
   - title: "Terminating parental rights in [State]"

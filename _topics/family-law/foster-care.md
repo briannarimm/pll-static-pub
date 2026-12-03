@@ -1,7 +1,6 @@
 ---
 title: "Foster care"
 summary: "Information about foster care."
-order: 80
 last_updated: 2026-12-02
 related:
   - title: "Adoption"

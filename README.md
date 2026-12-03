@@ -2,7 +2,7 @@
 
 A free website template for a People's Law Library: a public website with free legal information, organized by topic, from a law library or legal aid organization.
 
-**[See the demo site](https://briannarimm.github.io/pll-static-pub/)** · **[Read the documentation](https://briannarimm.github.io/pll-static-pub/docs/)**
+**[See the demo site](https://plldemo.briannaimm.com/)** · **[Read the documentation](https://plldemo.briannaimm.com/docs/)**
 
 The template uses [Jekyll](https://jekyllrb.com/). Jekyll makes a static site: a folder of plain HTML, CSS, and JavaScript files. You can host it on GitHub Pages or on any web server, with no database.
 
@@ -30,15 +30,15 @@ bundle exec jekyll serve
 
 Then open the address that the terminal shows.
 
-Next steps:
+Documentation:
 
-1. [Get started](docs/getting-started.md)
-2. [Write and edit pages](docs/pages.md)
-3. [Change the settings](docs/settings.md)
-4. [Change the colors and fonts](docs/design.md)
-5. [Publish the site](docs/publishing.md)
-6. [Get updates from the template](docs/updating.md)
-7. [Accessibility](docs/accessibility.md)
+- [Accessibility](docs/accessibility.md)
+- [Change the colors and fonts](docs/design.md)
+- [Change the settings](docs/settings.md)
+- [Get started](docs/getting-started.md)
+- [Get updates from the template](docs/updating.md)
+- [Publish the site](docs/publishing.md)
+- [Write and edit pages](docs/pages.md)
 
 ## Credits
 

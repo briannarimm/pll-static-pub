@@ -1,7 +1,6 @@
 ---
 title: "Workers' compensation"
 summary: "Information about workers' compensation."
-order: 80
 last_updated: 2026-12-02
 related:
   - title: "Family and medical leave"

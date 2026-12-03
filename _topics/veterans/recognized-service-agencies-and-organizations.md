@@ -1,7 +1,6 @@
 ---
 title: "Recognized service agencies and organizations"
 summary: "Information about recognized service agencies and organizations."
-order: 30
 last_updated: 2026-12-02
 related:
   - title: "Veterans benefits"

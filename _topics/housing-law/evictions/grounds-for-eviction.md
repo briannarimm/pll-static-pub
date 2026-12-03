@@ -1,7 +1,6 @@
 ---
 title: "Grounds for eviction"
 summary: "Information about grounds for eviction."
-order: 20
 last_updated: 2026-12-02
 related:
   - title: "Eviction hearings / rent court"

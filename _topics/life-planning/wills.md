@@ -1,7 +1,6 @@
 ---
 title: "Wills"
 summary: "Information about wills."
-order: 20
 last_updated: 2026-12-02
 related:
   - title: "Advance directives / living wills"

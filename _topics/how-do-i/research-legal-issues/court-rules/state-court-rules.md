@@ -1,7 +1,6 @@
 ---
 title: "[State] court rules"
 summary: "Information about [State] court rules."
-order: 20
 last_updated: 2026-12-02
 related:
   - title: "Federal court rules"

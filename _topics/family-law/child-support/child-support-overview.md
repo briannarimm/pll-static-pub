@@ -1,7 +1,6 @@
 ---
 title: "Child support overview"
 summary: "Information about child support overview."
-order: 10
 last_updated: 2026-12-02
 related:
   - title: "[State] child support guidelines"

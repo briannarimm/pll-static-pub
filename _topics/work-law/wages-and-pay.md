@@ -1,7 +1,6 @@
 ---
 title: "Wages and pay"
 summary: "Information about wages and pay."
-order: 50
 last_updated: 2026-12-02
 related:
   - title: "Breaks"

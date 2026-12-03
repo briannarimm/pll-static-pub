@@ -1,7 +1,6 @@
 ---
 title: "Appeals"
 summary: "Information about appeals."
-order: 50
 last_updated: 2026-12-02
 related:
   - title: "Discovery and evidence"

@@ -1,7 +1,6 @@
 ---
 title: "Name change: adult"
 summary: "Information about name change: adult."
-order: 30
 last_updated: 2026-12-02
 related:
   - title: "Paternity / parentage"

@@ -1,7 +1,6 @@
 ---
 title: "Criminal elder abuse"
 summary: "Information about criminal elder abuse."
-order: 10
 last_updated: 2026-12-02
 related:
   - title: "Civil elder abuse relief"
@@ -19,6 +18,6 @@ This is a starter page. Replace each writing prompt with your own text. Then del
 > **Writing prompt:** In two or three sentences, introduce criminal elder abuse. Say which page below a reader should start with.
 {: .pll-prompt}
 
-> **Writing prompt:** The list of pages below updates automatically.
+> **Writing prompt:** The list of pages below updates automatically, in alphabetical order.
 {: .pll-prompt}
 

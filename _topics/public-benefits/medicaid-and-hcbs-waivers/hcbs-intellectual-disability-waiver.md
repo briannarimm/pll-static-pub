@@ -1,7 +1,6 @@
 ---
 title: "HCBS intellectual disability waiver"
 summary: "Information about HCBS intellectual disability waiver."
-order: 50
 last_updated: 2026-12-02
 related:
   - title: "HCBS brain injury waiver"

@@ -1,7 +1,6 @@
 ---
 title: "Unfair trade practices in insurance"
 summary: "Information about unfair trade practices in insurance."
-order: 30
 last_updated: 2026-12-02
 related:
   - title: "Automobile insurance"

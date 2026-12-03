@@ -1,7 +1,6 @@
 ---
 title: "Election challengers and watchers"
 summary: "Information about election challengers and watchers."
-order: 60
 last_updated: 2026-12-02
 related:
   - title: "Voting after a criminal conviction"

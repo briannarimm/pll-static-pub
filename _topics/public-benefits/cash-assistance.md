@@ -1,7 +1,6 @@
 ---
 title: "Cash assistance"
 summary: "Information about cash assistance."
-order: 40
 last_updated: 2026-12-02
 related:
   - title: "Disability assistance (state)"

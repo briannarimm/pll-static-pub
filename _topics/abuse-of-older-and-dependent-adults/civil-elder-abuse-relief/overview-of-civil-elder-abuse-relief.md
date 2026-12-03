@@ -1,7 +1,6 @@
 ---
 title: "Overview of civil elder abuse relief"
 summary: "Information about overview of civil elder abuse relief."
-order: 10
 last_updated: 2026-12-02
 related:
   - title: "Who can ask for help under the civil elder abuse law?"

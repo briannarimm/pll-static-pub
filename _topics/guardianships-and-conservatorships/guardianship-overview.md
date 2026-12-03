@@ -1,7 +1,6 @@
 ---
 title: "Guardianship overview"
 summary: "Information about guardianship overview."
-order: 10
 last_updated: 2026-12-02
 related:
   - title: "Adult guardianship"

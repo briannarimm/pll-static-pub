@@ -1,7 +1,6 @@
 ---
 title: "Overview of Medicaid"
 summary: "Information about overview of Medicaid."
-order: 10
 last_updated: 2026-12-02
 related:
   - title: "HCBS elderly waiver"

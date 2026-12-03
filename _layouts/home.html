@@ -22,16 +22,10 @@ layout: default
         <section class="pll-card" aria-labelledby="card-topics">
           <h2 id="card-topics">{{ h.topics_title | default: "Research Topics" }}</h2>
           <ul class="pll-buttons">
-            {%- assign shown = 0 %}
+            {%- include featured-topics.html %}
             {%- assign max = h.topic_buttons | default: 3 %}
-            {%- for slug in site.data.navigation.featured_topics %}
-            {%- if shown >= max %}{% break %}{% endif %}
-            {%- assign furl = "/topics/" | append: slug | append: "/" %}
-            {%- assign fdoc = site.topics | where: "url", furl | first %}
-            {%- if fdoc %}
+            {%- for fdoc in featured_docs limit: max %}
             <li><a class="pll-btn" href="{{ fdoc.url | relative_url }}">{{ fdoc.nav_title | default: fdoc.title }}</a></li>
-            {%- assign shown = shown | plus: 1 %}
-            {%- endif %}
             {%- endfor %}
             <li><a class="pll-btn pll-btn--outline" href="{{ '/topics/' | relative_url }}">{{ h.view_all_label | default: "View All Topics" }}</a></li>
           </ul>

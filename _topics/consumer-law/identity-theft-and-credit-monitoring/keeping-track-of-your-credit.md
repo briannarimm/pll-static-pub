@@ -1,7 +1,6 @@
 ---
 title: "Keeping track of your credit"
 summary: "Information about keeping track of your credit."
-order: 30
 last_updated: 2026-12-02
 related:
   - title: "Steps to take if you have been a victim of identity theft"

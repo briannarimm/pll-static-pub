@@ -1,7 +1,6 @@
 ---
 title: "What is case law?"
 summary: "What is case law?"
-order: 10
 last_updated: 2026-12-02
 related:
   - title: "[State] case law"

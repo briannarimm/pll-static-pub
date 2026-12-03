@@ -1,7 +1,6 @@
 ---
 title: "Introduction to evictions in [State]"
 summary: "Information about introduction to evictions in [State]."
-order: 10
 last_updated: 2026-12-02
 related:
   - title: "Grounds for eviction"

@@ -1,7 +1,6 @@
 ---
 title: "Judgments"
 summary: "Information about judgments, including collecting, enforcing, garnishment."
-order: 80
 last_updated: 2026-12-02
 related:
   - title: "Prepare for court"

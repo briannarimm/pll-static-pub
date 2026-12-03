@@ -11,7 +11,8 @@
   <section class="pll-sidebar__block">
     <h2>{{ sb.related_title | default: "Related Pages" }}</h2>
     <ul class="pll-related">
-      {%- for r in page.related %}
+      {%- assign related_sorted = page.related | sort_natural: "title" %}
+      {%- for r in related_sorted %}
       {%- assign rfirst = r.url | slice: 0, 1 %}
       <li><a href="{% if rfirst == '/' %}{{ r.url | relative_url }}{% else %}{{ r.url }}{% endif %}">{{ r.title }}</a></li>
       {%- endfor %}

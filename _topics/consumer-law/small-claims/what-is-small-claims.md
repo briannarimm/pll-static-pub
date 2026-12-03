@@ -1,7 +1,6 @@
 ---
 title: "What is \"small claims\"?"
 summary: "What is \"small claims\"?"
-order: 10
 last_updated: 2026-12-02
 related:
   - title: "Bringing a small claims action or responding to a small claims action"

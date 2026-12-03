@@ -1,7 +1,6 @@
 ---
 title: "Elder abuse"
 summary: "Information about elder abuse."
-order: 20
 last_updated: 2026-12-02
 related:
   - title: "Financial exploitation"

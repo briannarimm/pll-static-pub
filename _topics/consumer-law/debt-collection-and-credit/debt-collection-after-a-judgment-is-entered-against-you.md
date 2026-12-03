@@ -1,7 +1,6 @@
 ---
 title: "Debt collection after a judgment is entered against you"
 summary: "Information about debt collection after a judgment is entered against you."
-order: 30
 last_updated: 2026-12-02
 related:
   - title: "The debtor's exam process"

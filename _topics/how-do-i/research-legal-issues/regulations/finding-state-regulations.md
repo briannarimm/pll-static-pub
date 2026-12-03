@@ -1,7 +1,6 @@
 ---
 title: "Finding [State] regulations"
 summary: "Information about finding [State] regulations."
-order: 20
 last_updated: 2026-12-02
 related:
   - title: "Finding federal regulations"

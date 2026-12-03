@@ -1,7 +1,6 @@
 ---
 title: "Introduction to work law"
 summary: "Information about introduction to work law."
-order: 10
 last_updated: 2026-12-02
 related:
   - title: "Government agencies for work law"

@@ -1,7 +1,6 @@
 ---
 title: "Managed care ombudsman program"
 summary: "Information about managed care ombudsman program."
-order: 90
 last_updated: 2026-12-02
 related:
   - title: "Medicaid estate recovery"

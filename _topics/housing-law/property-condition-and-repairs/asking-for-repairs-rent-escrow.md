@@ -1,7 +1,6 @@
 ---
 title: "Asking for repairs / rent escrow"
 summary: "Information about asking for repairs / rent escrow."
-order: 30
 last_updated: 2026-12-02
 related:
   - title: "Lead paint"

@@ -1,7 +1,6 @@
 ---
 title: "Roommates and co-signing a lease"
 summary: "Information about roommates and co-signing a lease."
-order: 20
 last_updated: 2026-12-02
 related:
   - title: "Ending a lease"

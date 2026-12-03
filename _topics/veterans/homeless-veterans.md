@@ -1,7 +1,6 @@
 ---
 title: "Homeless veterans"
 summary: "Information about homeless veterans."
-order: 70
 last_updated: 2026-12-02
 related:
   - title: "Advance directives for veterans"

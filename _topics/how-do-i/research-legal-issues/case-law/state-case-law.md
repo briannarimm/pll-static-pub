@@ -1,7 +1,6 @@
 ---
 title: "[State] case law"
 summary: "Information about [State] case law."
-order: 20
 last_updated: 2026-12-02
 related:
   - title: "Federal case law"

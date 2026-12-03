@@ -1,7 +1,6 @@
 ---
 title: "Selling a vehicle"
 summary: "Information about selling a vehicle."
-order: 20
 last_updated: 2026-12-02
 related:
   - title: "Buying a vehicle"

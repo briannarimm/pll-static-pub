@@ -1,7 +1,6 @@
 ---
 title: "[State] child support guidelines"
 summary: "Information about [State] child support guidelines."
-order: 20
 last_updated: 2026-12-02
 related:
   - title: "Modifying child support"

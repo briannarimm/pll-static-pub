@@ -1,7 +1,6 @@
 ---
 title: "Buying a home"
 summary: "Information about buying a home."
-order: 10
 last_updated: 2026-12-02
 related:
   - title: "Home improvement and contractors"

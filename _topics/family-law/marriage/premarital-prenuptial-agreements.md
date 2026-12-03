@@ -1,7 +1,6 @@
 ---
 title: "Premarital (Prenuptial) agreements"
 summary: "Information about premarital (Prenuptial) agreements."
-order: 20
 last_updated: 2026-12-02
 related:
   - title: "Common law marriage"

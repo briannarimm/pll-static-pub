@@ -1,7 +1,6 @@
 ---
 title: "Other education topics"
 summary: "Information about other education topics."
-order: 30
 last_updated: 2026-12-02
 related:
   - title: "School enrollment"

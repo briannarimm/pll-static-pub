@@ -1,7 +1,6 @@
 ---
 title: "HCBS physical disability waiver"
 summary: "Information about HCBS physical disability waiver."
-order: 70
 last_updated: 2026-12-02
 related:
   - title: "HCBS children's mental health waiver"

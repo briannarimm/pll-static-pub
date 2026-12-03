@@ -1,7 +1,6 @@
 ---
 title: "Adoption"
 summary: "Information about adoption."
-order: 90
 last_updated: 2026-12-02
 related:
   - title: "Adoption: the court process"

@@ -1,7 +1,6 @@
 ---
 title: "How can i access ordinances?"
 summary: "How can i access ordinances?"
-order: 20
 last_updated: 2026-12-02
 related:
   - title: "What is an ordinance?"

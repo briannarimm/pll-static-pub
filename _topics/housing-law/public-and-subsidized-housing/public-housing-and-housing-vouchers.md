@@ -1,7 +1,6 @@
 ---
 title: "Public housing and housing vouchers"
 summary: "Information about public housing and housing vouchers."
-order: 20
 last_updated: 2026-12-02
 related:
   - title: "Regional and local housing authorities"

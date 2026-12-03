@@ -1,7 +1,6 @@
 ---
 title: "Appealing a small claims decision"
 summary: "Information about appealing a small claims decision."
-order: 30
 last_updated: 2026-12-02
 related:
   - title: "Collecting a small claims judgment"

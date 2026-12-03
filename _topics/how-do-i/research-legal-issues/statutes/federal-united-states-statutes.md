@@ -1,7 +1,6 @@
 ---
 title: "Federal (United States) statutes"
 summary: "Information about federal (United States) statutes."
-order: 30
 last_updated: 2026-12-02
 related:
   - title: "Legislative history"

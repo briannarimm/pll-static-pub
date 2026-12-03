@@ -1,7 +1,6 @@
 ---
 title: "Do-not-resuscitate orders"
 summary: "Information about do-not-resuscitate orders."
-order: 40
 last_updated: 2026-12-02
 related:
   - title: "Physician orders for scope of treatment (POST)"

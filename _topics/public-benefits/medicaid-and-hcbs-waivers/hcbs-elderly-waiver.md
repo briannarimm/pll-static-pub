@@ -1,7 +1,6 @@
 ---
 title: "HCBS elderly waiver"
 summary: "Information about HCBS elderly waiver."
-order: 20
 last_updated: 2026-12-02
 related:
   - title: "HCBS health and disability waiver"

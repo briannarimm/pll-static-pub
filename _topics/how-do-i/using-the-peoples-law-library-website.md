@@ -1,7 +1,6 @@
 ---
 title: "Use the People's Law Library Website"
 summary: "Information about use the People's Law Library Website."
-order: 20
 last_updated: 2026-12-02
 related:
   - title: "Find a Lawyer"

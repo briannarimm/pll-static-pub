@@ -1,7 +1,6 @@
 ---
 title: "Youth employment and work permits"
 summary: "Information about youth employment and work permits."
-order: 150
 last_updated: 2026-12-02
 related:
   - title: "Other employment topics"

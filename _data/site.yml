@@ -38,7 +38,7 @@ home:
   welcome_text: |
     The People's Law Library gives free legal information to the public. Start with a topic, or search for a word or phrase.
   topics_title: Research Topics
-  topic_buttons: 3
+  topic_buttons: 3       # how many featured topics to show as buttons, A to Z
   view_all_label: View All Topics
   ask_title: Ask Us
   ask_text: |

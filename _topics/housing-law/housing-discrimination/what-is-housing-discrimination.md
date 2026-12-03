@@ -1,7 +1,6 @@
 ---
 title: "What is housing discrimination?"
 summary: "What is housing discrimination?"
-order: 10
 last_updated: 2026-12-02
 related:
   - title: "Who is protected from housing discrimination?"

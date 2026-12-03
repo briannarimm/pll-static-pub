@@ -1,7 +1,6 @@
 ---
 title: "What does the civil elder abuse law cover?"
 summary: "What does the civil elder abuse law cover?"
-order: 30
 last_updated: 2026-12-02
 related:
   - title: "What kind of help can the law provide to victims of elder abuse?"

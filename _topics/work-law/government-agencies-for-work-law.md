@@ -1,7 +1,6 @@
 ---
 title: "Government agencies for work law"
 summary: "Information about government agencies for work law."
-order: 20
 last_updated: 2026-12-02
 related:
   - title: "Employment discrimination"

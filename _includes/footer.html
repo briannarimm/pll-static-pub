@@ -21,7 +21,8 @@
       {%- endfor %}
       {%- if f.links and f.links.size > 0 %}
       <ul class="pll-footer__links">
-        {%- for l in f.links %}
+        {%- assign links_sorted = f.links | sort_natural: "title" %}
+        {%- for l in links_sorted %}
         {%- assign lfirst = l.url | slice: 0, 1 %}
         <li><a href="{% if lfirst == '/' %}{{ l.url | relative_url }}{% else %}{{ l.url }}{% endif %}">{{ l.title }}</a></li>
         {%- endfor %}

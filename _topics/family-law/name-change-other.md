@@ -1,7 +1,6 @@
 ---
 title: "Name change: other"
 summary: "Information about name change: other, including marriage/divorce, objecting, FAQ."
-order: 190
 last_updated: 2026-12-02
 related:
   - title: "Other family law topics"

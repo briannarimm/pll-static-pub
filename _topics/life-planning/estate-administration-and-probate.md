@@ -1,7 +1,6 @@
 ---
 title: "Estate administration and probate"
 summary: "Information about estate administration and probate."
-order: 80
 last_updated: 2026-12-02
 related:
   - title: "Estate planning"

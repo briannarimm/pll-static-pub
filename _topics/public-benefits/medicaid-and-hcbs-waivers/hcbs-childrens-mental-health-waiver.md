@@ -1,7 +1,6 @@
 ---
 title: "HCBS children's mental health waiver"
 summary: "Information about HCBS children's mental health waiver."
-order: 80
 last_updated: 2026-12-02
 related:
   - title: "Managed care ombudsman program"

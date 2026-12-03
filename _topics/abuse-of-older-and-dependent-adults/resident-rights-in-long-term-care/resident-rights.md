@@ -1,7 +1,6 @@
 ---
 title: "Resident rights"
 summary: "Information about resident rights."
-order: 10
 last_updated: 2026-12-02
 related:
   - title: "Long term care ombudsman"

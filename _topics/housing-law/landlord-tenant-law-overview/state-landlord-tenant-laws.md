@@ -1,7 +1,6 @@
 ---
 title: "[State] landlord-tenant laws"
 summary: "Information about [State] landlord-tenant laws."
-order: 10
 last_updated: 2026-12-02
 related:
   - title: "Landlord rights and duties"

@@ -1,7 +1,6 @@
 ---
 title: "Legal options for victims"
 summary: "Information about legal options for victims."
-order: 10
 last_updated: 2026-12-02
 related:
   - title: "Non-legal support"

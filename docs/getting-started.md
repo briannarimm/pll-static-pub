@@ -1,6 +1,5 @@
 ---
 title: Get started
-order: 2
 summary: Install the tools and see the site on your computer.
 ---
 
@@ -65,7 +64,7 @@ If `bundle install` tries to install `github-pages` version 15 or `jekyll` versi
    bundle exec jekyll serve
    ```
 
-4. Open the address that the terminal shows, such as `http://127.0.0.1:4000/pll-static-pub/`.
+4. Open the address that the terminal shows, such as `http://127.0.0.1:4000/`.
 5. When you save a file, the preview updates in a few seconds. Reload the page to see the change. If you change `_config.yml`, stop the preview (press Ctrl+C) and start it again.
 
 ## Make the site yours

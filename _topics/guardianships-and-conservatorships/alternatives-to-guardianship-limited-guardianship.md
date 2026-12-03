@@ -1,7 +1,6 @@
 ---
 title: "Alternatives to guardianship / limited guardianship"
 summary: "Information about alternatives to guardianship / limited guardianship."
-order: 70
 last_updated: 2026-12-02
 related:
   - title: "Minor guardianship"

@@ -1,7 +1,6 @@
 ---
 title: "Ending a mobile home lease"
 summary: "Information about ending a mobile home lease."
-order: 20
 last_updated: 2026-12-02
 related:
   - title: "The relationship between the mobile home landlord and tenant"

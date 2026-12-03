@@ -1,7 +1,6 @@
 ---
 title: "Tenant rights and duties"
 summary: "Information about tenant rights and duties."
-order: 30
 last_updated: 2026-12-02
 related:
   - title: "Landlord rights and duties"

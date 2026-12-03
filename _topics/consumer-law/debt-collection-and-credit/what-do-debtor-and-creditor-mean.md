@@ -1,7 +1,6 @@
 ---
 title: "What do debtor and creditor mean?"
 summary: "What do debtor and creditor mean?"
-order: 10
 last_updated: 2026-12-02
 related:
   - title: "Legal protections from debt collectors"

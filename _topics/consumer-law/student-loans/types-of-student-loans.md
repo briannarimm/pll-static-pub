@@ -1,7 +1,6 @@
 ---
 title: "Types of student loans"
 summary: "Information about types of student loans."
-order: 10
 last_updated: 2026-12-02
 related:
   - title: "Student loan repayment options"

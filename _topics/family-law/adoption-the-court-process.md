@@ -1,7 +1,6 @@
 ---
 title: "Adoption: the court process"
 summary: "Information about adoption: the court process."
-order: 100
 last_updated: 2026-12-02
 related:
   - title: "Adoption: birth parents"

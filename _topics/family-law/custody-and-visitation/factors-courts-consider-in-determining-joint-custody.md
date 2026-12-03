@@ -1,7 +1,6 @@
 ---
 title: "Factors courts consider in determining joint custody"
 summary: "Information about factors courts consider in determining joint custody."
-order: 30
 last_updated: 2026-12-02
 related:
   - title: "Enforcing custody and visitation orders"

@@ -1,6 +1,5 @@
 ---
 title: Change the colors and fonts
-order: 5
 summary: Make the site match your organization, and keep the text easy to read.
 ---
 

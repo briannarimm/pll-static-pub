@@ -1,7 +1,6 @@
 ---
 title: "Books"
 summary: "Information about books."
-order: 10
 last_updated: 2026-12-02
 related:
   - title: "Journal articles"

@@ -1,7 +1,6 @@
 ---
 title: "Workplace health and safety"
 summary: "Information about workplace health and safety."
-order: 70
 last_updated: 2026-12-02
 related:
   - title: "Workers' compensation"

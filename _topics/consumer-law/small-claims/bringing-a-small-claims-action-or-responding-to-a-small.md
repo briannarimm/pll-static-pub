@@ -1,7 +1,6 @@
 ---
 title: "Bringing a small claims action or responding to a small claims action"
 summary: "Information about bringing a small claims action or responding to a small claims action."
-order: 20
 last_updated: 2026-12-02
 related:
   - title: "Appealing a small claims decision"

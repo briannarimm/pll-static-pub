@@ -1,7 +1,6 @@
 ---
 title: "Local housing laws (county/city)"
 summary: "Information about local housing laws (county/city)."
-order: 100
 last_updated: 2026-12-02
 related:
   - title: "Sale or conversion of rented property"

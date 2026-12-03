@@ -1,7 +1,6 @@
 ---
 title: "No contact orders in elder abuse cases"
 summary: "Information about no contact orders in elder abuse cases."
-order: 60
 last_updated: 2026-12-02
 related:
   - title: "Reporting elder abuse and filing criminal charges"

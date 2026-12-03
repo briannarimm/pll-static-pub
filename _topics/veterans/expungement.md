@@ -1,7 +1,6 @@
 ---
 title: "Expungement"
 summary: "Information about expungement."
-order: 90
 last_updated: 2026-12-02
 related:
   - title: "Servicemembers and military legal issues"

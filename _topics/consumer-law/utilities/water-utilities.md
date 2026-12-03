@@ -1,7 +1,6 @@
 ---
 title: "Water utilities"
 summary: "Information about water utilities."
-order: 20
 last_updated: 2026-12-02
 related:
   - title: "Telephone and internet"

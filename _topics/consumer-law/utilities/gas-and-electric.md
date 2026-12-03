@@ -1,7 +1,6 @@
 ---
 title: "Gas and electric"
 summary: "Information about gas and electric."
-order: 10
 last_updated: 2026-12-02
 related:
   - title: "Water utilities"

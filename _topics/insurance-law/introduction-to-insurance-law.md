@@ -1,7 +1,6 @@
 ---
 title: "Introduction to insurance law"
 summary: "Information about introduction to insurance law."
-order: 10
 last_updated: 2026-12-02
 related:
   - title: "Insurance information resources"

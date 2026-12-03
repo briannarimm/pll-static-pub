@@ -1,7 +1,6 @@
 ---
 title: "Spousal support / alimony"
 summary: "Information about spousal support / alimony."
-order: 160
 last_updated: 2026-12-02
 related:
   - title: "Annulment"

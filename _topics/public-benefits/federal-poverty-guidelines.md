@@ -1,7 +1,6 @@
 ---
 title: "Federal poverty guidelines"
 summary: "Information about federal poverty guidelines."
-order: 60
 last_updated: 2026-12-02
 related:
   - title: "Food assistance"

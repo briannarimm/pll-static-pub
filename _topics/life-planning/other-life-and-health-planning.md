@@ -1,7 +1,6 @@
 ---
 title: "Other life and health planning"
 summary: "Information about other life and health planning."
-order: 100
 last_updated: 2026-12-02
 related:
   - title: "Other wills and estates topics"

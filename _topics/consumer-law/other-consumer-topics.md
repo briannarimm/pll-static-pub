@@ -1,7 +1,6 @@
 ---
 title: "Other consumer topics"
 summary: "Information about other consumer topics."
-order: 90
 last_updated: 2026-12-02
 related:
   - title: "Driving, licenses and traffic"

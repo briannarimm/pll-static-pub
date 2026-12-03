@@ -1,7 +1,6 @@
 ---
 title: "Establishing a minor guardianship"
 summary: "Information about establishing a minor guardianship."
-order: 90
 last_updated: 2026-12-02
 related:
   - title: "Guardian reporting requirements and powers (minors)"

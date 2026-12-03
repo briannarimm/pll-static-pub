@@ -1,7 +1,6 @@
 ---
 title: "Accessing subscription legal research resources"
 summary: "Information about accessing subscription legal research resources."
-order: 10
 last_updated: 2026-12-02
 related:
   - title: "Getting help from librarians"

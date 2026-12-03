@@ -1,7 +1,6 @@
 ---
 title: "Guardian reporting requirements and powers (adults)"
 summary: "Information about guardian reporting requirements and powers (adults)."
-order: 50
 last_updated: 2026-12-02
 related:
   - title: "Rights of the protected person"

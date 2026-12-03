@@ -1,7 +1,6 @@
 ---
 title: "Minor conservatorships"
 summary: "Information about minor conservatorships."
-order: 40
 last_updated: 2026-12-02
 related:
   - title: "Guardian reporting requirements and powers (adults)"

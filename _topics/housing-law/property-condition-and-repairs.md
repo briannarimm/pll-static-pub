@@ -1,7 +1,6 @@
 ---
 title: "Property condition and repairs"
 summary: "Information about property condition and repairs."
-order: 50
 last_updated: 2026-12-02
 related:
   - title: "Evictions"
@@ -19,6 +18,6 @@ This is a starter page. Replace each writing prompt with your own text. Then del
 > **Writing prompt:** In two or three sentences, introduce property condition and repairs. Say which page below a reader should start with.
 {: .pll-prompt}
 
-> **Writing prompt:** The list of pages below updates automatically.
+> **Writing prompt:** The list of pages below updates automatically, in alphabetical order.
 {: .pll-prompt}
 

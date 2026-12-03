@@ -1,7 +1,6 @@
 ---
 title: "Advance directives / living wills"
 summary: "Information about advance directives / living wills."
-order: 30
 last_updated: 2026-12-02
 related:
   - title: "Do-not-resuscitate orders"

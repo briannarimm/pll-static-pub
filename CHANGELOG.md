@@ -4,6 +4,12 @@ This file lists the changes to the template. When a change adds a setting, the e
 
 To copy template changes into your site, see [docs/updating.md](docs/updating.md).
 
+## 1.1.0 – 2026-12-02
+
+- Every list is now in alphabetical order by title: "In this section" lists, dropdown menus, featured topics, the home page topic buttons, the Research Topics page, the documentation menu, Related Pages in the sidebar, footer links, and "See also" links in the glossary.
+- `scripts/update-from-template.sh` now keeps your own `CNAME` file (custom domain).
+- Removed the `order` front matter setting. You can delete `order:` lines from your pages. The site ignores them.
+
 ## 1.0.1 – 2026-12-02
 
 - `Gemfile` now requires `github-pages` version 233. Bundler can no longer fall back to a very old version.
