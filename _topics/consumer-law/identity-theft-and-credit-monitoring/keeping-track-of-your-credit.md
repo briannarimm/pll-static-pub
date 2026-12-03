@@ -3,8 +3,8 @@ title: "Keeping track of your credit"
 summary: "Information about keeping track of your credit."
 last_updated: 2026-12-02
 related:
-  - title: "Steps to take if you have been a victim of identity theft"
-    url: /topics/consumer-law/identity-theft-and-credit-monitoring/steps-to-take-if-you-have-been-a-victim-of-identity-theft/
+  - title: "Identity theft victims"
+    url: /topics/consumer-law/identity-theft-and-credit-monitoring/identity-theft-victims/
   - title: "Identity theft"
     url: /topics/consumer-law/identity-theft-and-credit-monitoring/identity-theft/
 source_models:
@@ -22,11 +22,6 @@ This is a starter page. Replace each writing prompt with your own text. Then del
 ## What the law says
 
 > **Writing prompt:** Summarize the main [State] laws, court rules, or federal laws that apply. Link to each statute or rule. Say when you last checked the law.
-{: .pll-prompt}
-
-## Steps to take
-
-> **Writing prompt:** List the steps a person usually takes, in order. Give deadlines and costs if they apply.
 {: .pll-prompt}
 
 ## Forms and court resources

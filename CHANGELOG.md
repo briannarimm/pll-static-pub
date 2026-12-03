@@ -4,6 +4,10 @@ This file lists the changes to the template. When a change adds a setting, the e
 
 To copy template changes into your site, see [docs/updating.md](docs/updating.md).
 
+## 1.2.0 – 2026-12-03
+
+- Removed the "Steps to take" section from the starter pages. Step-by-step instructions come too close to legal advice.
+
 ## 1.1.0 – 2026-12-02
 
 - Every list is now in alphabetical order by title: "In this section" lists, dropdown menus, featured topics, the home page topic buttons, the Research Topics page, the documentation menu, Related Pages in the sidebar, footer links, and "See also" links in the glossary.
