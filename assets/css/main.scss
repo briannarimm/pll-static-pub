@@ -1,0 +1,65 @@
+---
+---
+{%- assign t = site.data.theme -%}
+{%- assign c = t.colors -%}
+{%- assign fo = t.fonts -%}
+{%- for f in t.font_files %}
+@font-face {
+  font-family: "{{ f.family }}";
+  src: url("{{ f.file | prepend: '/assets/fonts/' | relative_url }}") format("woff2");
+  font-weight: {{ f.weight | default: "400" }};
+  font-style: {{ f.style | default: "normal" }};
+  font-display: swap;
+}
+{%- endfor %}
+
+:root {
+  --pll-page-bg: {{ c.page_bg | default: "#FFFFFF" }};
+  --pll-text: {{ c.text | default: "#212529" }};
+  --pll-heading: {{ c.heading | default: "#111111" }};
+  --pll-muted-text: {{ c.muted_text | default: "#444444" }};
+  --pll-link: {{ c.link | default: "#1F4E79" }};
+  --pll-link-hover: {{ c.link_hover | default: "#111111" }};
+  --pll-rule: {{ c.rule | default: "#DDDDDD" }};
+  --pll-accent: {{ c.accent | default: "#D9D9D9" }};
+  --pll-accent-text: {{ c.accent_text | default: "#111111" }};
+  --pll-tint: {{ c.tint | default: "#F5F5F5" }};
+  --pll-tint-text: {{ c.tint_text | default: "#111111" }};
+  --pll-tint-link: {{ c.tint_link | default: c.link | default: "#1F4E79" }};
+  --pll-masthead-bg: {{ c.masthead_bg | default: "#FFFFFF" }};
+  --pll-masthead-text: {{ c.masthead_text | default: "#111111" }};
+  --pll-nav-bg: {{ c.nav_bg | default: "#222222" }};
+  --pll-nav-text: {{ c.nav_text | default: "#FFFFFF" }};
+  --pll-nav-active: {{ c.nav_active | default: "#D9D9D9" }};
+  --pll-search-bg: {{ c.search_bg | default: "#333333" }};
+  --pll-search-border: {{ c.search_border | default: "#666666" }};
+  --pll-search-text: {{ c.search_text | default: "#FFFFFF" }};
+  --pll-menu-bg: {{ c.menu_bg | default: "#FFFFFF" }};
+  --pll-menu-text: {{ c.menu_text | default: "#111111" }};
+  --pll-menu-hover-bg: {{ c.menu_hover_bg | default: "#EEEEEE" }};
+  --pll-menu-border: {{ c.menu_border | default: c.accent | default: "#D9D9D9" }};
+  --pll-hero-bg: {{ c.hero_bg | default: "#333333" }};
+  --pll-hero-overlay: {{ c.hero_overlay | default: "rgba(0,0,0,.15)" }};
+  --pll-card-bg: {{ c.card_bg | default: "#222222" }};
+  --pll-card-text: {{ c.card_text | default: "#FFFFFF" }};
+  --pll-card-accent: {{ c.card_accent | default: "#D9D9D9" }};
+  --pll-footer-bg: {{ c.footer_bg | default: "#222222" }};
+  --pll-footer-text: {{ c.footer_text | default: "#FFFFFF" }};
+  --pll-footer-link: {{ c.footer_link | default: "#FFFFFF" }};
+  --pll-focus: {{ c.focus | default: "#111111" }};
+  --pll-focus-on-dark: {{ c.focus_on_dark | default: "#FFFFFF" }};
+  --pll-exit-bg: {{ c.quick_exit_bg | default: "#B00020" }};
+  --pll-exit-text: {{ c.quick_exit_text | default: "#FFFFFF" }};
+  --pll-prompt-bg: {{ c.prompt_bg | default: "#F5F5F5" }};
+  --pll-prompt-border: {{ c.prompt_border | default: "#444444" }};
+  --pll-font-body: {{ fo.body | default: '"Open Sans", Tahoma, Arial, sans-serif' }};
+  --pll-font-heading: {{ fo.heading | default: 'Georgia, "Times New Roman", serif' }};
+  --pll-font-ui: {{ fo.ui | default: 'Arial, Helvetica, sans-serif' }};
+  --pll-font-hero: {{ fo.hero | default: '"Open Sans", Tahoma, Arial, sans-serif' }};
+  --pll-ui-transform: {{ t.ui_text_transform | default: "uppercase" }};
+  --pll-width: {{ t.layout.content_width | default: "1140px" }};
+  --pll-sidebar-width: {{ t.layout.sidebar_width | default: "300px" }};
+  --pll-list-style: {{ t.list_style | default: "disc" }};
+}
+
+@import "pll";

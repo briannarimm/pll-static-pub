@@ -1,0 +1,59 @@
+# Jekyll settings. Restart "bundle exec jekyll serve" after you change this file.
+
+title: People's Law Library
+description: Free legal information for the public.
+lang: en-US
+
+# No GitHub Pages theme. This site has its own layouts.
+theme: null
+
+# Where the site lives.
+#   url: the address of the server, with no slash at the end.
+#   baseurl: the folder the site is in on that server, or "" for the top level.
+url: "https://briannarimm.github.io"
+baseurl: "/pll-static-pub"
+
+permalink: pretty
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  auto_ids: true
+  hard_wrap: false
+
+collections:
+  topics:
+    output: true
+    permalink: /topics/:path/
+
+defaults:
+  - scope:
+      path: ""
+      type: topics
+    values:
+      layout: topic
+  - scope:
+      path: ""
+    values:
+      layout: page
+  - scope:
+      path: "docs"
+    values:
+      layout: docs
+
+plugins:
+  - jekyll-sitemap
+
+exclude:
+  - assets/brand/README.txt
+  - NOTICE
+  - README.md
+  - CHANGELOG.md
+  - LICENSE
+  - LICENSE-CONTENT
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - .bundle
+  - node_modules
+  - scripts

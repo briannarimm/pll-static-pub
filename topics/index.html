@@ -1,0 +1,18 @@
+---
+title: Research Topics
+nav_title: Research Topics
+summary: Browse every legal topic in this library.
+sidebar: false
+---
+{%- assign tops = site.topics | where_exp: "d", "d.url != nil" | sort: "order", "last" %}
+<ul class="pll-topic-grid">
+  {%- for d in tops %}
+  {%- assign dd = d.url | split: "/" | size %}
+  {%- if dd == 3 %}
+  <li>
+    <a href="{{ d.url | relative_url }}">{{ d.title }}</a>
+    {%- if d.summary %}<p>{{ d.summary }}</p>{% endif %}
+  </li>
+  {%- endif %}
+  {%- endfor %}
+</ul>

@@ -1,0 +1,24 @@
+---
+layout: default
+---
+<div class="pll-wrap">
+  {% include breadcrumbs.html %}
+</div>
+<div class="pll-wrap pll-body pll-body--sidebar pll-body--docs">
+  <main id="main" class="pll-main" tabindex="-1">
+    <h1 class="pll-title"><span>{{ page.title }}</span></h1>
+    <div class="pll-content">
+      {{ content }}
+    </div>
+  </main>
+  <nav class="pll-sidebar pll-docsnav" aria-label="Documentation">
+    <h2>{{ site.data.site.docs_nav_title | default: "Documentation" }}</h2>
+    <ul class="pll-related">
+      {%- assign docs = site.pages | where_exp: "p", "p.url contains '/docs/'" | sort: "order", "last" %}
+      {%- for d in docs %}
+      <li><a href="{{ d.url | relative_url }}"{% if d.url == page.url %} aria-current="page"{% endif %}>{{ d.title }}</a></li>
+      {%- endfor %}
+    </ul>
+  </nav>
+</div>
+{% include page-details.html %}

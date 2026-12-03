@@ -1,0 +1,20 @@
+{%- if page.url != "/" and page.breadcrumbs != false -%}
+{%- assign parts = page.url | split: "/" -%}
+<nav class="pll-breadcrumbs" aria-label="Breadcrumb">
+  <ol>
+    <li><a href="{{ '/' | relative_url }}">{{ site.data.navigation.home_label | default: "Home" }}</a></li>
+    {%- assign prefix = "/" -%}
+    {%- for part in parts -%}
+      {%- if part == "" -%}{%- continue -%}{%- endif -%}
+      {%- assign prefix = prefix | append: part | append: "/" -%}
+      {%- if prefix == page.url -%}{%- break -%}{%- endif -%}
+      {%- assign crumb = site.topics | where: "url", prefix | first -%}
+      {%- unless crumb -%}{%- assign crumb = site.pages | where: "url", prefix | first -%}{%- endunless -%}
+      {%- if crumb %}
+    <li><a href="{{ crumb.url | relative_url }}">{{ crumb.nav_title | default: crumb.title }}</a></li>
+      {%- endif -%}
+    {%- endfor %}
+    <li><a href="{{ page.url | relative_url }}" aria-current="page">{{ page.nav_title | default: page.title }}</a></li>
+  </ol>
+</nav>
+{%- endif -%}

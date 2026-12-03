@@ -1,0 +1,35 @@
+# The main navigation bar. URLs start and end with "/".
+# To add a dropdown menu to an item, use ONE of these:
+#   children_from: /topics/how-do-i/   (lists the pages one level below that page, automatically)
+#   featured_topics: true              (lists the topics in featured_topics below, plus "View all topics")
+#   children:                          (a list you write yourself, each with a title and a url)
+
+label: Site pages
+menu_button_label: Menu
+home_label: Home
+
+main:
+  - title: Home
+    url: /
+  - title: How Do I…
+    url: /topics/how-do-i/
+    children_from: /topics/how-do-i/
+  - title: Research Topics
+    url: /topics/
+    featured_topics: true
+    view_all_label: View all topics
+  - title: Legal Terms Defined
+    url: /glossary/
+  - title: About
+    url: /about/
+    children:
+      - title: Contact Us
+        url: /about/contact/
+
+# Topics for the Research Topics menu and the home page buttons.
+# Use the topic's folder name in _topics. The home page shows the first three.
+featured_topics:
+  - family-law
+  - housing-law
+  - voting-law
+  - consumer-law

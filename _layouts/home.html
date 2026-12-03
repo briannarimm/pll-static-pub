@@ -1,0 +1,54 @@
+---
+layout: default
+---
+{%- assign h = site.data.site.home -%}
+<main id="main" tabindex="-1">
+  <h1 class="pll-vh">{{ site.title }}</h1>
+  <section class="pll-hero{% if h.hero_image and h.hero_image != '' %} pll-hero--image{% endif %}"{% if h.hero_image and h.hero_image != '' %} style="background-image:url('{{ h.hero_image | relative_url }}')"{% endif %}>
+    <div class="pll-wrap">
+      {%- if h.headline %}
+      <p class="pll-hero__headline">
+        {%- for line in h.headline %}<span>{{ line }}</span>{% endfor -%}
+      </p>
+      {%- endif %}
+      <div class="pll-cards">
+        <section class="pll-card" aria-labelledby="card-welcome">
+          <h2 id="card-welcome">{{ h.welcome_title | default: "Welcome" }}</h2>
+          {%- if h.video_embed_url and h.video_embed_url != "" %}
+          <div class="pll-card__video"><iframe src="{{ h.video_embed_url }}" title="{{ h.video_title | default: 'Introduction video' | escape }}" loading="lazy" allowfullscreen></iframe></div>
+          {%- endif %}
+          {%- if h.welcome_text %}{{ h.welcome_text | markdownify }}{% endif %}
+        </section>
+        <section class="pll-card" aria-labelledby="card-topics">
+          <h2 id="card-topics">{{ h.topics_title | default: "Research Topics" }}</h2>
+          <ul class="pll-buttons">
+            {%- assign shown = 0 %}
+            {%- assign max = h.topic_buttons | default: 3 %}
+            {%- for slug in site.data.navigation.featured_topics %}
+            {%- if shown >= max %}{% break %}{% endif %}
+            {%- assign furl = "/topics/" | append: slug | append: "/" %}
+            {%- assign fdoc = site.topics | where: "url", furl | first %}
+            {%- if fdoc %}
+            <li><a class="pll-btn" href="{{ fdoc.url | relative_url }}">{{ fdoc.nav_title | default: fdoc.title }}</a></li>
+            {%- assign shown = shown | plus: 1 %}
+            {%- endif %}
+            {%- endfor %}
+            <li><a class="pll-btn pll-btn--outline" href="{{ '/topics/' | relative_url }}">{{ h.view_all_label | default: "View All Topics" }}</a></li>
+          </ul>
+        </section>
+        <section class="pll-card pll-card--text" aria-labelledby="card-ask">
+          <h2 id="card-ask">{{ h.ask_title | default: "Ask Us" }}</h2>
+          {%- assign md_base = "](" | append: site.baseurl | append: "/" %}
+          {{ h.ask_text | replace: '](/', md_base | markdownify }}
+        </section>
+      </div>
+    </div>
+  </section>
+  {%- assign body = content | strip %}
+  {%- if body != "" %}
+  <div class="pll-wrap pll-home-body pll-content">
+    {{ content }}
+  </div>
+  {%- endif %}
+</main>
+{% include page-details.html %}

@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html class="no-js" lang="{{ site.lang | default: 'en' }}">
+<head>
+{% include head.html %}
+</head>
+<body class="pll layout-{{ page.layout | default: 'default' }}">
+<a class="pll-skip" href="#main">{{ site.data.site.skip_link_label | default: "Skip to main content" }}</a>
+{% include quick-exit.html %}
+{% include header.html %}
+{% include nav.html %}
+{{ content }}
+{% include footer.html %}
+</body>
+</html>

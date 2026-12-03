@@ -1,0 +1,24 @@
+---
+title: Search
+permalink: /search/
+sidebar: false
+page_details: false
+search_exclude: true
+---
+{%- assign sl = site.data.site.search -%}
+<div class="pll-search-page">
+  <form action="{{ '/search/' | relative_url }}" method="get" role="search" aria-label="{{ sl.page_region_label | default: 'Search results page' }}">
+    <label class="pll-vh" for="pll-search-page-input">{{ sl.label | default: "Search this site" }}</label>
+    <input id="pll-search-page-input" name="q" type="search">
+    <button type="submit">{{ sl.button_label | default: "Search" }}</button>
+  </form>
+  <p id="pll-search-status" role="status" aria-live="polite"></p>
+  <ul id="pll-search-results" class="pll-results"
+      data-index="{{ '/search.json' | relative_url }}"
+      data-empty="{{ sl.empty_text | default: 'Type a word or phrase to search.' }}"
+      data-loading="{{ sl.loading_text | default: 'Searching…' }}"
+      data-error="{{ sl.error_text | default: 'Search is not working right now. Please use the Research Topics menu.' }}"
+      data-one="{{ sl.one_result_text | default: '1 result for “%q”.' }}"
+      data-many="{{ sl.results_text | default: '%n results for “%q”.' }}"></ul>
+  <noscript><p>{{ sl.noscript_text | default: "Search needs JavaScript. Please use the Research Topics menu instead." }}</p></noscript>
+</div>

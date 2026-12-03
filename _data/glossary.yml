@@ -1,0 +1,73 @@
+# Glossary for the Legal Terms Defined page.
+# Each entry has a term and a definition. A definition can use Markdown, such as links.
+# see_also is optional. It is a list of related terms on this page.
+
+intro: |
+  These definitions explain legal words in plain language. They are not legal advice.
+
+terms:
+  - term: Affidavit
+    definition: Placeholder definition. Replace this text with a plain-language definition of “affidavit.”
+  - term: Answer
+    definition: Placeholder definition. Replace this text with a plain-language definition of “answer.”
+    see_also: [Summons]
+  - term: Appeal
+    definition: Placeholder definition. Replace this text with a plain-language definition of “appeal.”
+  - term: Attorney
+    definition: Placeholder definition. Replace this text with a plain-language definition of “attorney.”
+  - term: Bankruptcy
+    definition: Placeholder definition. Replace this text with a plain-language definition of “bankruptcy.”
+  - term: Contempt of court
+    definition: Placeholder definition. Replace this text with a plain-language definition of “contempt of court.”
+  - term: Continuance
+    definition: Placeholder definition. Replace this text with a plain-language definition of “continuance.”
+  - term: Custody
+    definition: Placeholder definition. Replace this text with a plain-language definition of “custody.”
+  - term: Default judgment
+    definition: Placeholder definition. Replace this text with a plain-language definition of “default judgment.”
+  - term: Defendant
+    definition: Placeholder definition. Replace this text with a plain-language definition of “defendant.”
+    see_also: [Plaintiff]
+  - term: Deposition
+    definition: Placeholder definition. Replace this text with a plain-language definition of “deposition.”
+  - term: Docket
+    definition: Placeholder definition. Replace this text with a plain-language definition of “docket.”
+  - term: Evidence
+    definition: Placeholder definition. Replace this text with a plain-language definition of “evidence.”
+  - term: Eviction
+    definition: Placeholder definition. Replace this text with a plain-language definition of “eviction.”
+  - term: Garnishment
+    definition: Placeholder definition. Replace this text with a plain-language definition of “garnishment.”
+    see_also: [Judgment]
+  - term: Guardian ad litem
+    definition: Placeholder definition. Replace this text with a plain-language definition of “guardian ad litem.”
+  - term: Hearing
+    definition: Placeholder definition. Replace this text with a plain-language definition of “hearing.”
+  - term: Judgment
+    definition: Placeholder definition. Replace this text with a plain-language definition of “judgment.”
+  - term: Jurisdiction
+    definition: Placeholder definition. Replace this text with a plain-language definition of “jurisdiction.”
+  - term: Lien
+    definition: Placeholder definition. Replace this text with a plain-language definition of “lien.”
+  - term: Mediation
+    definition: Placeholder definition. Replace this text with a plain-language definition of “mediation.”
+  - term: Motion
+    definition: Placeholder definition. Replace this text with a plain-language definition of “motion.”
+  - term: Notary public
+    definition: Placeholder definition. Replace this text with a plain-language definition of “notary public.”
+  - term: Petition
+    definition: Placeholder definition. Replace this text with a plain-language definition of “petition.”
+  - term: Plaintiff
+    definition: Placeholder definition. Replace this text with a plain-language definition of “plaintiff.”
+    see_also: [Defendant]
+  - term: Power of attorney
+    definition: Placeholder definition. Replace this text with a plain-language definition of “power of attorney.”
+  - term: Pro se
+    definition: Placeholder definition. Replace this text with a plain-language definition of “Pro se.”
+  - term: Statute
+    definition: Placeholder definition. Replace this text with a plain-language definition of “statute.”
+  - term: Subpoena
+    definition: Placeholder definition. Replace this text with a plain-language definition of “subpoena.”
+  - term: Summons
+    definition: Placeholder definition. Replace this text with a plain-language definition of “summons.”
+    see_also: [Answer]

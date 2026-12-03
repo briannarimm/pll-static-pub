@@ -1,0 +1,16 @@
+{%- assign pd = site.data.site.page_details -%}
+{%- unless pd.enabled == false or page.page_details == false -%}
+<section class="pll-details" aria-label="{{ pd.region_label | default: 'Page details' }}">
+  <div class="pll-wrap pll-details__row">
+    {%- if page.last_updated %}
+    <span><strong>{{ pd.updated_label | default: "Last Updated:" }}</strong> <time datetime="{{ page.last_updated | date: '%Y-%m-%d' }}">{{ page.last_updated | date: pd.date_format | default: page.last_updated }}</time></span>
+    {%- endif %}
+    {%- if pd.show_url != false and site.url and site.url != "" %}
+    <span><strong>{{ pd.url_label | default: "URL:" }}</strong> {{ page.url | absolute_url }}</span>
+    {%- endif %}
+    {%- if pd.show_print != false %}
+    <span><button type="button" class="pll-linkbutton" data-print>{{ pd.print_label | default: "Print Page" }}</button></span>
+    {%- endif %}
+  </div>
+</section>
+{%- endunless -%}

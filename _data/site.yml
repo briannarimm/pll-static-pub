@@ -1,0 +1,92 @@
+# Site settings: owner, contact details, footer, sidebar, home page, and features.
+# Every value has a default. If you delete a line, the site uses the default.
+# In text fields you can use Markdown. A link that starts with "/" goes to a page on this site.
+
+# Masthead signature or logo (optional). Leave image empty to show only the site title.
+signature:
+  image: ""              # example: /assets/brand/logo.svg
+  alt: ""                # describe the image, for example: "Example County Law Library"
+  link: /                # where the image goes when clicked
+  height: 56px
+
+favicon: ""              # example: /assets/brand/favicon.png
+apple_touch_icon: ""
+
+noindex: false           # true asks search engines not to list the site (use for private test sites)
+
+skip_link_label: Skip to main content
+
+quick_exit:
+  enabled: true
+  url: https://www.google.com
+  label: Quick Exit
+  hint: leave this site now
+
+search:
+  enabled: true
+  label: Search this site
+  include_docs: true     # false leaves the docs pages out of search results
+
+home:
+  headline:
+    - Legal Information
+    - for [Your State]
+  hero_image: ""         # example: /assets/brand/hero.jpg (at least 1600 px wide)
+  welcome_title: Welcome
+  video_embed_url: ""    # example: https://www.youtube-nocookie.com/embed/VIDEO-ID
+  video_title: A brief introduction to the People's Law Library
+  welcome_text: |
+    The People's Law Library gives free legal information to the public. Start with a topic, or search for a word or phrase.
+  topics_title: Research Topics
+  topic_buttons: 3
+  view_all_label: View All Topics
+  ask_title: Ask Us
+  ask_text: |
+    **[Library name]**<br>
+    Phone: [000-000-0000]<br>
+    Email: [name@example.org]
+
+    [Submit a question](/about/contact/) and a librarian will reply.
+
+sidebar:
+  enabled: true
+  label: More help
+  related_title: Related Pages
+  ask_librarian:
+    enabled: true
+    title: Ask a Librarian
+    text: |
+      [Submit a general question form](/about/contact/) and a reference librarian will follow up.
+  disclaimer:
+    enabled: true
+    title: Disclaimer
+    text: |
+      The information in the People's Law Library is for informational purposes only. **Nothing on this website is legal advice.** The law is complicated and many parts of the law change often. Consider talking to a lawyer. For more information about how to find a lawyer, including free and low-cost options, see the [Find a Lawyer page](/topics/how-do-i/finding-a-lawyer/).
+
+subpages_heading: In this section
+subpages_overview_label: "Overview:"
+subpages_open: false     # true opens every collapsible group when the page loads
+
+page_details:
+  enabled: true
+  updated_label: "Last Updated:"
+  date_format: "%B %-d, %Y"
+  show_url: true
+  show_print: true
+  print_label: Print Page
+
+docs_nav_title: Documentation
+
+footer:
+  unit: "[Organization name]"
+  unit_url: ""
+  address: |
+    [Street address]
+    [City, State ZIP]
+  phone: ""
+  email: ""
+  lines:
+    - "Built with the [People's Law Library template](https://github.com/briannarimm/pll-static-pub). Code: MIT License. Content: CC0 1.0."
+  links:
+    - title: Documentation
+      url: /docs/

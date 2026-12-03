@@ -1,0 +1,15 @@
+---
+layout: null
+sitemap: false
+---
+[
+{%- assign docs = site.topics | concat: site.pages -%}
+{%- assign first = true -%}
+{%- for d in docs -%}
+  {%- if d.search_exclude or d.title == nil or d.url contains ".json" or d.url contains ".xml" or d.url contains ".css" or d.url contains "/404" -%}{%- continue -%}{%- endif -%}
+  {%- if site.data.site.search.include_docs == false and d.url contains "/docs/" -%}{%- continue -%}{%- endif -%}
+  {%- capture path -%}{%- assign parts = d.url | split: "/" -%}{%- assign prefix = "/" -%}{%- for part in parts -%}{%- if part == "" -%}{%- continue -%}{%- endif -%}{%- assign prefix = prefix | append: part | append: "/" -%}{%- if prefix == d.url -%}{%- break -%}{%- endif -%}{%- assign cr = site.topics | where: "url", prefix | first -%}{%- unless cr -%}{%- assign cr = site.pages | where: "url", prefix | first -%}{%- endunless -%}{%- if cr -%}{{ cr.nav_title | default: cr.title }} › {% endif -%}{%- endfor -%}{%- endcapture -%}
+  {%- unless first -%},{%- endunless -%}{%- assign first = false %}
+{"title":{{ d.title | jsonify }},"url":{{ d.url | relative_url | jsonify }},"path":{{ path | strip | remove_last: " ›" | strip | jsonify }},"summary":{{ d.summary | default: "" | strip_html | jsonify }},"content":{{ d.content | strip_html | normalize_whitespace | jsonify }}}
+{%- endfor %}
+]

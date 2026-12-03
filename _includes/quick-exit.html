@@ -1,0 +1,7 @@
+{%- assign q = site.data.site.quick_exit -%}
+{%- assign qurl = q.url | default: "https://www.google.com" -%}
+{%- unless q.enabled == false -%}
+<aside class="pll-quick-exit" aria-label="{{ q.region_label | default: 'Quick exit' }}">
+  <a class="pll-quick-exit__btn" href="{{ qurl }}" data-quick-exit="{{ qurl }}" rel="noreferrer">{{ q.label | default: "Quick Exit" }}<span class="pll-vh"> – {{ q.hint | default: "leave this site now" }}</span></a>
+</aside>
+{%- endunless -%}

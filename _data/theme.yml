@@ -1,0 +1,79 @@
+# Theme settings: colors, fonts, and layout.
+# Each color must be represented as a valid hex code, for example, "#1F4E79".
+# Test every text color against its background color. To be accessible, the text must have a contrast ratio of 4.5:1 or more.
+
+colors:
+  page_bg: "#FFFFFF"        # page background
+  text: "#212529"           # body text on page_bg
+  heading: "#111111"        # headings on page_bg
+  muted_text: "#444444"     # secondary text on page_bg
+  link: "#1F4E79"           # links on page_bg
+  link_hover: "#111111"     # links on page_bg, on hover
+  rule: "#DDDDDD"           # thin divider lines (decoration only)
+  accent: "#D9D9D9"         # title underline, buttons, search button
+  accent_text: "#111111"    # text on accent
+  tint: "#F5F5F5"           # disclaimer box and page-details bar
+  tint_text: "#111111"      # text on tint
+  tint_link: "#1F4E79"      # links on tint
+  masthead_bg: "#FFFFFF"    # top banner
+  masthead_text: "#111111"  # site title on masthead_bg
+  nav_bg: "#222222"         # navigation bar
+  nav_text: "#FFFFFF"       # menu items on nav_bg
+  nav_active: "#D9D9D9"     # current item and hover, on nav_bg
+  search_bg: "#333333"      # search box in the navigation bar
+  search_border: "#767676"
+  search_text: "#FFFFFF"
+  menu_bg: "#FFFFFF"        # dropdown menus
+  menu_text: "#111111"
+  menu_hover_bg: "#EEEEEE"
+  menu_border: "#D9D9D9"
+  hero_bg: "#333333"        # home page hero, when there is no photo
+  hero_overlay: "rgba(0,0,0,.15)"  # shade over the hero photo
+  card_bg: "#222222"        # home page cards and headline blocks
+  card_text: "#FFFFFF"
+  card_accent: "#D9D9D9"    # card links, bars, and outline button, on card_bg
+  footer_bg: "#222222"
+  footer_text: "#FFFFFF"
+  footer_link: "#FFFFFF"
+  focus: "#111111"          # keyboard focus outline on light backgrounds
+  focus_on_dark: "#FFFFFF"  # keyboard focus outline on dark backgrounds
+  quick_exit_bg: "#B00020"
+  quick_exit_text: "#FFFFFF"
+  prompt_bg: "#F5F5F5"      # writing-prompt boxes on starter pages
+  prompt_border: "#444444"
+
+# Font stacks. Put the name of a font from font_files first.
+fonts:
+  body: '"Open Sans", Tahoma, Arial, sans-serif'
+  heading: '"STIX Two Text", Georgia, "Times New Roman", serif'
+  ui: 'Montserrat, Arial, Helvetica, sans-serif'      # menus, buttons, labels
+  hero: '"Open Sans", Tahoma, Arial, sans-serif'      # home page headline
+
+# Font files in assets/fonts. All three fonts use the SIL Open Font License (assets/fonts/OFL.txt).
+# weight can be a range, such as "300 800", for a variable font.
+font_files:
+  - family: Open Sans
+    file: OpenSans-Variable.woff2
+    weight: "300 800"
+    preload: true
+  - family: Open Sans
+    file: OpenSans-Italic-Variable.woff2
+    weight: "300 800"
+    style: italic
+  - family: STIX Two Text
+    file: STIXTwoText-Variable.woff2
+    weight: "400 700"
+  - family: STIX Two Text
+    file: STIXTwoText-Italic-Variable.woff2
+    weight: "400 700"
+    style: italic
+  - family: Montserrat
+    file: Montserrat-Variable.woff2
+    weight: "100 900"
+
+ui_text_transform: uppercase   # menus and buttons: uppercase or none
+list_style: disc               # bullets in page text: disc, square, or circle
+
+layout:
+  content_width: 1140px
+  sidebar_width: 300px

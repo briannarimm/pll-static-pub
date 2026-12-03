@@ -1,0 +1,11 @@
+{%- assign s = site.data.site -%}
+<header class="pll-masthead">
+  <div class="pll-wrap pll-masthead__row">
+    {%- if s.signature.image and s.signature.image != "" %}
+    <a class="pll-masthead__signature" href="{{ s.signature.link | default: '/' | relative_url }}">
+      <img src="{{ s.signature.image | relative_url }}" alt="{{ s.signature.alt | escape }}" {% if s.signature.height %}style="height:{{ s.signature.height }}"{% endif %}>
+    </a>
+    {%- endif %}
+    <a class="pll-masthead__title" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
+  </div>
+</header>

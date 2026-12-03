@@ -1,0 +1,46 @@
+{%- comment -%}
+Lists the pages one level below include.base (default: this page). A child that has its own
+children becomes a collapsible group. Set "subpages: false" in front matter to hide the list.
+{%- endcomment -%}
+{%- assign base = include.base | default: page.url -%}
+{%- assign base_len = base | size -%}
+{%- assign depth = base | split: "/" | size | plus: 1 -%}
+{%- assign sorted = site.topics | sort: "order", "last" -%}
+{%- capture items -%}
+{%- for d in sorted -%}
+  {%- assign head = d.url | slice: 0, base_len -%}
+  {%- assign dd = d.url | split: "/" | size -%}
+  {%- if head == base and dd == depth and d.url != base -%}
+    {%- assign clen = d.url | size -%}
+    {%- assign cdepth = dd | plus: 1 -%}
+    {%- capture gkids -%}
+    {%- for g in sorted -%}
+      {%- assign ghead = g.url | slice: 0, clen -%}
+      {%- assign gd = g.url | split: "/" | size -%}
+      {%- if ghead == d.url and gd == cdepth -%}<li><a href="{{ g.url | relative_url }}">{{ g.nav_title | default: g.title }}</a></li>{%- endif -%}
+    {%- endfor -%}
+    {%- endcapture -%}
+    {%- assign gkids = gkids | strip -%}
+    {%- if gkids != "" -%}
+    <li class="pll-subpages__group">
+      <details{% if page.subpages_open or site.data.site.subpages_open %} open{% endif %}>
+        <summary>{{ d.nav_title | default: d.title }}</summary>
+        <ul>
+          <li><a href="{{ d.url | relative_url }}">{{ site.data.site.subpages_overview_label | default: "Overview:" }} {{ d.nav_title | default: d.title }}</a></li>
+          {{ gkids }}
+        </ul>
+      </details>
+    </li>
+    {%- else -%}
+    <li><a href="{{ d.url | relative_url }}">{{ d.nav_title | default: d.title }}</a>{% if d.summary and include.summaries %}<span class="pll-subpages__summary">{{ d.summary }}</span>{% endif %}</li>
+    {%- endif -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- endcapture -%}
+{%- assign items = items | strip -%}
+{%- if items != "" %}
+<section class="pll-subpages" aria-labelledby="pll-subpages-heading">
+  <h2 id="pll-subpages-heading">{{ include.heading | default: site.data.site.subpages_heading | default: "In this section" }}</h2>
+  <ul>{{ items }}</ul>
+</section>
+{%- endif -%}

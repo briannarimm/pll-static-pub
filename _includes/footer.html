@@ -1,0 +1,32 @@
+{%- assign f = site.data.site.footer -%}
+{%- assign md_base = "](" | append: site.baseurl | append: "/" -%}
+<footer class="pll-footer">
+  <div class="pll-wrap pll-footer__row">
+    <div class="pll-footer__contact">
+      {%- if f.unit %}<p class="pll-footer__unit">{% if f.unit_url and f.unit_url != "" %}<a href="{{ f.unit_url }}">{{ f.unit }}</a>{% else %}{{ f.unit }}{% endif %}</p>{% endif %}
+      {%- if f.address %}<p>{{ f.address | newline_to_br }}</p>{% endif %}
+      {%- assign has_phone = false %}{% if f.phone and f.phone != "" %}{% assign has_phone = true %}{% endif %}
+      {%- assign has_email = false %}{% if f.email and f.email != "" %}{% assign has_email = true %}{% endif %}
+      {%- if has_phone or has_email %}
+      <p>
+        {%- if has_email %}<a href="mailto:{{ f.email }}">{{ f.email }}</a>{% endif %}
+        {%- if has_phone and has_email %}<br>{% endif %}
+        {%- if has_phone %}<a href="tel:{{ f.phone | remove: ' ' | remove: '(' | remove: ')' | remove: '.' | remove: '-' }}">{{ f.phone }}</a>{% endif %}
+      </p>
+      {%- endif %}
+    </div>
+    <div class="pll-footer__legal">
+      {%- for line in f.lines %}
+      <p>{{ line | replace: '](/', md_base | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
+      {%- endfor %}
+      {%- if f.links and f.links.size > 0 %}
+      <ul class="pll-footer__links">
+        {%- for l in f.links %}
+        {%- assign lfirst = l.url | slice: 0, 1 %}
+        <li><a href="{% if lfirst == '/' %}{{ l.url | relative_url }}{% else %}{{ l.url }}{% endif %}">{{ l.title }}</a></li>
+        {%- endfor %}
+      </ul>
+      {%- endif %}
+    </div>
+  </div>
+</footer>

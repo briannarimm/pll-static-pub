@@ -1,0 +1,26 @@
+---
+layout: default
+---
+{%- assign show_sidebar = true -%}
+{%- if page.sidebar == false or site.data.site.sidebar.enabled == false -%}{%- assign show_sidebar = false -%}{%- endif -%}
+<div class="pll-wrap">
+  {% include breadcrumbs.html %}
+</div>
+<div class="pll-wrap pll-body{% if show_sidebar %} pll-body--sidebar{% endif %}">
+  <main id="main" class="pll-main" tabindex="-1">
+    <h1 class="pll-title"><span>{{ page.title }}</span></h1>
+    {%- if page.summary and page.show_summary != false %}
+    <p class="pll-lede">{{ page.summary }}</p>
+    {%- endif %}
+    <div class="pll-content">
+      {{ content }}
+    </div>
+    {%- if page.layout == "topic" and page.subpages != false %}
+    {% include subpages.html %}
+    {%- endif %}
+  </main>
+  {%- if show_sidebar %}
+  {% include sidebar.html %}
+  {%- endif %}
+</div>
+{% include page-details.html %}

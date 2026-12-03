@@ -1,0 +1,27 @@
+{%- assign sb = site.data.site.sidebar -%}
+{%- assign md_base = "](" | append: site.baseurl | append: "/" -%}
+<aside class="pll-sidebar" aria-label="{{ sb.label | default: 'More help' }}">
+  {%- if sb.ask_librarian and sb.ask_librarian.enabled != false %}
+  <section class="pll-sidebar__block">
+    <h2>{{ sb.ask_librarian.title | default: "Ask a Librarian" }}</h2>
+    {{ sb.ask_librarian.text | replace: '](/', md_base | markdownify }}
+  </section>
+  {%- endif %}
+  {%- if page.related and page.related.size > 0 %}
+  <section class="pll-sidebar__block">
+    <h2>{{ sb.related_title | default: "Related Pages" }}</h2>
+    <ul class="pll-related">
+      {%- for r in page.related %}
+      {%- assign rfirst = r.url | slice: 0, 1 %}
+      <li><a href="{% if rfirst == '/' %}{{ r.url | relative_url }}{% else %}{{ r.url }}{% endif %}">{{ r.title }}</a></li>
+      {%- endfor %}
+    </ul>
+  </section>
+  {%- endif %}
+  {%- if sb.disclaimer and sb.disclaimer.enabled != false %}
+  <section class="pll-sidebar__block pll-disclaimer">
+    <h2>{{ sb.disclaimer.title | default: "Disclaimer" }}</h2>
+    {{ sb.disclaimer.text | replace: '](/', md_base | markdownify }}
+  </section>
+  {%- endif %}
+</aside>

@@ -1,0 +1,30 @@
+{%- assign nav = site.data.navigation -%}
+<div class="pll-navbar">
+  <nav class="pll-wrap pll-navbar__row" aria-label="{{ nav.label | default: 'Site pages' }}">
+    <button class="pll-navbar__toggle" type="button" aria-expanded="false" aria-controls="pll-menu">{{ nav.menu_button_label | default: "Menu" }}</button>
+    <ul class="pll-menu" id="pll-menu">
+      {%- for item in nav.main %}
+      {%- include nav-children.html item=item %}
+      {%- assign kids = nav_kids_html | strip %}
+      {%- assign item_url = item.url | relative_url %}
+      {%- assign here = false %}
+      {%- if item.url == "/" %}{% if page.url == "/" %}{% assign here = true %}{% endif %}
+      {%- else %}{% assign ilen = item.url | size %}{% assign phead = page.url | slice: 0, ilen %}{% if phead == item.url %}{% assign here = true %}{% endif %}{% endif %}
+      {%- if item.url == "/topics/" and page.url contains "/topics/how-do-i" %}{% assign here = false %}{% endif %}
+      <li class="pll-menu__item{% if kids != '' %} pll-menu__item--has-menu{% endif %}{% if here %} is-active{% endif %}">
+        <a class="pll-menu__link" href="{{ item_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}{% if kids != '' %} aria-haspopup="true" aria-expanded="false"{% endif %}>{{ item.title }}{% if kids != '' %}{% include icon-chevron.html %}{% endif %}</a>
+        {%- if kids != '' %}
+        <ul class="pll-submenu">{{ kids }}</ul>
+        {%- endif %}
+      </li>
+      {%- endfor %}
+    </ul>
+    {%- unless site.data.site.search.enabled == false %}
+    <form class="pll-search" role="search" aria-label="{{ site.data.site.search.region_label | default: 'Site search' }}" action="{{ '/search/' | relative_url }}" method="get">
+      <label class="pll-vh" for="pll-search-input">{{ site.data.site.search.label | default: "Search this site" }}</label>
+      <input id="pll-search-input" name="q" type="search" placeholder="{{ site.data.site.search.label | default: 'Search this site' }}" autocomplete="off">
+      <button type="submit" aria-label="Search">{% include icon-search.html %}</button>
+    </form>
+    {%- endunless %}
+  </nav>
+</div>

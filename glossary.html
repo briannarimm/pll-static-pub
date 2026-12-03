@@ -1,0 +1,29 @@
+---
+title: Legal Terms Defined
+permalink: /glossary/
+summary: Plain-language definitions of legal words you may see on this site and in court papers.
+sidebar: true
+---
+{%- assign terms = site.data.glossary.terms | sort_natural: "term" %}
+{%- assign letters = "" %}
+{%- for e in terms %}{% assign l = e.term | slice: 0, 1 | upcase %}{% unless letters contains l %}{% assign letters = letters | append: l %}{% endunless %}{% endfor %}
+{%- assign letter_list = letters | split: "" %}
+{%- if site.data.glossary.intro %}{{ site.data.glossary.intro | markdownify }}{% endif %}
+<nav aria-label="Glossary letters">
+  <ul class="pll-az">
+    {%- for l in letter_list %}<li><a href="#letter-{{ l | downcase }}">{{ l }}</a></li>{% endfor %}
+  </ul>
+</nav>
+{%- for l in letter_list %}
+<h2 id="letter-{{ l | downcase }}">{{ l }}</h2>
+<dl class="pll-glossary">
+  {%- for e in terms %}
+  {%- assign el = e.term | slice: 0, 1 | upcase %}
+  {%- if el == l %}
+  <dt id="{{ e.term | slugify }}">{{ e.term }}</dt>
+  <dd>{{ e.definition | markdownify | remove: '<p>' | remove: '</p>' | strip }}
+    {%- if e.see_also %} <span>See also: {% for sa in e.see_also %}<a href="#{{ sa | slugify }}">{{ sa }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}.</span>{% endif %}</dd>
+  {%- endif %}
+  {%- endfor %}
+</dl>
+{%- endfor %}
