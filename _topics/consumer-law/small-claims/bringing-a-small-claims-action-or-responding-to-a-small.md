@@ -6,7 +6,7 @@ related:
   - title: "Appealing a small claims decision"
     url: /topics/consumer-law/small-claims/appealing-a-small-claims-decision/
   - title: "What is \"small claims\"?"
-    url: /topics/consumer-law/small-claims/what-is-small-claims/
+    url: /topics/consumer-law/small-claims/
 source_models:
   - https://www.peopleslawiowa.org/index.php/research-topics/consumer-law/small-claims/bringing-small-claims-action-or-responding-small-claims-action
 ---
@@ -33,4 +33,3 @@ This is a starter page. Replace each writing prompt with your own text. Then del
 
 > **Writing prompt:** List free and low-cost legal help, agencies, and organizations that can help with this issue in [State].
 {: .pll-prompt}
-

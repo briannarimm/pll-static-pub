@@ -6,7 +6,7 @@ related:
   - title: "Federal (United States) statutes"
     url: /topics/how-do-i/research-legal-issues/statutes/federal-united-states-statutes/
   - title: "What is a statute?"
-    url: /topics/how-do-i/research-legal-issues/statutes/what-is-a-statute/
+    url: /topics/how-do-i/research-legal-issues/statutes/
 source_models:
   - https://www.peopleslawiowa.org/index.php/how-do-i/legal-research/finding-statutes/iowa-statutes
 ---
@@ -33,4 +33,3 @@ This is a starter page. Replace each writing prompt with your own text. Then del
 
 > **Writing prompt:** List free and low-cost legal help, agencies, and organizations that can help with this issue in [State].
 {: .pll-prompt}
-

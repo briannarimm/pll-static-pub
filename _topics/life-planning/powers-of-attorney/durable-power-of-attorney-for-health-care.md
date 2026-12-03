@@ -6,7 +6,7 @@ related:
   - title: "Financial power of attorney"
     url: /topics/life-planning/powers-of-attorney/financial-power-of-attorney/
   - title: "Overview of power of attorney"
-    url: /topics/life-planning/powers-of-attorney/overview-of-power-of-attorney/
+    url: /topics/life-planning/powers-of-attorney/
 source_models:
   - https://www.peopleslawiowa.org/index.php/research-topics/life-end-life-and-health-planning/powers-attorney/durable-power-attorney-health-care
 ---
@@ -33,4 +33,3 @@ This is a starter page. Replace each writing prompt with your own text. Then del
 
 > **Writing prompt:** List free and low-cost legal help, agencies, and organizations that can help with this issue in [State].
 {: .pll-prompt}
-

@@ -6,7 +6,7 @@ related:
   - title: "Financial exploitation"
     url: /topics/abuse-of-older-and-dependent-adults/criminal-elder-abuse/financial-exploitation/
   - title: "Overview of criminal elder abuse"
-    url: /topics/abuse-of-older-and-dependent-adults/criminal-elder-abuse/overview-of-criminal-elder-abuse/
+    url: /topics/abuse-of-older-and-dependent-adults/criminal-elder-abuse/
 source_models:
   - https://www.peopleslawiowa.org/index.php/research-topics/elder-abuse/criminal-abuse/criminal-abuse
 ---
@@ -33,4 +33,3 @@ This is a starter page. Replace each writing prompt with your own text. Then del
 
 > **Writing prompt:** List free and low-cost legal help, agencies, and organizations that can help with this issue in [State].
 {: .pll-prompt}
-

@@ -6,7 +6,7 @@ related:
   - title: "Unfair trade practices in insurance"
     url: /topics/insurance-law/unfair-trade-practices-in-insurance/
   - title: "Introduction to insurance law"
-    url: /topics/insurance-law/introduction-to-insurance-law/
+    url: /topics/insurance-law/
 source_models:
   - https://www.peopleslawiowa.org/index.php/research-topics/insurance-law/insurance-information-resources-iowans
 ---
@@ -33,4 +33,3 @@ This is a starter page. Replace each writing prompt with your own text. Then del
 
 > **Writing prompt:** List free and low-cost legal help, agencies, and organizations that can help with this issue in [State].
 {: .pll-prompt}
-

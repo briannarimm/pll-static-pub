@@ -6,7 +6,7 @@ related:
   - title: "Finding federal regulations"
     url: /topics/how-do-i/research-legal-issues/regulations/finding-federal-regulations/
   - title: "What is a regulation?"
-    url: /topics/how-do-i/research-legal-issues/regulations/what-is-a-regulation/
+    url: /topics/how-do-i/research-legal-issues/regulations/
 source_models:
   - https://www.peopleslawiowa.org/index.php/how-do-i/legal-research/finding-regulations/finding-iowa-regulations
 ---
@@ -33,4 +33,3 @@ This is a starter page. Replace each writing prompt with your own text. Then del
 
 > **Writing prompt:** List free and low-cost legal help, agencies, and organizations that can help with this issue in [State].
 {: .pll-prompt}
-

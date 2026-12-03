@@ -7,6 +7,7 @@ To copy template changes into your site, see [docs/updating.md](docs/updating.md
 ## 1.2.0 – 2026-12-03
 
 - Removed the "Steps to take" section from the starter pages. Step-by-step instructions come too close to legal advice.
+- Merged 18 separate "What is…", "Overview of…", and "Introduction to…" starter pages into their parent pages, under the parent's Overview heading. Links to the removed pages now go to the parent.
 
 ## 1.1.0 – 2026-12-02
 

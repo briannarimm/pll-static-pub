@@ -6,7 +6,7 @@ related:
   - title: "HCBS health and disability waiver"
     url: /topics/public-benefits/medicaid-and-hcbs-waivers/hcbs-health-and-disability-waiver/
   - title: "Overview of Medicaid"
-    url: /topics/public-benefits/medicaid-and-hcbs-waivers/overview-of-medicaid/
+    url: /topics/public-benefits/medicaid-and-hcbs-waivers/
 source_models:
   - https://www.peopleslawiowa.org/index.php/research-topics/public-benefits-services-and-programs/medicaid/hcbs-elderly-waiver
 ---
@@ -33,4 +33,3 @@ This is a starter page. Replace each writing prompt with your own text. Then del
 
 > **Writing prompt:** List free and low-cost legal help, agencies, and organizations that can help with this issue in [State].
 {: .pll-prompt}
-

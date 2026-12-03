@@ -6,7 +6,7 @@ related:
   - title: "Dependent adult abuse - community"
     url: /topics/abuse-of-older-and-dependent-adults/dependent-adult-abuse/dependent-adult-abuse-community/
   - title: "Overview of dependent adult abuse"
-    url: /topics/abuse-of-older-and-dependent-adults/dependent-adult-abuse/overview-of-dependent-adult-abuse/
+    url: /topics/abuse-of-older-and-dependent-adults/dependent-adult-abuse/
 source_models:
   - https://www.peopleslawiowa.org/index.php/research-topics/elder-abuse/dependent-adult-abuse/dependent-adult-abuse-facilities-and-programs
 ---
@@ -33,4 +33,3 @@ This is a starter page. Replace each writing prompt with your own text. Then del
 
 > **Writing prompt:** List free and low-cost legal help, agencies, and organizations that can help with this issue in [State].
 {: .pll-prompt}
-

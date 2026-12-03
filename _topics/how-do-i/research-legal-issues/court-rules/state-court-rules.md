@@ -6,7 +6,7 @@ related:
   - title: "Federal court rules"
     url: /topics/how-do-i/research-legal-issues/court-rules/federal-court-rules/
   - title: "What are court rules?"
-    url: /topics/how-do-i/research-legal-issues/court-rules/what-are-court-rules/
+    url: /topics/how-do-i/research-legal-issues/court-rules/
 source_models:
   - https://www.peopleslawiowa.org/index.php/how-do-i/legal-research/finding-court-rules/iowa-court-rules
 ---
@@ -33,4 +33,3 @@ This is a starter page. Replace each writing prompt with your own text. Then del
 
 > **Writing prompt:** List free and low-cost legal help, agencies, and organizations that can help with this issue in [State].
 {: .pll-prompt}
-

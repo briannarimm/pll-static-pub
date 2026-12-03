@@ -6,7 +6,7 @@ related:
   - title: "Grounds for eviction"
     url: /topics/housing-law/evictions/grounds-for-eviction/
   - title: "Introduction to evictions in [State]"
-    url: /topics/housing-law/evictions/introduction-to-evictions-in-state/
+    url: /topics/housing-law/evictions/
 source_models:
   - https://www.peopleslawiowa.org/index.php/research-topics/landlordtenant-law/evictions/forcible-entry-and-detainer-hearings
   - https://www.peoples-law.org/cat/landlord-tenant/rent-court
@@ -34,4 +34,3 @@ This is a starter page. Replace each writing prompt with your own text. Then del
 
 > **Writing prompt:** List free and low-cost legal help, agencies, and organizations that can help with this issue in [State].
 {: .pll-prompt}
-

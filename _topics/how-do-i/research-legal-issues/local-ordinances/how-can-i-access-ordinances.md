@@ -4,7 +4,7 @@ summary: "How can i access ordinances?"
 last_updated: 2026-12-02
 related:
   - title: "What is an ordinance?"
-    url: /topics/how-do-i/research-legal-issues/local-ordinances/what-is-an-ordinance/
+    url: /topics/how-do-i/research-legal-issues/local-ordinances/
   - title: "Local ordinances"
     url: /topics/how-do-i/research-legal-issues/local-ordinances/
 source_models:
@@ -33,4 +33,3 @@ This is a starter page. Replace each writing prompt with your own text. Then del
 
 > **Writing prompt:** List free and low-cost legal help, agencies, and organizations that can help with this issue in [State].
 {: .pll-prompt}
-

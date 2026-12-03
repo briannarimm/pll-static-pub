@@ -4,7 +4,7 @@ summary: "Information about resource types in legal research."
 last_updated: 2026-12-02
 related:
   - title: "What is legal research?"
-    url: /topics/how-do-i/research-legal-issues/getting-started/what-is-legal-research/
+    url: /topics/how-do-i/research-legal-issues/getting-started/
   - title: "Getting started"
     url: /topics/how-do-i/research-legal-issues/getting-started/
 source_models:
@@ -33,4 +33,3 @@ This is a starter page. Replace each writing prompt with your own text. Then del
 
 > **Writing prompt:** List free and low-cost legal help, agencies, and organizations that can help with this issue in [State].
 {: .pll-prompt}
-

@@ -6,7 +6,7 @@ related:
   - title: "Federal case law"
     url: /topics/how-do-i/research-legal-issues/case-law/federal-case-law/
   - title: "What is case law?"
-    url: /topics/how-do-i/research-legal-issues/case-law/what-is-case-law/
+    url: /topics/how-do-i/research-legal-issues/case-law/
 source_models:
   - https://www.peopleslawiowa.org/index.php/how-do-i/legal-research/finding-case-law/iowa-case-law
 ---
@@ -33,4 +33,3 @@ This is a starter page. Replace each writing prompt with your own text. Then del
 
 > **Writing prompt:** List free and low-cost legal help, agencies, and organizations that can help with this issue in [State].
 {: .pll-prompt}
-

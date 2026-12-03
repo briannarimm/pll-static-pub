@@ -6,7 +6,7 @@ related:
   - title: "Establishing an adult guardianship"
     url: /topics/guardianships-and-conservatorships/establishing-an-adult-guardianship/
   - title: "Guardianship overview"
-    url: /topics/guardianships-and-conservatorships/guardianship-overview/
+    url: /topics/guardianships-and-conservatorships/
 source_models:
   - https://www.peopleslawiowa.org/index.php/research-topics/guardianship/adult-guardianships-conservatorships
   - https://www.peoples-law.org/adult-guardianship
@@ -34,4 +34,3 @@ This is a starter page. Replace each writing prompt with your own text. Then del
 
 > **Writing prompt:** List free and low-cost legal help, agencies, and organizations that can help with this issue in [State].
 {: .pll-prompt}
-

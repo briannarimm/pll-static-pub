@@ -6,7 +6,7 @@ related:
   - title: "Employment discrimination"
     url: /topics/work-law/employment-discrimination/
   - title: "Introduction to work law"
-    url: /topics/work-law/introduction-to-work-law/
+    url: /topics/work-law/
 source_models:
   - https://www.peopleslawiowa.org/index.php/research-topics/work-law/government-agencies-and-non-profits
 ---
@@ -33,4 +33,3 @@ This is a starter page. Replace each writing prompt with your own text. Then del
 
 > **Writing prompt:** List free and low-cost legal help, agencies, and organizations that can help with this issue in [State].
 {: .pll-prompt}
-

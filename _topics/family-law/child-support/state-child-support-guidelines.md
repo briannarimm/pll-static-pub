@@ -6,7 +6,7 @@ related:
   - title: "Modifying child support"
     url: /topics/family-law/child-support/modifying-child-support/
   - title: "Child support overview"
-    url: /topics/family-law/child-support/child-support-overview/
+    url: /topics/family-law/child-support/
 source_models:
   - https://www.peopleslawiowa.org/index.php/research-topics/family-law/child-support/iowa-child-support-guidelines
 ---
@@ -33,4 +33,3 @@ This is a starter page. Replace each writing prompt with your own text. Then del
 
 > **Writing prompt:** List free and low-cost legal help, agencies, and organizations that can help with this issue in [State].
 {: .pll-prompt}
-

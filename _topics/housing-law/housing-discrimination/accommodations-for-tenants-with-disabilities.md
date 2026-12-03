@@ -6,7 +6,7 @@ related:
   - title: "Who is protected from housing discrimination?"
     url: /topics/housing-law/housing-discrimination/who-is-protected-from-housing-discrimination/
   - title: "What is housing discrimination?"
-    url: /topics/housing-law/housing-discrimination/what-is-housing-discrimination/
+    url: /topics/housing-law/housing-discrimination/
 source_models:
   - https://www.peopleslawiowa.org/index.php/research-topics/landlordtenant-law/housing-discrimination/accommodations-tenants-disabilities
 ---
@@ -33,4 +33,3 @@ This is a starter page. Replace each writing prompt with your own text. Then del
 
 > **Writing prompt:** List free and low-cost legal help, agencies, and organizations that can help with this issue in [State].
 {: .pll-prompt}
-
