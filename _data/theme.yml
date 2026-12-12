@@ -15,11 +15,11 @@ colors:
   tint: "#F5F5F5"           # disclaimer box and page-details bar
   tint_text: "#111111"      # text on tint
   tint_link: "#1F4E79"      # links on tint
-  masthead_bg: "#FFFFFF"    # top banner
-  masthead_text: "#111111"  # site title on masthead_bg
-  nav_bg: "#222222"         # navigation bar
-  nav_text: "#FFFFFF"       # menu items on nav_bg
-  nav_active: "#D9D9D9"     # current item and hover, on nav_bg
+  masthead_bg: "#FFFFFF"    # masthead: logo, site title, menu, and search box
+  masthead_text: "#111111"  # site title and menu items on masthead_bg
+  nav_bg: "#222222"         # top bar, above the masthead
+  nav_text: "#FFFFFF"       # links on nav_bg
+  nav_active: "#767676"     # bar under the current menu item (decoration only)
   search_bg: "#333333"      # search box in the navigation bar
   search_border: "#767676"
   search_text: "#FFFFFF"
@@ -28,8 +28,8 @@ colors:
   menu_hover_bg: "#EEEEEE"
   menu_border: "#D9D9D9"
   hero_bg: "#333333"        # home page hero, when there is no photo
-  hero_overlay: "rgba(0,0,0,.15)"  # shade over the hero photo
-  card_bg: "#222222"        # home page cards and headline blocks
+  hero_overlay: "rgba(0,0,0,.6)"   # shade over the hero and footer photos, so the text is readable
+  card_bg: "#222222"        # home page cards and the dark home page section
   card_text: "#FFFFFF"
   card_accent: "#D9D9D9"    # card links, bars, and outline button, on card_bg
   footer_bg: "#222222"
@@ -46,10 +46,11 @@ colors:
 fonts:
   body: '"Open Sans", Tahoma, Arial, sans-serif'
   heading: '"STIX Two Text", Georgia, "Times New Roman", serif'
-  ui: 'Montserrat, Arial, Helvetica, sans-serif'      # menus, buttons, labels
-  hero: '"Open Sans", Tahoma, Arial, sans-serif'      # home page headline
+  ui: '"Open Sans", Tahoma, Arial, sans-serif'        # menus, buttons, labels
+  hero: '"STIX Two Text", Georgia, "Times New Roman", serif'   # home page headline, shown in bold italic
 
-# Font files in assets/fonts. All three fonts use the SIL Open Font License (assets/fonts/OFL.txt).
+# Font files in assets/fonts. The fonts use the SIL Open Font License (assets/fonts/OFL.txt).
+# Montserrat-Variable.woff2 is also in assets/fonts. To use it, add it here and put Montserrat first in a font stack.
 # weight can be a range, such as "300 800", for a variable font.
 font_files:
   - family: Open Sans
@@ -67,13 +68,10 @@ font_files:
     file: STIXTwoText-Italic-Variable.woff2
     weight: "400 700"
     style: italic
-  - family: Montserrat
-    file: Montserrat-Variable.woff2
-    weight: "100 900"
 
 ui_text_transform: uppercase   # menus and buttons: uppercase or none
 list_style: disc               # bullets in page text: disc, square, or circle
 
 layout:
-  content_width: 1140px
+  content_width: 1248px
   sidebar_width: 300px

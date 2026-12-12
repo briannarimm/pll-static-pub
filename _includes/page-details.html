@@ -9,7 +9,7 @@
     <span><strong>{{ pd.url_label | default: "URL:" }}</strong> {{ page.url | absolute_url }}</span>
     {%- endif %}
     {%- if pd.show_print != false %}
-    <span><button type="button" class="pll-linkbutton" data-print>{{ pd.print_label | default: "Print Page" }}</button></span>
+    <span class="pll-details__print"><button type="button" class="pll-linkbutton" data-print>{{ pd.print_label | default: "Print Page" }}</button></span>
     {%- endif %}
   </div>
 </section>

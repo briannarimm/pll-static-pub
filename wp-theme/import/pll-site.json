@@ -1,7 +1,7 @@
 {
  "format": "pll-import",
  "version": 1,
- "generated": "2026-12-03",
+ "generated": "2026-12-11",
  "site": {
   "name": "People's Law Library",
   "description": "Free legal information for the public."
@@ -13,11 +13,8 @@
   "signature_link": "/",
   "signature_height": "56px",
   "skip_link_label": "Skip to main content",
+  "topbar_links": [],
   "nav_items": [
-   {
-    "title": "Home",
-    "url": "/"
-   },
    {
     "title": "How Do I…",
     "url": "/topics/how-do-i/"
@@ -47,15 +44,33 @@
   "search_label": "Search this site",
   "home_headline": "Legal Information\nfor [Your State]",
   "home_hero_image": "",
-  "home_welcome_title": "Welcome",
+  "home_hero_text": "Free legal information for the public. Start with a topic, or search for a word or phrase.",
+  "home_hero_button": "Explore Research Topics",
+  "home_hero_button_url": "/topics/",
+  "home_begin_eyebrow": "Free legal information",
+  "home_begin_title": "Find a place to begin.",
+  "home_welcome_eyebrow": "Welcome",
+  "home_welcome_title": "Start here.",
   "home_video_url": "",
   "home_video_title": "A brief introduction to the People's Law Library",
   "home_welcome_text": "<p>The People&rsquo;s Law Library gives free legal information to the public. Start with a topic, or search for a word or phrase.</p>",
+  "home_topics_eyebrow": "Popular topics",
   "home_topics_title": "Research Topics",
   "home_topic_buttons": 3,
   "home_view_all": "View All Topics",
+  "home_ask_eyebrow": "Library support",
   "home_ask_title": "Ask Us",
   "home_ask_text": "<p><strong>[Library name]</strong><br>\nPhone: [000-000-0000]<br>\nEmail: [name@example.org]</p>\n<p><a href=\"/about/contact/\">Submit a question</a> and a librarian will reply.</p>",
+  "home_explore_eyebrow": "Tools for your next step",
+  "home_explore_title": "Explore legal information.",
+  "home_explore_card_eyebrow": "People's Law Library",
+  "home_explore_link": "Explore",
+  "home_explore_cards": "How Do I… | /topics/how-do-i/\nResearch Topics | /topics/\nLegal Terms Defined | /glossary/",
+  "home_connect_eyebrow": "Contact",
+  "home_connect_title": "",
+  "home_connect_text": "",
+  "home_connect_image": "",
+  "home_connect_image_alt": "",
   "sidebar_enabled": true,
   "sidebar_label": "More help",
   "related_title": "Related Pages",
@@ -80,6 +95,7 @@
   "footer_address": "[Street address]\n[City, State ZIP]",
   "footer_email": "",
   "footer_phone": "",
+  "footer_image": "",
   "footer_lines": "<p>Built with the <a href=\"https://github.com/briannarimm/pll-static-pub\">People&rsquo;s Law Library template</a>. Code: MIT License. Content: CC0 1.0.</p>",
   "view_all_label": "View all topics",
   "footer_links": [

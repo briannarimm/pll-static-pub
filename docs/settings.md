@@ -30,17 +30,32 @@ Stop and restart `bundle exec jekyll serve` after you change `_config.yml`.
 | `signature` | A logo or signature in the masthead: `image` (path to the file), `alt` (a text description), `link`, and `height` |
 | `favicon`, `apple_touch_icon` | The small icon in the browser tab |
 | `noindex` | `true` asks search engines not to list the site. Use it for test sites. |
-| `quick_exit` | The Quick Exit button: `enabled`, `url` (where it goes), `label` |
+| `topbar` | The dark bar above the masthead: `links` is a list of links, each with a `title` and a `url`. Leave it empty to show only Quick Exit. |
+| `quick_exit` | The Quick Exit button: `enabled`, `url` (where it goes), `label`, and `hint` (the words after the dash). It shows in the top bar and in the footer. |
 | `search` | `enabled`, the `label` in the search box, and `include_docs` (`false` leaves these docs out of search results) |
-| `home` | The home page: the `headline` lines, `hero_image`, the Welcome card (`welcome_text`, `video_embed_url`), the Research Topics card (`topic_buttons` is how many featured topics to show as buttons, A to Z), and the Ask Us card (`ask_text`) |
+| `home` | The home page. See "The home page" below. |
 | `sidebar` | The left column on topic pages: `ask_librarian` and `disclaimer` (each has `enabled`, `title`, and `text`), and `related_title` |
 | `subpages_heading`, `subpages_open` | The "In this section" list |
 | `page_details` | The "Last Updated" bar: labels, `date_format`, and whether to show the URL and the Print Page button |
-| `footer` | `unit` and `unit_url` (who owns the site), `address`, `email`, `phone`, `lines` (text such as copyright notices), and `links` |
+| `footer` | `unit` and `unit_url` (who owns the site), `address`, `email`, `phone`, `image` (an optional photo behind the address), `lines` (text such as copyright notices), and `links` |
 
 ### The Quick Exit button
 
 The Quick Exit button helps a person leave the site fast, for example if someone who could hurt them walks in. When a person selects it, the site opens the Quick Exit page (Google by default) and replaces the current page, so the Back button does not return to this site. It does not clear the browser history. Tell readers about private browsing on your safety pages.
+
+### The home page
+
+The home page has up to five parts, from top to bottom. Each small label above a heading (an "eyebrow") is optional. Set it to `""` to hide it.
+
+| Part | Settings in `home` |
+| --- | --- |
+| Photo and headline | `hero_image`, the `headline` lines, `hero_text` (one or two sentences), and the button: `hero_button_label` and `hero_button_url` |
+| Three cards | `begin_eyebrow` and `begin_title` for the section. Welcome card: `welcome_eyebrow`, `welcome_title`, `welcome_text`, `video_embed_url`. Research Topics card: `topics_eyebrow`, `topics_title`, `topic_buttons` (how many featured topics to show as buttons, A to Z), `view_all_label`. Ask Us card: `ask_eyebrow`, `ask_title`, `ask_text`. |
+| Link tiles | `explore_eyebrow`, `explore_title`, `explore_card_eyebrow`, `explore_link_label`, and `explore_cards`: a list of tiles, each with a `title`, a `url`, and an optional `image`. Delete `explore_cards` to hide this part. |
+| Contact section | `connect_eyebrow`, `connect_title`, `connect_text`, `connect_image`, and `connect_image_alt`. It shows when `connect_title` has text. With no `connect_text`, it repeats `ask_text`. |
+| Your own text | Anything you write in `index.md`, below the front matter |
+
+Photos on tiles are decoration, so they have no text description. Use photos that are about 800 pixels wide for tiles, and at least 1600 pixels wide for the hero and the footer.
 
 ### The home page video
 

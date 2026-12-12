@@ -50,6 +50,8 @@ Image files are not in the import file. Add them yourself:
 
 - **Logo or signature**: upload it in **Media → Add New Media File**. Copy its **File URL**. Paste it into **Settings → People's Law Library → Signature or logo image**.
 - **Home page photo**: upload it the same way, then paste its URL into **Home page → Hero photo**.
+- **Other home page photos** (optional): for a link tile, add the photo's URL to the end of the tile's line in **Home page → Link tiles**, as `Title | URL | Image URL`. For the contact section, use **Home page → Contact section photo**.
+- **Footer photo** (optional): paste its URL into **Footer → Photo behind the address**.
 - **Favicon**: go to **Settings → General → Site Icon**.
 
 ## Where things are

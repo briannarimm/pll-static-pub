@@ -2,25 +2,44 @@
 layout: default
 ---
 {%- assign h = site.data.site.home -%}
+{%- assign md_base = "](" | append: site.baseurl | append: "/" -%}
 <main id="main" tabindex="-1">
-  <h1 class="pll-vh">{{ site.title }}</h1>
   <section class="pll-hero{% if h.hero_image and h.hero_image != '' %} pll-hero--image{% endif %}"{% if h.hero_image and h.hero_image != '' %} style="background-image:url('{{ h.hero_image | relative_url }}')"{% endif %}>
     <div class="pll-wrap">
-      {%- if h.headline %}
-      <p class="pll-hero__headline">
-        {%- for line in h.headline %}<span>{{ line }}</span>{% endfor -%}
-      </p>
+      <h1 class="pll-hero__title">
+        <span class="pll-eyebrow">{{ site.title }}</span>
+        {%- if h.headline %}
+        <span class="pll-hero__headline">{% for line in h.headline %}<span>{{ line }}</span> {% endfor %}</span>
+        {%- endif %}
+      </h1>
+      {%- if h.hero_text and h.hero_text != "" %}
+      <p class="pll-hero__text">{{ h.hero_text }}</p>
       {%- endif %}
+      {%- if h.hero_button_label and h.hero_button_label != "" %}
+      {%- assign burl = h.hero_button_url | default: "/topics/" %}{% assign bfirst = burl | slice: 0, 1 %}
+      <p class="pll-hero__action"><a class="pll-cta" href="{% if bfirst == '/' %}{{ burl | relative_url }}{% else %}{{ burl }}{% endif %}">{{ h.hero_button_label }}</a></p>
+      {%- endif %}
+    </div>
+  </section>
+
+  <section class="pll-band pll-band--tint" aria-labelledby="home-begin">
+    <div class="pll-wrap">
+      <div class="pll-band__head">
+        {%- if h.begin_eyebrow and h.begin_eyebrow != "" %}<p class="pll-eyebrow">{{ h.begin_eyebrow }}</p>{% endif %}
+        <h2 id="home-begin">{{ h.begin_title | default: "Find a place to begin." }}</h2>
+      </div>
       <div class="pll-cards">
-        <section class="pll-card" aria-labelledby="card-welcome">
-          <h2 id="card-welcome">{{ h.welcome_title | default: "Welcome" }}</h2>
+        <section class="pll-card pll-card--welcome" aria-labelledby="card-welcome">
+          {%- if h.welcome_eyebrow and h.welcome_eyebrow != "" %}<p class="pll-eyebrow">{{ h.welcome_eyebrow }}</p>{% endif %}
+          <h3 id="card-welcome">{{ h.welcome_title | default: "Welcome" }}</h3>
           {%- if h.video_embed_url and h.video_embed_url != "" %}
           <div class="pll-card__video"><iframe src="{{ h.video_embed_url }}" title="{{ h.video_title | default: 'Introduction video' | escape }}" loading="lazy" allowfullscreen></iframe></div>
           {%- endif %}
-          {%- if h.welcome_text %}{{ h.welcome_text | markdownify }}{% endif %}
+          {%- if h.welcome_text %}{{ h.welcome_text | replace: '](/', md_base | markdownify }}{% endif %}
         </section>
         <section class="pll-card" aria-labelledby="card-topics">
-          <h2 id="card-topics">{{ h.topics_title | default: "Research Topics" }}</h2>
+          {%- if h.topics_eyebrow and h.topics_eyebrow != "" %}<p class="pll-eyebrow">{{ h.topics_eyebrow }}</p>{% endif %}
+          <h3 id="card-topics">{{ h.topics_title | default: "Research Topics" }}</h3>
           <ul class="pll-buttons">
             {%- include featured-topics.html %}
             {%- assign max = h.topic_buttons | default: 3 %}
@@ -31,13 +50,57 @@ layout: default
           </ul>
         </section>
         <section class="pll-card pll-card--text" aria-labelledby="card-ask">
-          <h2 id="card-ask">{{ h.ask_title | default: "Ask Us" }}</h2>
-          {%- assign md_base = "](" | append: site.baseurl | append: "/" %}
+          {%- if h.ask_eyebrow and h.ask_eyebrow != "" %}<p class="pll-eyebrow">{{ h.ask_eyebrow }}</p>{% endif %}
+          <h3 id="card-ask">{{ h.ask_title | default: "Ask Us" }}</h3>
           {{ h.ask_text | replace: '](/', md_base | markdownify }}
         </section>
       </div>
     </div>
   </section>
+
+  {%- if h.explore_cards and h.explore_cards.size > 0 %}
+  <section class="pll-band" aria-labelledby="home-explore">
+    <div class="pll-wrap">
+      <div class="pll-band__head">
+        {%- if h.explore_eyebrow and h.explore_eyebrow != "" %}<p class="pll-eyebrow">{{ h.explore_eyebrow }}</p>{% endif %}
+        <h2 id="home-explore">{{ h.explore_title | default: "Explore legal information." }}</h2>
+      </div>
+      <ul class="pll-tiles">
+        {%- for c in h.explore_cards %}
+        {%- assign cfirst = c.url | slice: 0, 1 %}
+        {%- assign has_img = false %}{% if c.image and c.image != "" %}{% assign has_img = true %}{% endif %}
+        <li class="pll-tile{% if has_img %} pll-tile--image{% endif %}">
+          {%- if has_img %}<img class="pll-tile__image" src="{{ c.image | relative_url }}" alt="" loading="lazy">{% endif %}
+          <div class="pll-tile__body">
+            {%- if h.explore_card_eyebrow and h.explore_card_eyebrow != "" %}<p class="pll-eyebrow">{{ h.explore_card_eyebrow }}</p>{% endif %}
+            <h3><a href="{% if cfirst == '/' %}{{ c.url | relative_url }}{% else %}{{ c.url }}{% endif %}">{{ c.title }}</a></h3>
+            <span class="pll-arrow" aria-hidden="true">{{ h.explore_link_label | default: "Explore" }}</span>
+          </div>
+        </li>
+        {%- endfor %}
+      </ul>
+    </div>
+  </section>
+  {%- endif %}
+
+  {%- if h.connect_title and h.connect_title != "" %}
+  {%- assign has_cimg = false %}{% if h.connect_image and h.connect_image != "" %}{% assign has_cimg = true %}{% endif %}
+  <section class="pll-band pll-band--dark" aria-labelledby="home-connect">
+    <div class="pll-wrap">
+      <div class="pll-band__head">
+        {%- if h.connect_eyebrow and h.connect_eyebrow != "" %}<p class="pll-eyebrow">{{ h.connect_eyebrow }}</p>{% endif %}
+        <h2 id="home-connect">{{ h.connect_title }}</h2>
+      </div>
+      <div class="pll-connect{% if has_cimg %} pll-connect--image{% endif %}">
+        {%- if has_cimg %}<img class="pll-connect__image" src="{{ h.connect_image | relative_url }}" alt="{{ h.connect_image_alt | default: '' | escape }}" loading="lazy">{% endif %}
+        <div class="pll-connect__body">
+          {{ h.connect_text | default: h.ask_text | replace: '](/', md_base | markdownify }}
+        </div>
+      </div>
+    </div>
+  </section>
+  {%- endif %}
+
   {%- assign body = content | strip %}
   {%- if body != "" %}
   <div class="pll-wrap pll-home-body pll-content">

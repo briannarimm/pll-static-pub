@@ -15,27 +15,30 @@ The template uses the colors in pairs: a text color on a background color. Each 
 | --- | --- | --- |
 | `text`, `heading`, `muted_text`, `link`, `link_hover` | `page_bg` | Page text |
 | `tint_text`, `tint_link` | `tint` | Disclaimer box and "Last Updated" bar |
-| `masthead_text` | `masthead_bg` | Site title |
-| `nav_text`, `nav_active` | `nav_bg` | Menu bar |
+| `masthead_text` | `masthead_bg` | Masthead: site title and menu items |
+| `nav_text` | `nav_bg` | Top bar, above the masthead |
 | `search_text` | `search_bg` | Search box |
 | `menu_text` | `menu_bg` and `menu_hover_bg` | Dropdown menus |
 | `accent_text` | `accent` | Buttons and the search button |
-| `card_text`, `card_accent` | `card_bg` | Home page cards and headline |
+| `card_text`, `card_accent` | `card_bg` | Home page cards and the dark contact section |
+| `card_text`, `card_accent` | `hero_bg`, or the hero photo under `hero_overlay` | Home page headline |
 | `footer_text`, `footer_link` | `footer_bg` | Footer |
 | `quick_exit_text` | `quick_exit_bg` | Quick Exit button |
+
+`nav_active` is the bar under the current menu item. It is a decoration, not text, so it needs a contrast ratio of 3:1 with `masthead_bg`, not 4.5:1. `hero_overlay` is the shade over the hero and footer photos. Keep it dark enough for white text.
 
 The focus outline (the box that shows where the keyboard is) uses `focus` on light backgrounds and `focus_on_dark` on dark backgrounds. It must have a contrast ratio of at least 3:1 with the background.
 
 ## Fonts
 
-The template includes three free fonts, under the SIL Open Font License: Open Sans, Montserrat, and STIX Two Text. They are stored in `assets/fonts`, so the site does not load fonts from another website.
+The template includes three free fonts, under the SIL Open Font License: Open Sans, STIX Two Text, and Montserrat. The starter settings use the first two. They are stored in `assets/fonts`, so the site does not load fonts from another website.
 
 | Setting | Used for |
 | --- | --- |
 | `fonts.body` | Page text |
 | `fonts.heading` | Headings |
 | `fonts.ui` | Menus, buttons, and labels |
-| `fonts.hero` | The home page headline |
+| `fonts.hero` | The home page headline (shown in bold italic) |
 
 Each setting is a list of fonts, in order of preference. The browser uses the first font it has.
 

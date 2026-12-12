@@ -1,6 +1,6 @@
 <?php
 /**
- * Front-end pieces that are not blocks: the skip link, Quick Exit, scripts, page titles,
+ * Front-end pieces that are not blocks: the skip link, the top bar with Quick Exit, scripts, page titles,
  * the meta description, and search settings.
  *
  * @package PLL_Core
@@ -29,13 +29,7 @@ add_action(
 	'wp_body_open',
 	function () {
 		echo '<a class="pll-skip" href="#main">' . esc_html( (string) pll_setting( 'skip_link_label' ) ) . '</a>';
-		if ( pll_setting( 'quick_exit_enabled' ) ) {
-			$url = (string) pll_setting( 'quick_exit_url' );
-			$url = '' !== $url ? $url : 'https://www.google.com';
-			echo '<aside class="pll-quick-exit" aria-label="' . esc_attr__( 'Quick exit', 'pll-core' ) . '">';
-			echo '<a class="pll-quick-exit__btn" href="' . esc_url( $url ) . '" data-quick-exit="' . esc_url( $url ) . '" rel="noreferrer">' . esc_html( (string) pll_setting( 'quick_exit_label' ) );
-			echo '<span class="pll-vh"> – ' . esc_html( (string) pll_setting( 'quick_exit_hint' ) ) . '</span></a></aside>';
-		}
+		echo pll_topbar_html(); // phpcs:ignore WordPress.Security.EscapeOutput -- escaped in pll_topbar_html().
 	},
 	5
 );

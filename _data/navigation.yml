@@ -9,9 +9,8 @@ label: Site pages
 menu_button_label: Menu
 home_label: Home
 
+# The site title in the masthead goes to the home page, so the menu has no "Home" item.
 main:
-  - title: Home
-    url: /
   - title: How Do I…
     url: /topics/how-do-i/
     children_from: /topics/how-do-i/

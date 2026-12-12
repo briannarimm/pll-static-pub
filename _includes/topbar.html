@@ -1,0 +1,20 @@
+{%- assign s = site.data.site -%}
+{%- assign has_links = false -%}{%- if s.topbar.links and s.topbar.links.size > 0 -%}{%- assign has_links = true -%}{%- endif -%}
+{%- if has_links or s.quick_exit.enabled != false -%}
+<div class="pll-topbar">
+  <div class="pll-wrap pll-topbar__row">
+    {%- if has_links %}
+    <p class="pll-topbar__org">
+      {%- for l in s.topbar.links %}
+      {%- unless forloop.first %}<span aria-hidden="true">/</span>{% endunless %}
+      {%- assign lfirst = l.url | slice: 0, 1 %}
+      <a href="{% if lfirst == '/' %}{{ l.url | relative_url }}{% else %}{{ l.url }}{% endif %}">{{ l.title }}</a>
+      {%- endfor %}
+    </p>
+    {%- endif %}
+    {%- unless s.quick_exit.enabled == false %}
+    <aside class="pll-quick-exit" aria-label="{{ s.quick_exit.region_label | default: 'Quick exit' }}">{% include quick-exit.html %}</aside>
+    {%- endunless %}
+  </div>
+</div>
+{%- endif -%}

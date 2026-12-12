@@ -15,15 +15,15 @@ defined( 'ABSPATH' ) || exit;
  */
 function pll_blocks() {
 	return array(
-		'masthead'       => array( __( 'PLL Masthead', 'pll-core' ), __( 'Signature or logo, and the site title.', 'pll-core' ), 'pll_render_masthead' ),
-		'navbar'         => array( __( 'PLL Navigation Bar', 'pll-core' ), __( 'Main menu with dropdowns, and the search box.', 'pll-core' ), 'pll_render_navbar' ),
+		'masthead'       => array( __( 'PLL Masthead', 'pll-core' ), __( 'Signature or logo, the site title, the main menu, and the search box.', 'pll-core' ), 'pll_render_masthead' ),
+		'navbar'         => array( __( 'PLL Navigation Bar', 'pll-core' ), __( 'Main menu and search box. Only needed in a header that has no PLL Masthead block.', 'pll-core' ), 'pll_render_navbar' ),
 		'breadcrumbs'    => array( __( 'PLL Breadcrumbs', 'pll-core' ), __( 'The path from the home page to this page.', 'pll-core' ), 'pll_render_breadcrumbs' ),
 		'lede'           => array( __( 'PLL Summary', 'pll-core' ), __( 'The page summary (excerpt), under the title.', 'pll-core' ), 'pll_render_lede' ),
 		'subpages'       => array( __( 'PLL In This Section', 'pll-core' ), __( 'Lists the sub-pages of a topic page, A to Z.', 'pll-core' ), 'pll_render_subpages' ),
 		'sidebar'        => array( __( 'PLL Sidebar', 'pll-core' ), __( 'Ask a Librarian, Related Pages, and the Disclaimer.', 'pll-core' ), 'pll_render_sidebar' ),
 		'page-details'   => array( __( 'PLL Page Details', 'pll-core' ), __( 'Last updated date, page URL, and Print Page button.', 'pll-core' ), 'pll_render_page_details' ),
 		'footer'         => array( __( 'PLL Footer', 'pll-core' ), __( 'Contact details, notices, and footer links.', 'pll-core' ), 'pll_render_footer' ),
-		'home-hero'      => array( __( 'PLL Home Hero', 'pll-core' ), __( 'Headline and the Welcome, Research Topics, and Ask Us cards.', 'pll-core' ), 'pll_render_home_hero' ),
+		'home-hero'      => array( __( 'PLL Home Hero', 'pll-core' ), __( 'The home page: headline, cards, link tiles, and the contact section.', 'pll-core' ), 'pll_render_home_hero' ),
 		'topic-grid'     => array( __( 'PLL Topic List', 'pll-core' ), __( 'Every topic, A to Z, with its summary.', 'pll-core' ), 'pll_render_topic_grid' ),
 		'glossary'       => array( __( 'PLL Glossary', 'pll-core' ), __( 'Every legal term, A to Z.', 'pll-core' ), 'pll_render_glossary' ),
 		'search-results' => array( __( 'PLL Search Results', 'pll-core' ), __( 'Search box and results.', 'pll-core' ), 'pll_render_search_results' ),
@@ -145,16 +145,59 @@ function pll_current_path( $block = null ) {
  *
  * @return string
  */
-function pll_render_masthead() {
+function pll_render_masthead( $block = null ) {
 	$img   = (string) pll_setting( 'signature_image' );
-	$html  = '<div class="pll-masthead"><div class="pll-wrap pll-masthead__row">';
+	$html  = '<div class="pll-masthead"><div class="pll-wrap pll-masthead__row"><div class="pll-masthead__brand">';
 	if ( '' !== $img ) {
 		$height = (string) pll_setting( 'signature_height' );
 		$html  .= '<a class="pll-masthead__signature" href="' . esc_url( pll_url( (string) pll_setting( 'signature_link' ) ) ) . '">';
 		$html  .= '<img src="' . esc_url( pll_url( $img ) ) . '" alt="' . esc_attr( (string) pll_setting( 'signature_alt' ) ) . '"' . ( '' !== $height ? ' style="height:' . esc_attr( $height ) . '"' : '' ) . '>';
 		$html  .= '</a>';
 	}
-	$html .= '<a class="pll-masthead__title" href="' . esc_url( home_url( '/' ) ) . '">' . esc_html( get_bloginfo( 'name' ) ) . '</a>';
+	$html .= '<a class="pll-masthead__title" href="' . esc_url( home_url( '/' ) ) . '">' . esc_html( get_bloginfo( 'name' ) ) . '</a></div>';
+	// The menu and search box sit in the masthead, on the same row as the signature.
+	$html .= pll_navbar_html( $block );
+	$GLOBALS['pll_navbar_in_masthead'] = true;
+	return $html . '</div></div>';
+}
+
+/**
+ * Quick Exit link, for the top bar and the footer.
+ *
+ * @return string
+ */
+function pll_quick_exit_html() {
+	if ( ! pll_setting( 'quick_exit_enabled' ) ) {
+		return '';
+	}
+	$url = (string) pll_setting( 'quick_exit_url' );
+	$url = '' !== $url ? $url : 'https://www.google.com';
+	return '<a class="pll-quick-exit__btn" href="' . esc_url( $url ) . '" data-quick-exit="' . esc_url( $url ) . '" rel="noreferrer">' . esc_html( (string) pll_setting( 'quick_exit_label' ) )
+		. '<span class="pll-quick-exit__hint"> — ' . esc_html( (string) pll_setting( 'quick_exit_hint' ) ) . '</span></a>';
+}
+
+/**
+ * The bar above the masthead: organization links and Quick Exit.
+ *
+ * @return string
+ */
+function pll_topbar_html() {
+	$links = pll_parse_links( (string) pll_setting( 'topbar_links' ) );
+	$exit  = pll_quick_exit_html();
+	if ( ! $links && '' === $exit ) {
+		return '';
+	}
+	$html = '<div class="pll-topbar"><div class="pll-wrap pll-topbar__row">';
+	if ( $links ) {
+		$parts = array();
+		foreach ( $links as $l ) {
+			$parts[] = '<a href="' . esc_url( pll_url( $l['url'] ) ) . '">' . esc_html( $l['title'] ) . '</a>';
+		}
+		$html .= '<p class="pll-topbar__org">' . implode( '<span aria-hidden="true">/</span>', $parts ) . '</p>';
+	}
+	if ( '' !== $exit ) {
+		$html .= '<aside class="pll-quick-exit" aria-label="' . esc_attr__( 'Quick exit', 'pll-core' ) . '">' . $exit . '</aside>';
+	}
 	return $html . '</div></div>';
 }
 
@@ -167,6 +210,20 @@ function pll_render_masthead() {
  * @return string
  */
 function pll_render_navbar( $block = null ) {
+	// The masthead block already holds the menu. A header that still has both blocks shows it once.
+	if ( ! empty( $GLOBALS['pll_navbar_in_masthead'] ) && ! pll_is_editor_preview() ) {
+		return '';
+	}
+	return '<div class="pll-masthead"><div class="pll-wrap pll-masthead__row">' . pll_navbar_html( $block ) . '</div></div>';
+}
+
+/**
+ * The menu and the search box.
+ *
+ * @param WP_Block|null $block Block.
+ * @return string
+ */
+function pll_navbar_html( $block = null ) {
 	$items   = pll_parse_links( (string) pll_setting( 'nav_items' ) );
 	$current = pll_current_path( $block );
 	$topics  = pll_topics_page();
@@ -192,7 +249,7 @@ function pll_render_navbar( $block = null ) {
 		}
 	}
 
-	$html  = '<div class="pll-navbar"><nav class="pll-wrap pll-navbar__row" aria-label="' . esc_attr( (string) pll_setting( 'nav_label' ) ) . '">';
+	$html  = '<div class="pll-navbar"><nav class="pll-navbar__row" aria-label="' . esc_attr( (string) pll_setting( 'nav_label' ) ) . '">';
 	$html .= '<button class="pll-navbar__toggle" type="button" aria-expanded="false" aria-controls="pll-menu">' . esc_html( (string) pll_setting( 'menu_button_label' ) ) . '</button>';
 	$html .= '<ul class="pll-menu" id="pll-menu">';
 	foreach ( $items as $i => $item ) {
@@ -220,7 +277,7 @@ function pll_render_navbar( $block = null ) {
 		}
 		$html .= '</li>';
 	}
-	$html .= '</ul>';
+	$html .= '</ul></nav>';
 
 	if ( pll_setting( 'search_enabled' ) ) {
 		$label = (string) pll_setting( 'search_label' );
@@ -229,7 +286,7 @@ function pll_render_navbar( $block = null ) {
 		$html .= '<input id="pll-search-input" name="s" type="search" placeholder="' . esc_attr( $label ) . '" autocomplete="off">';
 		$html .= '<button type="submit" aria-label="' . esc_attr__( 'Search', 'pll-core' ) . '">' . pll_icon( 'search' ) . '</button></form>';
 	}
-	return $html . '</nav></div>';
+	return $html . '</div>';
 }
 
 /* ----------------------------------------------------------------------------- Breadcrumbs */
@@ -388,7 +445,7 @@ function pll_render_page_details( $block = null ) {
 		$parts[] = '<span><strong>' . esc_html( (string) pll_setting( 'details_url_label' ) ) . '</strong> ' . esc_html( (string) $url ) . '</span>';
 	}
 	if ( pll_setting( 'details_show_print' ) ) {
-		$parts[] = '<span><button type="button" class="pll-linkbutton" data-print>' . esc_html( (string) pll_setting( 'details_print_label' ) ) . '</button></span>';
+		$parts[] = '<span class="pll-details__print"><button type="button" class="pll-linkbutton" data-print>' . esc_html( (string) pll_setting( 'details_print_label' ) ) . '</button></span>';
 	}
 	if ( ! $parts ) {
 		return '';
@@ -409,25 +466,27 @@ function pll_render_footer() {
 	$address  = trim( (string) pll_setting( 'footer_address' ) );
 	$email    = trim( (string) pll_setting( 'footer_email' ) );
 	$phone    = trim( (string) pll_setting( 'footer_phone' ) );
+	$image    = (string) pll_setting( 'footer_image' );
 
-	$html = '<div class="pll-footer"><div class="pll-wrap pll-footer__row"><div class="pll-footer__contact">';
+	$html  = '<div class="pll-footer"><div class="pll-footer__contact' . ( '' !== $image ? ' pll-footer__contact--image' : '' ) . '"';
+	$html .= ( '' !== $image ? ' style="background-image:url(\'' . esc_url( pll_url( $image ) ) . '\')"' : '' ) . '><div class="pll-wrap">';
 	if ( '' !== $unit ) {
-		$html .= '<p class="pll-footer__unit">' . ( '' !== $unit_url ? '<a href="' . esc_url( pll_url( $unit_url ) ) . '">' . esc_html( $unit ) . '</a>' : esc_html( $unit ) ) . '</p>';
+		$html .= '<p class="pll-eyebrow pll-footer__unit">' . ( '' !== $unit_url ? '<a href="' . esc_url( pll_url( $unit_url ) ) . '">' . esc_html( $unit ) . '</a>' : esc_html( $unit ) ) . '</p>';
 	}
 	if ( '' !== $address ) {
-		$html .= '<p>' . nl2br( esc_html( $address ), false ) . '</p>';
+		$html .= '<p class="pll-footer__address">' . nl2br( esc_html( $address ), false ) . '</p>';
 	}
 	if ( '' !== $email || '' !== $phone ) {
-		$lines = array();
+		$html .= '<p class="pll-footer__reach">';
 		if ( '' !== $email ) {
-			$lines[] = '<a href="mailto:' . esc_attr( antispambot( $email ) ) . '">' . esc_html( antispambot( $email ) ) . '</a>';
+			$html .= '<a href="mailto:' . esc_attr( antispambot( $email ) ) . '">' . esc_html( antispambot( $email ) ) . '</a>';
 		}
 		if ( '' !== $phone ) {
-			$lines[] = '<a href="tel:' . esc_attr( preg_replace( '/[^0-9+]/', '', $phone ) ) . '">' . esc_html( $phone ) . '</a>';
+			$html .= '<a href="tel:' . esc_attr( preg_replace( '/[^0-9+]/', '', $phone ) ) . '">' . esc_html( $phone ) . '</a>';
 		}
-		$html .= '<p>' . implode( '<br>', $lines ) . '</p>';
+		$html .= '</p>';
 	}
-	$html .= '</div><div class="pll-footer__legal">' . pll_setting_html( 'footer_lines' );
+	$html .= '</div></div><div class="pll-footer__base"><div class="pll-wrap pll-footer__row"><div class="pll-footer__legal">';
 	$links = pll_parse_links( (string) pll_setting( 'footer_links' ) );
 	if ( $links ) {
 		usort(
@@ -442,6 +501,11 @@ function pll_render_footer() {
 		}
 		$html .= '</ul>';
 	}
+	$html .= pll_setting_html( 'footer_lines' ) . '</div>';
+	$exit  = pll_quick_exit_html();
+	if ( '' !== $exit ) {
+		$html .= '<div class="pll-footer__exit">' . $exit . '</div>';
+	}
 	return $html . '</div></div></div>';
 }
 
@@ -453,44 +517,92 @@ function pll_render_footer() {
  * @return string
  */
 function pll_render_home_hero() {
+	$eyebrow = function ( $key ) {
+		$text = trim( (string) pll_setting( $key ) );
+		return '' !== $text ? '<p class="pll-eyebrow">' . esc_html( $text ) . '</p>' : '';
+	};
+
+	// Hero.
 	$img   = (string) pll_setting( 'home_hero_image' );
 	$style = '' !== $img ? ' style="background-image:url(\'' . esc_url( pll_url( $img ) ) . '\')"' : '';
-	$html  = '<h1 class="pll-vh">' . esc_html( get_bloginfo( 'name' ) ) . '</h1>';
-	$html .= '<section class="pll-hero' . ( '' !== $img ? ' pll-hero--image' : '' ) . '"' . $style . ' aria-label="' . esc_attr( get_bloginfo( 'name' ) ) . '"><div class="pll-wrap">';
-
+	$html  = '<section class="pll-hero' . ( '' !== $img ? ' pll-hero--image' : '' ) . '"' . $style . '><div class="pll-wrap">';
+	$html .= '<h1 class="pll-hero__title"><span class="pll-eyebrow">' . esc_html( get_bloginfo( 'name' ) ) . '</span>';
 	$lines = array_filter( array_map( 'trim', preg_split( '/\r\n|\r|\n/', (string) pll_setting( 'home_headline' ) ) ) );
 	if ( $lines ) {
-		$html .= '<p class="pll-hero__headline">';
+		$html .= '<span class="pll-hero__headline">';
 		foreach ( $lines as $line ) {
-			$html .= '<span>' . esc_html( $line ) . '</span>';
+			$html .= '<span>' . esc_html( $line ) . '</span> ';
 		}
-		$html .= '</p>';
+		$html .= '</span>';
 	}
+	$html .= '</h1>';
+	$text  = trim( (string) pll_setting( 'home_hero_text' ) );
+	if ( '' !== $text ) {
+		$html .= '<p class="pll-hero__text">' . esc_html( $text ) . '</p>';
+	}
+	$topics = pll_topics_page();
+	$button = trim( (string) pll_setting( 'home_hero_button' ) );
+	if ( '' !== $button ) {
+		$html .= '<p class="pll-hero__action"><a class="pll-cta" href="' . esc_url( pll_url( (string) pll_setting( 'home_hero_button_url' ) ) ) . '">' . esc_html( $button ) . '</a></p>';
+	}
+	$html .= '</div></section>';
 
-	$html .= '<div class="pll-cards">';
+	// Cards.
+	$html .= '<section class="pll-band pll-band--tint" aria-labelledby="home-begin"><div class="pll-wrap"><div class="pll-band__head">' . $eyebrow( 'home_begin_eyebrow' );
+	$html .= '<h2 id="home-begin">' . esc_html( (string) pll_setting( 'home_begin_title' ) ) . '</h2></div><div class="pll-cards">';
 
-	// Welcome.
-	$html .= '<section class="pll-card" aria-labelledby="card-welcome"><h2 id="card-welcome">' . esc_html( (string) pll_setting( 'home_welcome_title' ) ) . '</h2>';
+	$html .= '<section class="pll-card pll-card--welcome" aria-labelledby="card-welcome">' . $eyebrow( 'home_welcome_eyebrow' ) . '<h3 id="card-welcome">' . esc_html( (string) pll_setting( 'home_welcome_title' ) ) . '</h3>';
 	$video = (string) pll_setting( 'home_video_url' );
 	if ( '' !== $video ) {
 		$html .= '<div class="pll-card__video"><iframe src="' . esc_url( $video ) . '" title="' . esc_attr( (string) pll_setting( 'home_video_title' ) ) . '" loading="lazy" allowfullscreen></iframe></div>';
 	}
 	$html .= pll_setting_html( 'home_welcome_text' ) . '</section>';
 
-	// Research topics.
-	$html  .= '<section class="pll-card" aria-labelledby="card-topics"><h2 id="card-topics">' . esc_html( (string) pll_setting( 'home_topics_title' ) ) . '</h2><ul class="pll-buttons">';
-	$max    = (int) pll_setting( 'home_topic_buttons' );
-	$topics = pll_topics_page();
+	$html .= '<section class="pll-card" aria-labelledby="card-topics">' . $eyebrow( 'home_topics_eyebrow' ) . '<h3 id="card-topics">' . esc_html( (string) pll_setting( 'home_topics_title' ) ) . '</h3><ul class="pll-buttons">';
+	$max   = (int) pll_setting( 'home_topic_buttons' );
 	foreach ( array_slice( pll_featured_topics(), 0, $max ) as $p ) {
 		$html .= '<li><a class="pll-btn" href="' . esc_url( get_permalink( $p ) ) . '">' . esc_html( pll_nav_title( $p ) ) . '</a></li>';
 	}
 	$html .= '<li><a class="pll-btn pll-btn--outline" href="' . esc_url( $topics ? get_permalink( $topics ) : home_url( '/topics/' ) ) . '">' . esc_html( (string) pll_setting( 'home_view_all' ) ) . '</a></li>';
 	$html .= '</ul></section>';
 
-	// Ask us.
-	$html .= '<section class="pll-card pll-card--text" aria-labelledby="card-ask"><h2 id="card-ask">' . esc_html( (string) pll_setting( 'home_ask_title' ) ) . '</h2>' . pll_setting_html( 'home_ask_text' ) . '</section>';
+	$html .= '<section class="pll-card pll-card--text" aria-labelledby="card-ask">' . $eyebrow( 'home_ask_eyebrow' ) . '<h3 id="card-ask">' . esc_html( (string) pll_setting( 'home_ask_title' ) ) . '</h3>' . pll_setting_html( 'home_ask_text' ) . '</section>';
+	$html .= '</div></div></section>';
 
-	return $html . '</div></div></section>';
+	// Link tiles. Each line is: Title | URL | Image URL (the image is optional).
+	$tiles = '';
+	foreach ( preg_split( '/\r\n|\r|\n/', (string) pll_setting( 'home_explore_cards' ) ) as $line ) {
+		$parts = array_map( 'trim', explode( '|', $line ) );
+		if ( count( $parts ) < 2 || '' === $parts[0] || '' === $parts[1] ) {
+			continue;
+		}
+		$image  = isset( $parts[2] ) ? $parts[2] : '';
+		$tiles .= '<li class="pll-tile' . ( '' !== $image ? ' pll-tile--image' : '' ) . '">';
+		if ( '' !== $image ) {
+			$tiles .= '<img class="pll-tile__image" src="' . esc_url( pll_url( $image ) ) . '" alt="" loading="lazy">';
+		}
+		$tiles .= '<div class="pll-tile__body">' . $eyebrow( 'home_explore_card_eyebrow' ) . '<h3><a href="' . esc_url( pll_url( $parts[1] ) ) . '">' . esc_html( $parts[0] ) . '</a></h3>';
+		$tiles .= '<span class="pll-arrow" aria-hidden="true">' . esc_html( (string) pll_setting( 'home_explore_link' ) ) . '</span></div></li>';
+	}
+	if ( '' !== $tiles ) {
+		$html .= '<section class="pll-band" aria-labelledby="home-explore"><div class="pll-wrap"><div class="pll-band__head">' . $eyebrow( 'home_explore_eyebrow' );
+		$html .= '<h2 id="home-explore">' . esc_html( (string) pll_setting( 'home_explore_title' ) ) . '</h2></div><ul class="pll-tiles">' . $tiles . '</ul></div></section>';
+	}
+
+	// Contact section.
+	$connect = trim( (string) pll_setting( 'home_connect_title' ) );
+	if ( '' !== $connect ) {
+		$image = (string) pll_setting( 'home_connect_image' );
+		$body  = '' !== trim( wp_strip_all_tags( (string) pll_setting( 'home_connect_text' ) ) ) ? pll_setting_html( 'home_connect_text' ) : pll_setting_html( 'home_ask_text' );
+		$html .= '<section class="pll-band pll-band--dark" aria-labelledby="home-connect"><div class="pll-wrap"><div class="pll-band__head">' . $eyebrow( 'home_connect_eyebrow' );
+		$html .= '<h2 id="home-connect">' . esc_html( $connect ) . '</h2></div><div class="pll-connect' . ( '' !== $image ? ' pll-connect--image' : '' ) . '">';
+		if ( '' !== $image ) {
+			$html .= '<img class="pll-connect__image" src="' . esc_url( pll_url( $image ) ) . '" alt="' . esc_attr( (string) pll_setting( 'home_connect_image_alt' ) ) . '" loading="lazy">';
+		}
+		$html .= '<div class="pll-connect__body">' . $body . '</div></div></div></section>';
+	}
+
+	return $html;
 }
 
 /* ----------------------------------------------------------------------------- Topic list */

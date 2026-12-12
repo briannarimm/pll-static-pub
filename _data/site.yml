@@ -9,6 +9,14 @@ signature:
   link: /                # where the image goes when clicked
   height: 56px
 
+# The dark bar above the masthead. Each link has a title and a url. Quick Exit sits at its right end.
+# Example:
+#   links:
+#     - title: Example County
+#       url: https://example.org/
+topbar:
+  links: []
+
 favicon: ""              # example: /assets/brand/favicon.png
 apple_touch_icon: ""
 
@@ -32,14 +40,22 @@ home:
     - Legal Information
     - for [Your State]
   hero_image: ""         # example: /assets/brand/hero.jpg (at least 1600 px wide)
-  welcome_title: Welcome
+  hero_text: Free legal information for the public. Start with a topic, or search for a word or phrase.   # under the headline; "" hides it
+  hero_button_label: Explore Research Topics   # the button in the hero; "" hides it
+  hero_button_url: /topics/
+  begin_eyebrow: Free legal information        # small label above a heading; "" hides it
+  begin_title: Find a place to begin.
+  welcome_eyebrow: Welcome
+  welcome_title: Start here.
   video_embed_url: ""    # example: https://www.youtube-nocookie.com/embed/VIDEO-ID
   video_title: A brief introduction to the People's Law Library
   welcome_text: |
     The People's Law Library gives free legal information to the public. Start with a topic, or search for a word or phrase.
+  topics_eyebrow: Popular topics
   topics_title: Research Topics
   topic_buttons: 3       # how many featured topics to show as buttons, A to Z
   view_all_label: View All Topics
+  ask_eyebrow: Library support
   ask_title: Ask Us
   ask_text: |
     **[Library name]**<br>
@@ -47,6 +63,27 @@ home:
     Email: [name@example.org]
 
     [Submit a question](/about/contact/) and a librarian will reply.
+  # Link tiles under the cards. Each has a title, a url, and an optional image (about 800 px wide).
+  # Delete explore_cards to hide the section.
+  explore_eyebrow: Tools for your next step
+  explore_title: Explore legal information.
+  explore_card_eyebrow: "People's Law Library"
+  explore_link_label: Explore
+  explore_cards:
+    - title: How Do I…
+      url: /topics/how-do-i/
+      image: ""
+    - title: Research Topics
+      url: /topics/
+      image: ""
+    - title: Legal Terms Defined
+      url: /glossary/
+      image: ""
+  # Dark contact section. It repeats ask_text unless you set connect_text. Set connect_title to "" to hide it.
+  connect_eyebrow: Contact
+  connect_title: ""
+  connect_image: ""      # optional photo, at least 900 px wide
+  connect_image_alt: ""  # describe the photo
 
 sidebar:
   enabled: true
@@ -85,6 +122,7 @@ footer:
     [City, State ZIP]
   phone: ""
   email: ""
+  image: ""              # optional photo behind the address (at least 1600 px wide)
   lines:
     - "Built with the [People's Law Library template](https://github.com/briannarimm/pll-static-pub). Code: MIT License. Content: CC0 1.0."
   links:

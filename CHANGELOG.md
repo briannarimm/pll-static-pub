@@ -4,6 +4,20 @@ This file lists the changes to the template. When a change adds a setting, the e
 
 To copy template changes into your site, see [docs/updating.md](docs/updating.md).
 
+## 1.4.0 – 2026-12-11
+
+New look, modeled on missouri.edu. The Jekyll site and the WordPress theme change together.
+
+- **Top bar.** A dark bar above the masthead holds optional organization links (`topbar.links` in `_data/site.yml`) and the Quick Exit button. The bar stays at the top of the window, so Quick Exit is always in reach. Quick Exit also shows in the footer.
+- **Masthead.** The signature or logo, the site title, the menu, and the search box are now on one row. `masthead_bg` and `masthead_text` in `_data/theme.yml` color the whole row. `nav_bg` and `nav_text` now color the top bar, and `nav_active` is the bar under the current menu item.
+- **Menu.** The starter menu no longer has a "Home" item. The site title goes to the home page. To take it out of your site, delete it from `main` in `_data/navigation.yml`.
+- **Home page.** A full-width photo with the headline, a line of text (`home.hero_text`), and a button (`home.hero_button_label`, `home.hero_button_url`). Below it: the three cards in their own section (`home.begin_eyebrow`, `home.begin_title`, and `welcome_eyebrow`, `topics_eyebrow`, `ask_eyebrow`), link tiles (`home.explore_cards`, with an optional `image` for each), and an optional dark contact section (`home.connect_title`, `connect_text`, `connect_image`). The home page headline is now the page's `<h1>`.
+- **Footer.** The address is larger, with an optional photo behind it (`footer.image`). Links and notices sit below it.
+- **Type.** Menus, buttons, and labels use Open Sans. The home page headline uses STIX Two Text in bold italic. `fonts.ui` and `fonts.hero` in `_data/theme.yml` set these. The Montserrat file is still in `assets/fonts`, but `font_files` no longer lists it.
+- **Sizes.** Page text is 17px, headings are larger, and `layout.content_width` is 1248px.
+- `hero_overlay` is darker (`rgba(0,0,0,.6)`), so white text is readable on any photo. It also shades the footer photo.
+- WordPress: the PLL Masthead block now holds the menu and search box, so the header template part has one block. A header that still has both blocks shows the menu once. **Settings → People's Law Library** has the new top bar, home page, and footer fields. Theme and plugin are version 1.1.0.
+
 ## 1.3.0 – 2026-12-03
 
 - Added a WordPress version of the site in `wp-theme/`: the People's Law Library block theme (`wp-theme/wp-content/themes/pll/`), the PLL Core plugin (`wp-theme/wp-content/plugins/pll-core/`), and an import file with every page, legal term, and setting (`wp-theme/import/pll-site.json`). See [docs/wordpress.md](docs/wordpress.md).
