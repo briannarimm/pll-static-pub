@@ -30,7 +30,7 @@ function pll_settings_schema() {
 				'signature_link'   => array( 'text', __( 'Image link', 'pll-core' ), '/', __( 'Where the image goes when clicked. "/" is the home page.', 'pll-core' ) ),
 				'signature_height' => array( 'text', __( 'Image height', 'pll-core' ), '56px' ),
 				'skip_link_label'  => array( 'text', __( 'Skip link text', 'pll-core' ), 'Skip to main content' ),
-				'topbar_links'     => array( 'links', __( 'Top bar links', 'pll-core' ), '', __( 'Links in the bar above the masthead, such as your organization. One per line: Title | URL. They show in this order.', 'pll-core' ) ),
+				'topbar_links'     => array( 'links', __( 'Top bar links', 'pll-core' ), '', __( 'Links in the bar above the masthead, such as your organization. One per line: Title | URL. They show in this order. Leave it empty to hide the bar.', 'pll-core' ) ),
 			),
 		),
 		'navigation'   => array(

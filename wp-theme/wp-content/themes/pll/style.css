@@ -6,7 +6,7 @@ Description: Block theme for a People's Law Library: free, plain-language legal 
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 8.1
-Version: 1.1.0
+Version: 1.1.1
 License: MIT
 License URI: https://opensource.org/licenses/MIT
 Text Domain: pll
@@ -126,7 +126,7 @@ main:focus { outline: none; }
 .pll-stub-note, .is-style-pll-stub-note { border: 2px solid var(--pll-heading); padding: 12px 16px; font-weight: 600; }
 
 @media print {
-  .pll-topbar, .pll-navbar, .pll-sidebar, .pll-skip, .pll-footer, .pll-details button { display: none !important; }
+  .pll-topbar, .pll-quick-exit, .pll-navbar, .pll-sidebar, .pll-skip, .pll-footer, .pll-details button { display: none !important; }
   .pll-body--sidebar { display: block; }
   a { color: #000; }
 }

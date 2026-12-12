@@ -32,9 +32,6 @@
         <p>{{ line | replace: '](/', md_base | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
         {%- endfor %}
       </div>
-      {%- unless site.data.site.quick_exit.enabled == false %}
-      <div class="pll-footer__exit">{% include quick-exit.html %}</div>
-      {%- endunless %}
     </div>
   </div>
 </footer>

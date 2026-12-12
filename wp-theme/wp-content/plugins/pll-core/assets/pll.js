@@ -13,6 +13,7 @@
     quickExit();
     navMenus();
     printButtons();
+    pageUrl();
   });
 
   function quickExit() {
@@ -21,7 +22,7 @@
       a.addEventListener('click', function (e) {
         e.preventDefault();
         var url = a.getAttribute('data-quick-exit');
-        try { window.open(url, '_blank', 'noopener'); } catch (err) {}
+        // Same tab, and the current page is replaced, so Back does not return to it.
         window.location.replace(url);
       });
     });
@@ -92,6 +93,15 @@
         closeAll(null);
         Array.prototype.forEach.call(items, function (li) { li.classList.remove('is-touch-open'); });
       }
+    });
+  }
+
+  // The details bar shows the address the reader is on.
+  function pageUrl() {
+    if (!/^https?:$/.test(window.location.protocol)) return;
+    var spots = document.querySelectorAll('[data-page-url]');
+    Array.prototype.forEach.call(spots, function (el) {
+      el.textContent = window.location.origin + window.location.pathname;
     });
   }
 

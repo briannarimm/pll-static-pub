@@ -461,8 +461,6 @@ def main():
     config = yaml.safe_load(open(os.path.join(root, "_config.yml"), encoding="utf-8")) or {}
 
     opts, terms, featured = settings(root, args.docs_url)
-    if not str(config.get("url", "")).strip():
-        opts["details_show_url"] = False  # the Jekyll site hides the URL when it has no url
     pages = collect_pages(root, site_dir, featured)
     data = {
         "format": "pll-import",

@@ -162,7 +162,7 @@ function pll_render_masthead( $block = null ) {
 }
 
 /**
- * Quick Exit link, for the top bar and the footer.
+ * Quick Exit: a round button that stays in the corner of the window.
  *
  * @return string
  */
@@ -172,33 +172,25 @@ function pll_quick_exit_html() {
 	}
 	$url = (string) pll_setting( 'quick_exit_url' );
 	$url = '' !== $url ? $url : 'https://www.google.com';
-	return '<a class="pll-quick-exit__btn" href="' . esc_url( $url ) . '" data-quick-exit="' . esc_url( $url ) . '" rel="noreferrer">' . esc_html( (string) pll_setting( 'quick_exit_label' ) )
-		. '<span class="pll-quick-exit__hint"> — ' . esc_html( (string) pll_setting( 'quick_exit_hint' ) ) . '</span></a>';
+	return '<aside class="pll-quick-exit" aria-label="' . esc_attr__( 'Quick exit', 'pll-core' ) . '"><a class="pll-quick-exit__btn" href="' . esc_url( $url ) . '" data-quick-exit="' . esc_url( $url ) . '" rel="noreferrer">' . esc_html( (string) pll_setting( 'quick_exit_label' ) )
+		. '<span class="pll-vh"> — ' . esc_html( (string) pll_setting( 'quick_exit_hint' ) ) . '</span></a></aside>';
 }
 
 /**
- * The bar above the masthead: organization links and Quick Exit.
+ * The bar above the masthead: organization links.
  *
  * @return string
  */
 function pll_topbar_html() {
 	$links = pll_parse_links( (string) pll_setting( 'topbar_links' ) );
-	$exit  = pll_quick_exit_html();
-	if ( ! $links && '' === $exit ) {
+	if ( ! $links ) {
 		return '';
 	}
-	$html = '<div class="pll-topbar"><div class="pll-wrap pll-topbar__row">';
-	if ( $links ) {
-		$parts = array();
-		foreach ( $links as $l ) {
-			$parts[] = '<a href="' . esc_url( pll_url( $l['url'] ) ) . '">' . esc_html( $l['title'] ) . '</a>';
-		}
-		$html .= '<p class="pll-topbar__org">' . implode( '<span aria-hidden="true">/</span>', $parts ) . '</p>';
+	$parts = array();
+	foreach ( $links as $l ) {
+		$parts[] = '<a href="' . esc_url( pll_url( $l['url'] ) ) . '">' . esc_html( $l['title'] ) . '</a>';
 	}
-	if ( '' !== $exit ) {
-		$html .= '<aside class="pll-quick-exit" aria-label="' . esc_attr__( 'Quick exit', 'pll-core' ) . '">' . $exit . '</aside>';
-	}
-	return $html . '</div></div>';
+	return '<div class="pll-topbar"><div class="pll-wrap pll-topbar__row"><p class="pll-topbar__org">' . implode( '<span aria-hidden="true">/</span>', $parts ) . '</p></div></div>';
 }
 
 /* ----------------------------------------------------------------------------- Navigation bar */
@@ -442,7 +434,7 @@ function pll_render_page_details( $block = null ) {
 	}
 	if ( pll_setting( 'details_show_url' ) ) {
 		$url     = $id ? get_permalink( $id ) : home_url( '/' );
-		$parts[] = '<span><strong>' . esc_html( (string) pll_setting( 'details_url_label' ) ) . '</strong> ' . esc_html( (string) $url ) . '</span>';
+		$parts[] = '<span class="pll-details__url"><strong>' . esc_html( (string) pll_setting( 'details_url_label' ) ) . '</strong> <span data-page-url>' . esc_html( (string) $url ) . '</span></span>';
 	}
 	if ( pll_setting( 'details_show_print' ) ) {
 		$parts[] = '<span class="pll-details__print"><button type="button" class="pll-linkbutton" data-print>' . esc_html( (string) pll_setting( 'details_print_label' ) ) . '</button></span>';
@@ -502,10 +494,6 @@ function pll_render_footer() {
 		$html .= '</ul>';
 	}
 	$html .= pll_setting_html( 'footer_lines' ) . '</div>';
-	$exit  = pll_quick_exit_html();
-	if ( '' !== $exit ) {
-		$html .= '<div class="pll-footer__exit">' . $exit . '</div>';
-	}
 	return $html . '</div></div></div>';
 }
 

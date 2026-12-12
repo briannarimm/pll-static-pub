@@ -29,6 +29,7 @@ add_action(
 	'wp_body_open',
 	function () {
 		echo '<a class="pll-skip" href="#main">' . esc_html( (string) pll_setting( 'skip_link_label' ) ) . '</a>';
+		echo pll_quick_exit_html(); // phpcs:ignore WordPress.Security.EscapeOutput -- escaped in pll_quick_exit_html().
 		echo pll_topbar_html(); // phpcs:ignore WordPress.Security.EscapeOutput -- escaped in pll_topbar_html().
 	},
 	5

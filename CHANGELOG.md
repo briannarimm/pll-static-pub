@@ -4,6 +4,14 @@ This file lists the changes to the template. When a change adds a setting, the e
 
 To copy template changes into your site, see [docs/updating.md](docs/updating.md).
 
+## 1.4.1 – 2026-12-12
+
+- **Quick Exit** is now a round button in the bottom right corner of the window. It stays there as the page scrolls. It is no longer in the top bar or the footer.
+- Quick Exit opens its page in the same tab. It no longer opens a second tab as well.
+- **Top bar.** The bar now holds only the organization links and scrolls away with the page. With no links, there is no bar.
+- **Page details bar.** The page's URL now shows even when `url` in `_config.yml` is empty. `page_details.show_url: false` still hides it.
+- WordPress: theme and plugin are version 1.1.1. The import file now turns on **Show the page URL**.
+
 ## 1.4.0 – 2026-12-11
 
 New look, modeled on missouri.edu. The Jekyll site and the WordPress theme change together.
